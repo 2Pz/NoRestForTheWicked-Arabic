@@ -1,92 +1,92 @@
 "key","source","target"
-"cores.mindflowCore.Name","Mindflow Core",
-"cores.lucentCore.Name","Lucent Core",
-"cores.temperedCore.Name","Tempered Core",
-"cores.ragingCore.Name","Raging Core",
-"cores.hangmansCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Riven Twins.",
-"cores.sharpCore.Name","Sharp Core",
-"cores.battleTranceCore.Name","Battle Trance Core",
-"cores.enduringCore.Name","Enduring Core",
-"cores.abundanceCore.Name","Abundance Core",
-"cores.deepVesselCore.Name","Deep Vessel Core",
-"cores.unityCore.Name","Unity Core",
-"cores.bloodthirstyCore.Name","Bloodthirsty Core",
-"cores.tirelessCore.Name","Tireless Core",
-"cores.acuityCore.Name","Acuity Core",
-"cores.feralCore.Name","Feral Core",
-"cores.crimsonCore.Name","Crimson Core",
-"cores.rottenCore.Name","Rotten Core",
-"cores.asceticCore.Name","Ascetic Core",
-"cores.swarmsCore.Name","Swarm's Core",
-"cores.radiantCore.Name","Radiant Core",
-"cores.defiantCore.Name","Defiant Core",
-"cores.steadyHandCore.Name","Steady Hand Core",
-"cores.enlightenedCore.Name","Enlightened Core",
-"cores.brigandsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from Falstead Darak.",
-"cores.goldenCore.Name","Golden Core",
-"cores.soldiersCore.Name","Soldier's Core",
-"cores.accentCore.Name","Accent Core",
-"cores.primalCore.Name","Primal Core",
-"cores.swirlingCore.Name","Swirling Core",
-"cores.arrogantCore.Name","Arrogant Core",
-"cores.hangmansCore.Name","Hangman's Core",
-"cores.martyrsCore.Name","Martyr's Core",
-"cores.devourersCore.Name","Devourer's Core",
-"cores.bulwarkCore.Name","Bulwark Core",
-"cores.pariahsCore.Name","Pariah's Core",
-"cores.fortuneCore.Name","Fortune Core",
-"cores.bloodstarCore.Name","Bloodstar Core",
-"cores.mendingCore.Name","Mending Core",
-"cores.awakenedCore.Name","Awakened Core",
-"cores.drownedgodsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Drowned Maw.",
-"cores.hollowCore.Name","Hollow Core",
-"cores.martyrsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Speaker's Champion.",
-"cores.overchannelCore.Name","Overchannel Core",
-"cores.pariahsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Outsider.",
-"cores.steadyBreathCore.Name","Steady Breath Core",
-"cores.scholarCore.Name","Scholar Core",
-"cores.verdantCore.Name","Verdant Core",
-"cores.potentialCore.Name","Potential Core",
-"cores.balancedCore.Name","Balanced Core",
-"cores.drownedgodsCore.Name","Drowned God's Core",
-"cores.clearMindCore.Name","Clear Mind Core",
-"cores.azureCore.Name","Azure Core",
-"cores.wandererCore.Name","Wanderer Core",
-"cores.brilliantCore.Name","Brilliant Core",
-"cores.perfectCore.Name","Perfect Core",
-"cores.ironCore.Name","Iron Core",
-"cores.attunedCore.Name","Attuned Core",
-"cores.swarmsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Winged Brood.",
-"cores.oracleCore.Name","Oracle Core",
-"cores.fleetingCore.Name","Fleeting Core",
-"cores.prismCore.Name","Prism Core",
-"cores.featherCore.Name","Feather Core",
-"cores.stableCore.Name","Stable Core",
-"cores.hoarderCore.Name","Hoarder Core",
-"cores.mendersCore.Name","Mender's Core",
-"cores.vitalCore.Name","Vital Core",
-"cores.pilgrimCore.Name","Pilgrim Core",
-"cores.restorativeCore.Name","Restorative Core",
-"cores.brawlerCore.Name","Brawler Core",
-"cores.crownCore.Name","Crown Core",
-"cores.wardCore.Name","Ward Core",
-"cores.rejuvenatingCore.Name","Rejuvenating Core",
-"cores.glacialCore.Name","Glacial Core",
-"cores.devourersCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Lost Huntress.",
-"cores.channelerCore.Name","Channeler Core",
-"cores.glassCore.Name","Glass Core",
-"cores.cowardsCore.Name","Coward's Core",
-"cores.satedCore.Name","Sated Core",
-"cores.renewalCore.Name","Renewal Core",
-"cores.saturatedCore.Name","Saturated Core",
-"cores.treacherousCore.Name","Treacherous Core",
-"cores.spiderCore.Name","Spider Core",
-"cores.moltenCore.Name","Molten Core",
-"cores.brigandsCore.Name","Brigand's Core",
-"cores.vigorousCore.Name","Vigorous Core",
-"cores.ferociousCore.Name","Ferocious Core",
-"cores.rallyingCore.Name","Rallying Core",
-"cores.mendersCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Caretaker.",
-"cores.repentantCore.Name","Repentant Core",
-"cores.soldiersCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from Warrick the Torn.",
-"cores.lifebloomCore.Name","Lifebloom Core",
+"cores.mindflowCore.Name","Mindflow Core","نواة تدفق الذهن"
+"cores.lucentCore.Name","Lucent Core","نواة مضيئة"
+"cores.temperedCore.Name","Tempered Core","نواة مُقسّاة"
+"cores.ragingCore.Name","Raging Core","نواة هائجة"
+"cores.hangmansCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Riven Twins.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من التوأمين الممزقين."
+"cores.sharpCore.Name","Sharp Core","نواة حادة"
+"cores.battleTranceCore.Name","Battle Trance Core","نواة نشوة القتال"
+"cores.enduringCore.Name","Enduring Core","نواة صامدة"
+"cores.abundanceCore.Name","Abundance Core","نواة الوفرة"
+"cores.deepVesselCore.Name","Deep Vessel Core","نواة الوعاء العميق"
+"cores.unityCore.Name","Unity Core","نواة الوحدة"
+"cores.bloodthirstyCore.Name","Bloodthirsty Core","نواة متعطشة للدماء"
+"cores.tirelessCore.Name","Tireless Core","نواة لا تكلّ"
+"cores.acuityCore.Name","Acuity Core","نواة الفطنة"
+"cores.feralCore.Name","Feral Core","نواة ضارية"
+"cores.crimsonCore.Name","Crimson Core","نواة قرمزية"
+"cores.rottenCore.Name","Rotten Core","نواة عفنة"
+"cores.asceticCore.Name","Ascetic Core","نواة الزاهد"
+"cores.swarmsCore.Name","Swarm's Core","نواة السِّرب"
+"cores.radiantCore.Name","Radiant Core","نواة متألقة"
+"cores.defiantCore.Name","Defiant Core","نواة متحدية"
+"cores.steadyHandCore.Name","Steady Hand Core","نواة اليد الثابتة"
+"cores.enlightenedCore.Name","Enlightened Core","نواة مستنيرة"
+"cores.brigandsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from Falstead Darak.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من فالستيد داراك."
+"cores.goldenCore.Name","Golden Core","نواة ذهبية"
+"cores.soldiersCore.Name","Soldier's Core","نواة الجندي"
+"cores.accentCore.Name","Accent Core","نواة التشديد"
+"cores.primalCore.Name","Primal Core","نواة بدائية"
+"cores.swirlingCore.Name","Swirling Core","نواة دوّامة"
+"cores.arrogantCore.Name","Arrogant Core","نواة متغطرسة"
+"cores.hangmansCore.Name","Hangman's Core","نواة الشنّاق"
+"cores.martyrsCore.Name","Martyr's Core","نواة الشهيد"
+"cores.devourersCore.Name","Devourer's Core","نواة الملتهِم"
+"cores.bulwarkCore.Name","Bulwark Core","نواة المتراس"
+"cores.pariahsCore.Name","Pariah's Core","نواة الطريد"
+"cores.fortuneCore.Name","Fortune Core","نواة الحظ"
+"cores.bloodstarCore.Name","Bloodstar Core","نواة نجم الدم"
+"cores.mendingCore.Name","Mending Core","نواة الالتئام"
+"cores.awakenedCore.Name","Awakened Core","نواة مستيقظة"
+"cores.drownedgodsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Drowned Maw.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من الشدق الغريق."
+"cores.hollowCore.Name","Hollow Core","نواة جوفاء"
+"cores.martyrsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Speaker's Champion.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من بطل المتحدث."
+"cores.overchannelCore.Name","Overchannel Core","نواة فرط التوجيه"
+"cores.pariahsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Outsider.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من الغريب."
+"cores.steadyBreathCore.Name","Steady Breath Core","نواة النفَس الثابت"
+"cores.scholarCore.Name","Scholar Core","نواة العالِم"
+"cores.verdantCore.Name","Verdant Core","نواة يانعة"
+"cores.potentialCore.Name","Potential Core","نواة الإمكانات"
+"cores.balancedCore.Name","Balanced Core","نواة متوازنة"
+"cores.drownedgodsCore.Name","Drowned God's Core","نواة الإله الغريق"
+"cores.clearMindCore.Name","Clear Mind Core","نواة الذهن الصافي"
+"cores.azureCore.Name","Azure Core","نواة لازوردية"
+"cores.wandererCore.Name","Wanderer Core","نواة الجوّال"
+"cores.brilliantCore.Name","Brilliant Core","نواة لامعة"
+"cores.perfectCore.Name","Perfect Core","نواة مثالية"
+"cores.ironCore.Name","Iron Core","نواة حديدية"
+"cores.attunedCore.Name","Attuned Core","نواة متناغمة"
+"cores.swarmsCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Winged Brood.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من السلالة المجنحة."
+"cores.oracleCore.Name","Oracle Core","نواة العرّاف"
+"cores.fleetingCore.Name","Fleeting Core","نواة عابرة"
+"cores.prismCore.Name","Prism Core","نواة المنشور"
+"cores.featherCore.Name","Feather Core","نواة الريشة"
+"cores.stableCore.Name","Stable Core","نواة مستقرة"
+"cores.hoarderCore.Name","Hoarder Core","نواة المكتنز"
+"cores.mendersCore.Name","Mender's Core","نواة المداوي"
+"cores.vitalCore.Name","Vital Core","نواة حيوية"
+"cores.pilgrimCore.Name","Pilgrim Core","نواة الحاج"
+"cores.restorativeCore.Name","Restorative Core","نواة مُرمِّمة"
+"cores.brawlerCore.Name","Brawler Core","نواة المشاجر"
+"cores.crownCore.Name","Crown Core","نواة التاج"
+"cores.wardCore.Name","Ward Core","نواة الوقاية"
+"cores.rejuvenatingCore.Name","Rejuvenating Core","نواة الإنعاش"
+"cores.glacialCore.Name","Glacial Core","نواة جليدية"
+"cores.devourersCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Lost Huntress.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من الصيادة المفقودة."
+"cores.channelerCore.Name","Channeler Core","نواة الموجِّه"
+"cores.glassCore.Name","Glass Core","نواة زجاجية"
+"cores.cowardsCore.Name","Coward's Core","نواة الجبان"
+"cores.satedCore.Name","Sated Core","نواة الشبعان"
+"cores.renewalCore.Name","Renewal Core","نواة التجدد"
+"cores.saturatedCore.Name","Saturated Core","نواة مُشبَعة"
+"cores.treacherousCore.Name","Treacherous Core","نواة غادرة"
+"cores.spiderCore.Name","Spider Core","نواة العنكبوت"
+"cores.moltenCore.Name","Molten Core","نواة منصهرة"
+"cores.brigandsCore.Name","Brigand's Core","نواة قاطع السبيل"
+"cores.vigorousCore.Name","Vigorous Core","نواة نشِطة"
+"cores.ferociousCore.Name","Ferocious Core","نواة شرسة"
+"cores.rallyingCore.Name","Rallying Core","نواة الاستنهاض"
+"cores.mendersCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from the Caretaker.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من القائم بالرعاية."
+"cores.repentantCore.Name","Repentant Core","نواة التائب"
+"cores.soldiersCore.Description","A rare core awoken by the Watcher, distilled out of plague ichor taken from Warrick the Torn.","نواة نادرة أيقظها المراقب، مقطَّرة من إيكور الوباء المأخوذ من واريك المسوخ."
+"cores.lifebloomCore.Name","Lifebloom Core","نواة تفتّح الحياة"

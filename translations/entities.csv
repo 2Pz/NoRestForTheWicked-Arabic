@@ -827,120 +827,120 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.vendors.tailorSisters.tailorSistersView.Meriweather","Meriweather","ميريويذر"
 "entities.npcs.vendors.tailorSisters.tailorSistersView.Mirabelle","Mirabelle","ميرابيل"
 "entities.pickups.firstComeFirstServeItemDrop.interactionHint","Press [interact] to <color=#F2E6BD>collect loot</color>.","اضغط على [interact] <color=#F2E6BD>لجمع الغنائم</color>."
-"entities.npcs.friendly.quest.scuttlers.marBettis.name","Mar Bettis",
-"entities.npcs.friendly.quest.bornGod.amabel.name","Amabel",
-"entities.npcs.friendly.quest.sacramentGuard.gaffin.name","Sutler Gaffin",
+"entities.npcs.friendly.quest.scuttlers.marBettis.name","Mar Bettis","مار بيتيس"
+"entities.npcs.friendly.quest.bornGod.amabel.name","Amabel","أمابيل"
+"entities.npcs.friendly.quest.sacramentGuard.gaffin.name","Sutler Gaffin","المموّن غافين"
 "entities.npcs.friendly.windowDressing.sacrament.dossROF.name","Doss","دوس"
-"entities.npcs.friendly.quest.severedHand.bickel.name","Bickel",
-"entities.npcs.friendly.quest.hunters.livia.name","Livia",
-"entities.npcs.friendly.quest.hunters.hew.name","Hew",
-"entities.npcs.friendly.quest.scuttlers.marRevna.name","Mar Revna",
-"entities.npcs.friendly.quest.hunters.flint.name","Flint",
-"entities.npcs.friendly.quest.bornGod.leyot.name","Acolyte Leyot",
-"entities.npcs.friendly.quest.bornGod.kurt.name","Kurt",
-"entities.npcs.friendly.quest.sacramentGuard.farro.name","Guard Farro",
-"entities.npcs.friendly.quest.hunters.halvar.name","Halvar",
-"entities.npcs.friendly.story.sentinelIrii.name","Sentinel Irii",
-"entities.npcs.friendly.quest.bornGod.edmund.name","Edmund",
-"entities.npcs.friendly.quest.scuttlers.marRennic.name","Mar Rennic",
-"entities.npcs.friendly.windowDressing.sacrament.sigrid.name","Sigrid",
-"entities.npcs.friendly.quest.severedHand.thorn.name","Thorn",
-"entities.npcs.friendly.quest.severedHand.finnegan.name","Finnegan",
-"entities.npcs.friendly.quest.sacramentGuard.hasker.name","Lieutenant Hasker",
-"entities.npcs.friendly.quest.hunters.ynes.name","Kennelmaster Ynes",
-"entities.npcs.friendly.quest.sacramentGuard.morne.name","Corporal Morne",
+"entities.npcs.friendly.quest.severedHand.bickel.name","Bickel","بيكل"
+"entities.npcs.friendly.quest.hunters.livia.name","Livia","ليفيا"
+"entities.npcs.friendly.quest.hunters.hew.name","Hew","هيو"
+"entities.npcs.friendly.quest.scuttlers.marRevna.name","Mar Revna","مار ريفنا"
+"entities.npcs.friendly.quest.hunters.flint.name","Flint","فلينت"
+"entities.npcs.friendly.quest.bornGod.leyot.name","Acolyte Leyot","المريد ليوت"
+"entities.npcs.friendly.quest.bornGod.kurt.name","Kurt","كورت"
+"entities.npcs.friendly.quest.sacramentGuard.farro.name","Guard Farro","الحارس فارو"
+"entities.npcs.friendly.quest.hunters.halvar.name","Halvar","هالفار"
+"entities.npcs.friendly.story.sentinelIrii.name","Sentinel Irii","الحارس إيري"
+"entities.npcs.friendly.quest.bornGod.edmund.name","Edmund","إدموند"
+"entities.npcs.friendly.quest.scuttlers.marRennic.name","Mar Rennic","مار رينيك"
+"entities.npcs.friendly.windowDressing.sacrament.sigrid.name","Sigrid","سيغريد"
+"entities.npcs.friendly.quest.severedHand.thorn.name","Thorn","ثورن"
+"entities.npcs.friendly.quest.severedHand.finnegan.name","Finnegan","فينيغان"
+"entities.npcs.friendly.quest.sacramentGuard.hasker.name","Lieutenant Hasker","الملازم هاسكر"
+"entities.npcs.friendly.quest.hunters.ynes.name","Kennelmaster Ynes","مدرّبة الكلاب إينيس"
+"entities.npcs.friendly.quest.sacramentGuard.morne.name","Corporal Morne","العريف مورن"
 "entities.npcs.friendly.quest.scuttlers.temon.name","Quartermaster Temon","مسؤول المؤن تيمون"
-"entities.npcs.friendly.quest.scuttlers.marGenne.name","Mar Genne",
-"entities.npcs.friendly.quest.scuttlers.marSquinn.name","Mar Squinn",
-"entities.npcs.friendly.quest.severedHand.rinTheWidow.name","Rin the Widow",
-"entities.npcs.friendly.quest.severedHand.drek.name","Drek",
-"entities.npcs.friendly.quest.hunters.rafe.name","Rafe",
-"entities.npcs.friendly.quest.sacramentGuard.greaves.name","Constable Greaves",
-"entities.interactives.resourceNodes.farming.farmableGroundData.assetPlaguedHintTextRecordRef","Cure Plague",
-"entities.npcs.friendly.windowDressing.sacramentSoldiers.sacramentSoldierSpearView.GuardStein","Guard Stein",
-"entities.npcs.friendly.vendors.danos.projects.vendors.danos.level6description","Danos will upgrade the <b><color=#F2E6BD>Scribe Table</color></b> and sell more advanced crafting tables and refineries. Allows for development of Filmore, Whittacker, Mira and Meri, Ilaria and Eleanor upgrades.",
-"entities.npcs.friendly.windowDressing.sacrament.yadiraTheNithResearcher.name","Yadira",
-"entities.npcs.friendly.windowDressing.sacrament.jonathanGrievingHusband.name","Jonathan",
-"entities.interactives.resourceNodes.farming.farmableGroundData.stageSeed","Seed",
-"entities.npcs.friendly.windowDressing.sacrament.frella.name","Frella",
-"entities.items.houseItems.short.generalCookorPickupHintRecordRef","Cook or [block] to pick it up",
-"entities.npcs.friendly.quest.rootsThatBindNPCs.marinVillagers.tali.name","Tali",
-"entities.npcs.friendly.vendors.danos.projects.vendors.gordon.level5description","Gordon will be able to offer a wider variety of <b><color=#F2E6BD>ingredients</color></b> and <b><color=#F2E6BD>cooked meals.</color></b> A more advanced <b><color=#F2E6BD>Stove</color></b> will allow for cooking even <b><color=#F2E6BD>more advanced meals.</color></b>",
-"entities.npcs.friendly.windowDressing.sacrament.marnell.name","Marnell",
-"entities.interactives.resourceNodes.farming.farmableGroundData.assetNoCureHintTextRecordRef","Need a Nettle Draught",
-"entities.interactives.resourceNodes.farming.farmableGroundData.stageSeedling","Seedling",
+"entities.npcs.friendly.quest.scuttlers.marGenne.name","Mar Genne","مار جين"
+"entities.npcs.friendly.quest.scuttlers.marSquinn.name","Mar Squinn","مار سكوين"
+"entities.npcs.friendly.quest.severedHand.rinTheWidow.name","Rin the Widow","رين الأرملة"
+"entities.npcs.friendly.quest.severedHand.drek.name","Drek","دريك"
+"entities.npcs.friendly.quest.hunters.rafe.name","Rafe","رايف"
+"entities.npcs.friendly.quest.sacramentGuard.greaves.name","Constable Greaves","الشرطي غريفز"
+"entities.interactives.resourceNodes.farming.farmableGroundData.assetPlaguedHintTextRecordRef","Cure Plague","علاج الوباء"
+"entities.npcs.friendly.windowDressing.sacramentSoldiers.sacramentSoldierSpearView.GuardStein","Guard Stein","الحارس شتاين"
+"entities.npcs.friendly.vendors.danos.projects.vendors.danos.level6description","Danos will upgrade the <b><color=#F2E6BD>Scribe Table</color></b> and sell more advanced crafting tables and refineries. Allows for development of Filmore, Whittacker, Mira and Meri, Ilaria and Eleanor upgrades.","سيُرقّي دانوس <b><color=#F2E6BD>طاولة النَسّاخ</color></b> ويبيع طاولات صناعة ومصافي أكثر تقدماً. يتيح تطوير ترقيات فيلمور وويتكر وميرا وميري وإيلاريا وإليانور."
+"entities.npcs.friendly.windowDressing.sacrament.yadiraTheNithResearcher.name","Yadira","يادِيرا"
+"entities.npcs.friendly.windowDressing.sacrament.jonathanGrievingHusband.name","Jonathan","جوناثان"
+"entities.interactives.resourceNodes.farming.farmableGroundData.stageSeed","Seed","بذرة"
+"entities.npcs.friendly.windowDressing.sacrament.frella.name","Frella","فريلا"
+"entities.items.houseItems.short.generalCookorPickupHintRecordRef","Cook or [block] to pick it up","اطبخ أو [block] للالتقاط"
+"entities.npcs.friendly.quest.rootsThatBindNPCs.marinVillagers.tali.name","Tali","تالي"
+"entities.npcs.friendly.vendors.danos.projects.vendors.gordon.level5description","Gordon will be able to offer a wider variety of <b><color=#F2E6BD>ingredients</color></b> and <b><color=#F2E6BD>cooked meals.</color></b> A more advanced <b><color=#F2E6BD>Stove</color></b> will allow for cooking even <b><color=#F2E6BD>more advanced meals.</color></b>","سيتمكن غوردون من عرض تشكيلة أوسع من <b><color=#F2E6BD>المكونات</color></b> و<b><color=#F2E6BD>الوجبات المطهوة.</color></b> وسيتيح <b><color=#F2E6BD>موقد</color></b> أكثر تقدماً طهي <b><color=#F2E6BD>وجبات أكثر تقدماً.</color></b>"
+"entities.npcs.friendly.windowDressing.sacrament.marnell.name","Marnell","مارنيل"
+"entities.interactives.resourceNodes.farming.farmableGroundData.assetNoCureHintTextRecordRef","Need a Nettle Draught","تحتاج إلى شراب القُرّاص"
+"entities.interactives.resourceNodes.farming.farmableGroundData.stageSeedling","Seedling","شتلة"
 "entities.npcs.friendly.vendors.danos.projects.structures.gallowsScaffolding.location","Sacrament","ساكرامنت"
-"entities.npcs.friendly.vendors.danos.projects.vendors.mirabelleAndMeriweather.level6description","A more advanced <b><color=#F2E6BD>Sewing Table</color></b> allows for crafting even stronger cloth and leather armors. An improved <b><color=#F2E6BD>Tanning Rack</color></b> and <b><color=#F2E6BD>Spinning Wheel</color></b> will refine materials even faster than before. Mira and Meri will also be able to offer a wider variety of items to buy.",
-"entities.npcs.friendly.windowDressing.sacrament.jaska.name","Jaska",
-"entities.npcs.friendly.vendors.danos.projects.vendors.whittacker.level5description","A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more advanced furniture and utilities. An improved <b><color=#F2E6BD>Sawmill</color></b> can refine wood into planks even faster than before. Whittacker will also be able to offer a wider variety of items to buy.",
-"entities.npcs.friendly.windowDressing.sacrament.bramPestilenceResearcher.name","Bram",
-"entities.npcs.friendly.quest.rootsThatBindNPCs.marinVillagers.kisa.name","Kisa",
-"entities.npcs.friendly.vendors.danos.projects.vendors.eleanor.level6description","Eleanor will be able to offer an even wider array of runes and weapons for sale.",
-"entities.npcs.friendly.vendors.danos.projects.vendors.filmore.level5description","A better <b><color=#F2E6BD>Anvil</color></b> will allow crafting more advanced weapons and armors. A larger <b><color=#F2E6BD>Furnace</color></b> will melt ore into ingots even faster than before. Fillmore will also be able to offer a wider variety of items to buy.",
-"entities.npcs.friendly.quest.severedHand.geddywick.name","Geddywick",
-"entities.npcs.friendly.story.warden.name","The Warden",
-"entities.npcs.friendly.windowDressing.sacrament.aveline.name","Aveline",
-"entities.npcs.friendly.windowDressing.sacrament.iris.name","Iris",
-"entities.npcs.friendly.quest.scuttlers.marSula.name","Mar Sula",
-"entities.npcs.friendly.vendors.danos.projects.structures.squareBeggarConnection.description","Danos will finish building a scaffolding which will <b><color=#F2E6BD>connect the square to beggar’s alley.</color></b>",
-"entities.npcs.friendly.story.callun.name","Callun",
-"entities.npcs.friendly.quest.sacramentGuard.quinn.name","Scoutmaster Quinn",
-"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fourthCrucibleStatue.description","Unlocks the 4th Trial Statue",
-"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fifthCrucibleStatue.name","5th Trial Statue",
-"entities.npcs.enemies.nonHumanoids.trainingDummy.Name","Training Dummy",
-"entities.npcs.friendly.vendors.danos.projects.structures.painterScaffolding.description","Danos will finish building a scaffolding and staircase which will <b><color=#F2E6BD>connect...</color></b> ",
-"entities.npcs.friendly.windowDressing.sacrament.dorrickInjured.name","Dorrick",
-"entities.npcs.friendly.vendors.danos.projects.vendors.eleanor.level5description","Eleanor will be able to offer an even wider array of runes and weapons for sale.",
-"entities.npcs.friendly.windowDressing.sacrament.morrisPosingThief.name","Morris",
-"entities.npcs.friendly.vendors.danos.projects.structures.marinWoodElevator.name","Marin Wood Elevator",
-"entities.npcs.friendly.story.sentinelValis.name","Sentinel Valis",
-"entities.npcs.friendly.windowDressing.sacramentSoldiers.sacramentSoldierSpearView.GuardWilkie","Guard Wilkie",
-"entities.interactives.resourceNodes.farming.farmableGroundData.stageGrown","Grown",
-"entities.npcs.friendly.vendors.danos.projects.vendors.whittacker.level6description","A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more advanced furniture and utilities. An improved <b><color=#F2E6BD>Sawmill</color></b> can refine wood into planks even faster than before. Whittacker will also be able to offer a wider variety of items to buy.",
-"entities.npcs.friendly.windowDressing.sacramentSoldiers.sacramentSoldierSpearView.GuardVynwood","Guard Vynwood",
-"entities.npcs.friendly.quest.scuttlers.marCybil.name","Mar Cybil",
-"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fifthCrucibleStatue.description","Unlocks the 5th Trial Statue",
-"entities.npcs.enemies.plagued.blightHeart.Name","Blight Heart",
+"entities.npcs.friendly.vendors.danos.projects.vendors.mirabelleAndMeriweather.level6description","A more advanced <b><color=#F2E6BD>Sewing Table</color></b> allows for crafting even stronger cloth and leather armors. An improved <b><color=#F2E6BD>Tanning Rack</color></b> and <b><color=#F2E6BD>Spinning Wheel</color></b> will refine materials even faster than before. Mira and Meri will also be able to offer a wider variety of items to buy.","تتيح <b><color=#F2E6BD>طاولة خياطة</color></b> أكثر تقدماً صناعة دروع قماشية وجلدية أقوى. وسيُكرِّر <b><color=#F2E6BD>منشر الدباغة</color></b> و<b><color=#F2E6BD>عجلة الغزل</color></b> المحسّنان المواد أسرع من ذي قبل. وستتمكن ميرا وميري أيضاً من عرض تشكيلة أوسع من العناصر للبيع."
+"entities.npcs.friendly.windowDressing.sacrament.jaska.name","Jaska","ياسكا"
+"entities.npcs.friendly.vendors.danos.projects.vendors.whittacker.level5description","A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more advanced furniture and utilities. An improved <b><color=#F2E6BD>Sawmill</color></b> can refine wood into planks even faster than before. Whittacker will also be able to offer a wider variety of items to buy.","تتيح <b><color=#F2E6BD>طاولة العمل</color></b> المتفوقة صناعة أثاث ومرافق أكثر تقدماً. ويمكن لـ<b><color=#F2E6BD>منشرة</color></b> محسّنة تحويل الخشب إلى ألواح أسرع من ذي قبل. وسيتمكن ويتكر أيضاً من عرض تشكيلة أوسع من العناصر للبيع."
+"entities.npcs.friendly.windowDressing.sacrament.bramPestilenceResearcher.name","Bram","برام"
+"entities.npcs.friendly.quest.rootsThatBindNPCs.marinVillagers.kisa.name","Kisa","كيسا"
+"entities.npcs.friendly.vendors.danos.projects.vendors.eleanor.level6description","Eleanor will be able to offer an even wider array of runes and weapons for sale.","ستتمكن إليانور من عرض مجموعة أوسع من الرونات والأسلحة للبيع."
+"entities.npcs.friendly.vendors.danos.projects.vendors.filmore.level5description","A better <b><color=#F2E6BD>Anvil</color></b> will allow crafting more advanced weapons and armors. A larger <b><color=#F2E6BD>Furnace</color></b> will melt ore into ingots even faster than before. Fillmore will also be able to offer a wider variety of items to buy.","سيتيح <b><color=#F2E6BD>سندان</color></b> أفضل صناعة أسلحة ودروع أكثر تقدماً. وسيصهر <b><color=#F2E6BD>فرن</color></b> أكبر الخام إلى سبائك أسرع من ذي قبل. وسيتمكن فيلمور أيضاً من عرض تشكيلة أوسع من العناصر للبيع."
+"entities.npcs.friendly.quest.severedHand.geddywick.name","Geddywick","غيديويك"
+"entities.npcs.friendly.story.warden.name","The Warden","المأمور"
+"entities.npcs.friendly.windowDressing.sacrament.aveline.name","Aveline","أفلين"
+"entities.npcs.friendly.windowDressing.sacrament.iris.name","Iris","آيريس"
+"entities.npcs.friendly.quest.scuttlers.marSula.name","Mar Sula","مار سولا"
+"entities.npcs.friendly.vendors.danos.projects.structures.squareBeggarConnection.description","Danos will finish building a scaffolding which will <b><color=#F2E6BD>connect the square to beggar’s alley.</color></b>","سينهي دانوس بناء سقالات <b><color=#F2E6BD>تربط الساحة بزقاق المتسولين.</color></b>"
+"entities.npcs.friendly.story.callun.name","Callun","كالن"
+"entities.npcs.friendly.quest.sacramentGuard.quinn.name","Scoutmaster Quinn","قائد الكشافة كوين"
+"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fourthCrucibleStatue.description","Unlocks the 4th Trial Statue","يفتح تمثال المحنة الرابع"
+"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fifthCrucibleStatue.name","5th Trial Statue","تمثال المحنة الخامس"
+"entities.npcs.enemies.nonHumanoids.trainingDummy.Name","Training Dummy","دمية التدريب"
+"entities.npcs.friendly.vendors.danos.projects.structures.painterScaffolding.description","Danos will finish building a scaffolding and staircase which will <b><color=#F2E6BD>connect...</color></b> ","سينهي دانوس بناء السقالات والدرج الذي <b><color=#F2E6BD>سيربط...</color></b> "
+"entities.npcs.friendly.windowDressing.sacrament.dorrickInjured.name","Dorrick","دوريك"
+"entities.npcs.friendly.vendors.danos.projects.vendors.eleanor.level5description","Eleanor will be able to offer an even wider array of runes and weapons for sale.","ستتمكن إليانور من عرض مجموعة أوسع من الرونات والأسلحة للبيع."
+"entities.npcs.friendly.windowDressing.sacrament.morrisPosingThief.name","Morris","موريس"
+"entities.npcs.friendly.vendors.danos.projects.structures.marinWoodElevator.name","Marin Wood Elevator","مصعد غابات مارين"
+"entities.npcs.friendly.story.sentinelValis.name","Sentinel Valis","الحارس فاليس"
+"entities.npcs.friendly.windowDressing.sacramentSoldiers.sacramentSoldierSpearView.GuardWilkie","Guard Wilkie","الحارس ويلكي"
+"entities.interactives.resourceNodes.farming.farmableGroundData.stageGrown","Grown","نامية"
+"entities.npcs.friendly.vendors.danos.projects.vendors.whittacker.level6description","A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more advanced furniture and utilities. An improved <b><color=#F2E6BD>Sawmill</color></b> can refine wood into planks even faster than before. Whittacker will also be able to offer a wider variety of items to buy.","تتيح <b><color=#F2E6BD>طاولة العمل</color></b> المتفوقة صناعة أثاث ومرافق أكثر تقدماً. ويمكن لـ<b><color=#F2E6BD>منشرة</color></b> محسّنة تحويل الخشب إلى ألواح أسرع من ذي قبل. وسيتمكن ويتكر أيضاً من عرض تشكيلة أوسع من العناصر للبيع."
+"entities.npcs.friendly.windowDressing.sacramentSoldiers.sacramentSoldierSpearView.GuardVynwood","Guard Vynwood","الحارس فينوود"
+"entities.npcs.friendly.quest.scuttlers.marCybil.name","Mar Cybil","مار سيبيل"
+"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fifthCrucibleStatue.description","Unlocks the 5th Trial Statue","يفتح تمثال المحنة الخامس"
+"entities.npcs.enemies.plagued.blightHeart.Name","Blight Heart","قلب الآفة"
 "entities.npcs.enemies.critters.harvesterCrab.Name","Harvester Crab","سرطان حاصد"
-"entities.npcs.friendly.vendors.danos.projects.vendors.filmore.level6description","A better <b><color=#F2E6BD>Anvil</color></b> will allow crafting more advanced weapons and armors. A larger <b><color=#F2E6BD>Furnace</color></b> will melt ore into ingots even faster than before. Fillmore will also be able to offer a wider variety of items to buy.",
-"entities.npcs.friendly.windowDressing.sacrament.quintonRandolphsSon.name","Quinton",
-"entities.interactives.resourceNodes.farming.farmableGroundData.stageMature","Mature",
-"entities.npcs.friendly.vendors.danos.projects.vendors.grinnich.level5description","Grinnich will be able to offer a wider variety of <b><color=#F2E6BD>items</color></b> and <b><color=#F2E6BD>utilities.</color></b>",
-"entities.npcs.friendly.quest.scuttlers.marLascar.name","Mar Lascar",
-"entities.npcs.friendly.quest.bornGod.marKillian.name","Mar Killian",
-"entities.npcs.friendly.quest.sacramentGuard.janis.name","Guard Janis",
-"entities.npcs.enemies.bounties.warricksRemnant.Name","Warrick's Remnant",
-"entities.npcs.friendly.vendors.danos.projects.structures.marinWoodElevator.description","Danos will repair the </color></b>old elevator which once carried passengers from Marin Wood exit all the way up to the Castle.</color></b> ",
-"entities.interactives.resourceNodes.farming.farmableGroundData.statusStunted","Stunted",
+"entities.npcs.friendly.vendors.danos.projects.vendors.filmore.level6description","A better <b><color=#F2E6BD>Anvil</color></b> will allow crafting more advanced weapons and armors. A larger <b><color=#F2E6BD>Furnace</color></b> will melt ore into ingots even faster than before. Fillmore will also be able to offer a wider variety of items to buy.","سيتيح <b><color=#F2E6BD>سندان</color></b> أفضل صناعة أسلحة ودروع أكثر تقدماً. وسيصهر <b><color=#F2E6BD>فرن</color></b> أكبر الخام إلى سبائك أسرع من ذي قبل. وسيتمكن فيلمور أيضاً من عرض تشكيلة أوسع من العناصر للبيع."
+"entities.npcs.friendly.windowDressing.sacrament.quintonRandolphsSon.name","Quinton","كوينتون"
+"entities.interactives.resourceNodes.farming.farmableGroundData.stageMature","Mature","ناضجة"
+"entities.npcs.friendly.vendors.danos.projects.vendors.grinnich.level5description","Grinnich will be able to offer a wider variety of <b><color=#F2E6BD>items</color></b> and <b><color=#F2E6BD>utilities.</color></b>","سيتمكن غرينيتش من عرض تشكيلة أوسع من <b><color=#F2E6BD>العناصر</color></b> و<b><color=#F2E6BD>المرافق.</color></b>"
+"entities.npcs.friendly.quest.scuttlers.marLascar.name","Mar Lascar","مار لاسكار"
+"entities.npcs.friendly.quest.bornGod.marKillian.name","Mar Killian","مار كيليان"
+"entities.npcs.friendly.quest.sacramentGuard.janis.name","Guard Janis","الحارسة جانيس"
+"entities.npcs.enemies.bounties.warricksRemnant.Name","Warrick's Remnant","بقايا واريك"
+"entities.npcs.friendly.vendors.danos.projects.structures.marinWoodElevator.description","Danos will repair the </color></b>old elevator which once carried passengers from Marin Wood exit all the way up to the Castle.</color></b> ","سيُصلح دانوس </color></b>المصعد القديم الذي كان ينقل الركاب يوماً من مخرج غابات مارين صعوداً حتى القلعة.</color></b> "
+"entities.interactives.resourceNodes.farming.farmableGroundData.statusStunted","Stunted","متقزمة"
 "entities.npcs.enemies.plagued.tornRetcher.Name","Torn Retcher","متقيئ مسوخ"
-"entities.npcs.friendly.vendors.danos.projects.structures.orumMasonry.description","Danos will finish building <b><color=#F2E6BD>the Masonry</color></b>",
-"entities.npcs.friendly.windowDressing.sacrament.risha.name","Risha",
-"entities.interactives.generalInteractives.fallenEmberOfferingGeneralInteractable.assetAnotherPlayerInteractingHintRef","Another player is currently making an offering.",
-"entities.interactives.resourceNodes.farming.farmableGroundData.statusNeedsWater","Needs Water",
-"entities.interactives.levelInteractives.savorBomb.pickUpHint","Pick up bomb",
-"entities.npcs.friendly.windowDressing.sacrament.bellopTheLaughingGuy.name","Bellop",
-"entities.npcs.friendly.vendors.danos.projects.structures.painterScaffolding.name","Painter Scaffolding",
-"entities.npcs.friendly.quest.bornGod.myrna.name","Steward Myrna",
+"entities.npcs.friendly.vendors.danos.projects.structures.orumMasonry.description","Danos will finish building <b><color=#F2E6BD>the Masonry</color></b>","سينهي دانوس بناء <b><color=#F2E6BD>ورشة البناء</color></b>"
+"entities.npcs.friendly.windowDressing.sacrament.risha.name","Risha","ريشا"
+"entities.interactives.generalInteractives.fallenEmberOfferingGeneralInteractable.assetAnotherPlayerInteractingHintRef","Another player is currently making an offering.","لاعب آخر يقدّم قرباناً حالياً."
+"entities.interactives.resourceNodes.farming.farmableGroundData.statusNeedsWater","Needs Water","بحاجة إلى ري"
+"entities.interactives.levelInteractives.savorBomb.pickUpHint","Pick up bomb","التقاط القنبلة"
+"entities.npcs.friendly.windowDressing.sacrament.bellopTheLaughingGuy.name","Bellop","بيلوب"
+"entities.npcs.friendly.vendors.danos.projects.structures.painterScaffolding.name","Painter Scaffolding","سقالات الرسام"
+"entities.npcs.friendly.quest.bornGod.myrna.name","Steward Myrna","الوكيلة ميرنا"
 "entities.interactives.resourceNodes.farming.farmableGroundData.stageEmpty","Empty","فارغ"
-"entities.items.houseItems.short.generalCraftorPickupHintRecordRef","Craft or [block] to pick it up",
-"entities.npcs.friendly.vendors.danos.projects.vendors.mirabelleAndMeriweather.level5description","A more advanced <b><color=#F2E6BD>Sewing Table</color></b> allows for crafting even stronger cloth and leather armors. An improved <b><color=#F2E6BD>Tanning Rack</color></b> and <b><color=#F2E6BD>Spinning Wheel</color></b> will refine materials even faster than before. Mira and Meri will also be able to offer a wider variety of items to buy.",
+"entities.items.houseItems.short.generalCraftorPickupHintRecordRef","Craft or [block] to pick it up","اصنع أو [block] للالتقاط"
+"entities.npcs.friendly.vendors.danos.projects.vendors.mirabelleAndMeriweather.level5description","A more advanced <b><color=#F2E6BD>Sewing Table</color></b> allows for crafting even stronger cloth and leather armors. An improved <b><color=#F2E6BD>Tanning Rack</color></b> and <b><color=#F2E6BD>Spinning Wheel</color></b> will refine materials even faster than before. Mira and Meri will also be able to offer a wider variety of items to buy.","تتيح <b><color=#F2E6BD>طاولة خياطة</color></b> أكثر تقدماً صناعة دروع قماشية وجلدية أقوى. وسيُكرِّر <b><color=#F2E6BD>منشر الدباغة</color></b> و<b><color=#F2E6BD>عجلة الغزل</color></b> المحسّنان المواد أسرع من ذي قبل. وستتمكن ميرا وميري أيضاً من عرض تشكيلة أوسع من العناصر للبيع."
 "entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.secondCrucibleStatue.name","Trial of the Horde","محنة الحشد"
-"entities.npcs.friendly.windowDressing.sacrament.elga.name","Elga",
-"entities.npcs.friendly.vendors.danos.projects.vendors.gordon.level6description","Gordon will be able to offer a wider variety of <b><color=#F2E6BD>ingredients</color></b> and <b><color=#F2E6BD>cooked meals.</color></b> A more advanced <b><color=#F2E6BD>Stove</color></b> will allow for cooking even <b><color=#F2E6BD>more advanced meals.</color></b>",
-"entities.interactives.resourceNodes.farming.farmableGroundData.stagePrime","Prime",
-"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fourthCrucibleStatue.name","4th Trial Statue",
-"entities.npcs.friendly.vendors.danos.projects.structures.mountainPassElevator.description","Danos will repair the </color></b>old elevator which once carried passengers from near the bottom of the bridge all the way up to Nameless Pass.</color></b> ",
-"entities.npcs.friendly.vendors.danos.projects.structures.mountainPassElevator.name","Mountain Pass Elevator",
-"entities.npcs.friendly.vendors.danos.projects.vendors.grinnich.level6description","Grinnich will be able to offer a wider variety of <b><color=#F2E6BD>items</color></b> and <b><color=#F2E6BD>utilities.</color></b>",
-"entities.items.houseItems.short.generalResearchorPickupHintRecordRef","Research or [block] to pick it up",
-"entities.npcs.friendly.windowDressing.sacrament.ladyYsanne.name","Lady Ysanne",
-"entities.items.houseItems.short.generalRefineorPickupHintRecordRef","Refine or [block] to pick it up",
-"entities.npcs.friendly.vendors.danos.projects.vendors.danos.level5description","Danos will upgrade the <b><color=#F2E6BD>Scribe Table</color></b> and sell more advanced crafting tables and refineries. Allows for development of Filmore, Whittacker, Mira and Meri, Ilaria and Eleanor upgrades.",
+"entities.npcs.friendly.windowDressing.sacrament.elga.name","Elga","إلغا"
+"entities.npcs.friendly.vendors.danos.projects.vendors.gordon.level6description","Gordon will be able to offer a wider variety of <b><color=#F2E6BD>ingredients</color></b> and <b><color=#F2E6BD>cooked meals.</color></b> A more advanced <b><color=#F2E6BD>Stove</color></b> will allow for cooking even <b><color=#F2E6BD>more advanced meals.</color></b>","سيتمكن غوردون من عرض تشكيلة أوسع من <b><color=#F2E6BD>المكونات</color></b> و<b><color=#F2E6BD>الوجبات المطهوة.</color></b> وسيتيح <b><color=#F2E6BD>موقد</color></b> أكثر تقدماً طهي <b><color=#F2E6BD>وجبات أكثر تقدماً.</color></b>"
+"entities.interactives.resourceNodes.farming.farmableGroundData.stagePrime","Prime","في أوج نضجها"
+"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fourthCrucibleStatue.name","4th Trial Statue","تمثال المحنة الرابع"
+"entities.npcs.friendly.vendors.danos.projects.structures.mountainPassElevator.description","Danos will repair the </color></b>old elevator which once carried passengers from near the bottom of the bridge all the way up to Nameless Pass.</color></b> ","سيُصلح دانوس </color></b>المصعد القديم الذي كان ينقل الركاب يوماً من قرب أسفل الجسر صعوداً حتى الممر المجهول.</color></b> "
+"entities.npcs.friendly.vendors.danos.projects.structures.mountainPassElevator.name","Mountain Pass Elevator","مصعد الممر الجبلي"
+"entities.npcs.friendly.vendors.danos.projects.vendors.grinnich.level6description","Grinnich will be able to offer a wider variety of <b><color=#F2E6BD>items</color></b> and <b><color=#F2E6BD>utilities.</color></b>","سيتمكن غرينيتش من عرض تشكيلة أوسع من <b><color=#F2E6BD>العناصر</color></b> و<b><color=#F2E6BD>المرافق.</color></b>"
+"entities.items.houseItems.short.generalResearchorPickupHintRecordRef","Research or [block] to pick it up","ابحث أو [block] للالتقاط"
+"entities.npcs.friendly.windowDressing.sacrament.ladyYsanne.name","Lady Ysanne","السيدة إيسان"
+"entities.items.houseItems.short.generalRefineorPickupHintRecordRef","Refine or [block] to pick it up","كرّر أو [block] للالتقاط"
+"entities.npcs.friendly.vendors.danos.projects.vendors.danos.level5description","Danos will upgrade the <b><color=#F2E6BD>Scribe Table</color></b> and sell more advanced crafting tables and refineries. Allows for development of Filmore, Whittacker, Mira and Meri, Ilaria and Eleanor upgrades.","سيُرقّي دانوس <b><color=#F2E6BD>طاولة النَسّاخ</color></b> ويبيع طاولات صناعة ومصافي أكثر تقدماً. يتيح تطوير ترقيات فيلمور وويتكر وميرا وميري وإيلاريا وإليانور."
 "entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.thirdCrucibleStatue.name","Trial of the Wicked","محنة الأشرار"
 "entities.interactives.resourceNodes.farming.farmableGroundData.statusPlagued","Plagued","موبوءة"
-"entities.npcs.friendly.vendors.danos.projects.structures.squareBeggarConnection.name","Square Beggar Connection",
-"entities.npcs.enemies.types.devout","The Devout",
-"entities.npcs.enemies.types.hollowborn","Hollowborn",
-"entities.npcs.enemies.types.inquisition","The Inquisition",
-"entities.npcs.enemies.types.deadtide","Deadtide",
-"entities.animActivity.playGuitar.assetInteractionPopupRef","Play",
+"entities.npcs.friendly.vendors.danos.projects.structures.squareBeggarConnection.name","Square Beggar Connection","ممر الساحة إلى زقاق المتسولين"
+"entities.npcs.enemies.types.devout","The Devout","المتعبّدون"
+"entities.npcs.enemies.types.hollowborn","Hollowborn","مواليد الفراغ"
+"entities.npcs.enemies.types.inquisition","The Inquisition","محاكم التفتيش"
+"entities.npcs.enemies.types.deadtide","Deadtide","المد الميت"
+"entities.animActivity.playGuitar.assetInteractionPopupRef","Play","عزف"
