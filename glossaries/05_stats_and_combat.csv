@@ -59,3 +59,17 @@ Rage (status),الغضب,حالة
 Power (StatPower),القدرة,إحصائية StatPower
 Channeling,التوجيه السحري,توجيه التعاويذ
 Perfect Hit,الضربة المثالية / ضربة مثالية,توقيت مثالي عند جمع الموارد
+Charged Attack,الهجوم المشحون / هجوماً مشحوناً / هجوم مشحون,
+Perfect Charged Attack,هجوماً مشحوناً مثالياً / الهجوم المشحون المثالي,
+Basic Attack,هجوماً أساسياً / الهجوم الأساسي / الهجمات الأساسية,
+Running Attack,هجوماً أثناء الركض / الهجوم أثناء الركض,
+Perfect Dodge,التفادي المثالي / تفادياً مثالياً,
+Massive Poise Damage,ضرر ثبات هائل,
+Heavy Poise Damage,ضرر ثبات كبير,
+Focus Cost,تكلفة التركيز,
+Attack Range,مدى الهجوم,
+Regainable Health,الصحة المستردة,
+Unit (distance),وحدة / وحدات,وحدة المسافة في أوصاف الرونات
+Rune Attack,هجوم الرون,
+Spell (rune category),تعويذة / التعاويذ,
+Skill (rune category),مهارة / المهارات / مهارات,

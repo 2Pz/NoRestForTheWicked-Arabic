@@ -299,3 +299,70 @@ Perfect Hit,الضربة المثالية / ضربة مثالية,توقيت م�
 Consumable,مستهلَك / المستهلكات,عنصر يُستهلك
 Training Dummy,دمية التدريب,
 Trial Statue,تمثال المحنة,تماثيل محن البوتقة
+Power Armor,درع الصمود,حالة تمنع مقاطعة الحركة
+Strong Power Armor,درع الصمود المعزز,
+Uninterruptible,غير قابل للمقاطعة,
+Savagery,الضراوة / ضراوة,حالة البربري
+Bastion (status),المعقل,حالة الفارس
+Spirit Blade,النصل الروحي / نصل روحي / النصال الروحية,حالة الحارس (Sentinel)
+Vulnerability,الانكشاف,حالة سلبية تزيد الضرر المتلقى
+Weak (status),الضعف,حالة سلبية
+Mend (status),الالتئام,علاج تدريجي
+Cloaked,التخفّي,
+Withdrawal,أعراض الانسحاب,بعد اللذة
+Savor,لذة / اللذة / السافور,مخدّر ومكافأة القاتل
+Carapace,الدرقة,حالة المتوحش (Brute)
+Arc Charge,الشحنة القوسية / الشحنات القوسية,الصليبي
+Stormsurge,هيجان العاصفة,
+Struck Earth,الأرض المصعوقة / أرض مصعوقة,
+Winter's Bite,عضة الشتاء,
+Frozen Ground,الأرض المتجمدة / أرض متجمدة,
+Radiant Fire,النار المتألقة,
+Blood Blob,كتلة الدم / كتل الدم,
+Serration,التسنّن,
+Fortress (status),الحصن / حصن,
+Needle Thread,خيط الإبرة,
+Infused Strike - Cold,الضربة المشحونة - برد,
+Nearby (status),القريب / القريبين / القريبون / قريب,
+Charged Attack,الهجوم المشحون / هجوماً مشحوناً / هجوم مشحون,
+Perfect Charged Attack,هجوماً مشحوناً مثالياً / الهجوم المشحون المثالي,
+Basic Attack,هجوماً أساسياً / الهجوم الأساسي / الهجمات الأساسية,
+Running Attack,هجوماً أثناء الركض / الهجوم أثناء الركض,
+Perfect Dodge,التفادي المثالي / تفادياً مثالياً,
+Massive Poise Damage,ضرر ثبات هائل,
+Heavy Poise Damage,ضرر ثبات كبير,
+Focus Cost,تكلفة التركيز,
+Attack Range,مدى الهجوم,
+Regainable Health,الصحة المستردة,
+Unit (distance),وحدة / وحدات,وحدة المسافة في أوصاف الرونات
+Rune Attack,هجوم الرون,
+Spell (rune category),تعويذة / التعاويذ,
+Skill (rune category),مهارة / المهارات / مهارات,
+Oddity,غريبة / الغرائب,تذكارات الزعماء تُباع لفينلي
+Pipe (off-hand),غليون,عنصر لليد الثانوية
+Tome (off-hand),مجلد,
+Fertilizer,سماد,
+Compost,سماد عضوي,
+Nettle Draught,شراب القُرّاص,
+Tilled Plot,قطعة أرض محروثة,
+Adept (tier),الماهر,مستوى الأدوات والطاولات
+Novice (tier),المبتدئ,مستوى الأدوات
+Apprentice (tier),المبتدئ,
+Plagued Offering,قربان موبوء,
+Whisper Shard,شظية الهمسة,
+Armor Mannequin,دمية عرض الدروع,
+The Many (boss),الكثيرون / الكثيرين,زعيم
+Sayer,الناطق / القائل,
+Seline's Keepers,حراس سيلين,
+Cerim Reliquary,خزانة رفات السيريم,
+The Seethe,الغليان,مكان
+Myrfall,ميرفال / مايرفول,
+Waithe,وايث,
+Kylesh,كايليش,
+Moorholm,مورهولم,
+Isle of Kull,جزيرة كول,
+Sparrowfall,سبارو فول,فصيل من الداشا
+Shattered Hand,اليد المحطمة,أرخبيل
+Litany of Time,ابتهالات الزمن,
+Tidewarden,حارس المد,عتاد المد الميت
+Deadtide,المد الميت,
