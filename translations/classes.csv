@@ -77,9 +77,9 @@
 "classes.wraithName","Wraith","شبح"
 "classes.keywords.iceShards","Ice Shards",
 "classes.keywords.tempestSpheres","Tempest Spheres",
-"classes.keywords.thorns","Thorns",
+"classes.keywords.thorns","Thorns","أشواك"
 "classes.keywords.infection","Infection",
-"classes.keywords.burn","Burn",
+"classes.keywords.burn","Burn","احتراق"
 "classes.keywords.freeze","Freeze",
 "classes.keywords.shock","Shock",
 "classes.factions.factionHuntersName","Hunters' Guild",
@@ -92,11 +92,11 @@
 "classes.lancerDescription","Mocked description for Lancer.",
 "classes.factions.factionHouseOfBornGodName","House of the Born God",
 "classes.factions.factionSacramentGuardName","Sacrament Guard",
-"classes.ui.slot","Slot",
+"classes.ui.slot","Slot","خانة"
 "classes.ui.traits","Traits",
 "classes.ui.swapTrait","Swap Trait",
 "classes.ui.traitClass","Trait class:",
-"classes.ui.unlockTrait","Unlock",
+"classes.ui.unlockTrait","Unlock","فتح"
 "classes.ui.noTraitsMessage","You haven’t unlocked any traits yet.
 Traits are unlocked by leveling up any class.",
 "classes.ui.viewClass","View class",

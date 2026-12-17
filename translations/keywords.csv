@@ -126,82 +126,89 @@ Focus Gain reduced","زيادة تجدد التحمل
 "keywords.sets.lifesteal.Description","Lifesteal",
 "keywords.sets.rangedDamage.Description","Ranged Damage",
 "keywords.sets.meleeDamage.Description","Melee Damage",
-"keywords.facets.purified.Name","Purified",
-"keywords.facets.frantic.Name","Frantic",
-"keywords.facets.ritualistic.Name","Ritualistic",
+"keywords.facets.purified.Name","Purified","مُطهر"
+"keywords.facets.frantic.Name","Frantic","محموم"
+"keywords.facets.ritualistic.Name","Ritualistic","شعائري"
 "keywords.facets.nimble.Description","Stamina Cost reduced",
 "keywords.facets.mundane.Description","Damage increased
-Focus Gain reduced",
-"keywords.facets.agile.Name","Agile",
+Focus Gain reduced","زيادة الضرر
+تقليل اكتساب التركيز"
+"keywords.facets.agile.Name","Agile","مرن"
 "keywords.facets.meditative.Description","Focus Gain increased",
-"keywords.facets.rapid.Name","Rapid",
+"keywords.facets.rapid.Name","Rapid","خاطف"
 "keywords.facets.durable.Description","Durability increased",
 "keywords.sets.maxHealth.Description","Max Health",
-"keywords.facets.mundane.Name","Mundane",
-"keywords.sets.physicalDamage.Description","Physical Damage",
-"keywords.facets.meditative.Name","Meditative",
-"keywords.facets.heavy.Name","Heavy",
-"keywords.facets.blunt.Name","Blunt",
+"keywords.facets.mundane.Name","Mundane","عادي"
+"keywords.sets.physicalDamage.Description","Physical Damage","الضرر الجسدي"
+"keywords.facets.meditative.Name","Meditative","تأملي"
+"keywords.facets.heavy.Name","Heavy","ثقيل"
+"keywords.facets.blunt.Name","Blunt","كليل"
 "keywords.sets.maxStamina.Description","Max Stamina",
-"keywords.facets.bulky.Name","Bulky",
-"keywords.stats.healthRally.Name","Regainable Health",
-"keywords.facets.indestructible.Description","Durability removed",
-"keywords.facets.sharp.Name","Sharp",
-"keywords.facets.stable.Name","Stable",
-"keywords.facets.dense.Name","Dense",
+"keywords.facets.bulky.Name","Bulky","ضخم"
+"keywords.stats.healthRally.Name","Regainable Health","الصحة المستردة"
+"keywords.facets.indestructible.Description","Durability removed","لا يفقد المتانة أبداً"
+"keywords.facets.sharp.Name","Sharp","مسنن"
+"keywords.facets.stable.Name","Stable","مستقر"
+"keywords.facets.dense.Name","Dense","كثيف"
 "keywords.facets.rapid.Description","Attack Speed increased
-Stamina Regen reduced",
+Stamina Regen reduced","زيادة سرعة الهجوم
+تقليل تجدد التحمل"
 "keywords.facets.ritualistic.Description","Focus Gain increased
-Stamina Cost increased",
-"keywords.stats.healthRally.Description","After taking damage character can regain lost health by dealing damage to enemies",
+Stamina Cost increased","زيادة اكتساب التركيز
+زيادة تكلفة التحمل"
+"keywords.stats.healthRally.Description","After taking damage character can regain lost health by dealing damage to enemies","بعد تلقي الضرر، يمكنك استعادة الصحة المفقودة بإلحاق الضرر بالأعداء"
 "keywords.facets.clumsy.Description","Damage increased
-Attack Speed reduced",
-"keywords.facets.durable.Name","Durable",
-"keywords.facets.razor.Name","Razor",
-"keywords.facets.insulated.Name","Insulated",
+Attack Speed reduced","زيادة الضرر
+تقليل سرعة الهجوم"
+"keywords.facets.durable.Name","Durable","متين"
+"keywords.facets.razor.Name","Razor","قاطع"
+"keywords.facets.insulated.Name","Insulated","معزول"
 "keywords.facets.flaming.Description","Gain Fire Infusion",
 "keywords.facets.bulky.Description","Poise Defense increased
 Weight increased",
-"keywords.facets.indestructible.Name","Indestructible",
-"keywords.facets.festering.Name","Festering",
+"keywords.facets.indestructible.Name","Indestructible","منيع"
+"keywords.facets.festering.Name","Festering","متقيح"
 "keywords.facets.insulated.Description","Lightning Resistance increased",
 "keywords.facets.frantic.Description","Movement Speed increased",
-"keywords.sets.healing.Description","Healing",
-"keywords.facets.mystic.Name","Mystic",
-"keywords.facets.quick.Name","Quick",
+"keywords.sets.healing.Description","Healing","العلاج"
+"keywords.facets.mystic.Name","Mystic","غامض"
+"keywords.facets.quick.Name","Quick","سريع"
 "keywords.facets.sharp.Description","Critical Damage increased",
 "keywords.facets.voltaic.Description","Gain Lightning Infusion",
-"keywords.facets.frostwoven.Name","Frostwoven",
+"keywords.facets.frostwoven.Name","Frostwoven","منسوج بالصقيع"
 "keywords.facets.reliable.Description","Damage increased
 Poise Damage increased
-Critical Chance removed",
+Critical Chance removed","زيادة الضرر
+زيادة ضرر الثبات
+إزالة فرصة الضربة الحرجة"
 "keywords.facets.keen.Description","Critical Chance increased",
 "keywords.sets.spellDamage.Description","Spell Damage",
-"keywords.facets.frigid.Name","Frigid",
-"keywords.facets.nimble.Name","Nimble",
+"keywords.facets.frigid.Name","Frigid","قارس"
+"keywords.facets.nimble.Name","Nimble","رشيق"
 "keywords.sets.skillDamage.Description","Skill Damage",
 "keywords.facets.quick.Description","Attack Speed increased",
 "keywords.facets.blunt.Description","Poise Damage increased",
-"keywords.facets.voltaic.Name","Voltaic",
+"keywords.facets.voltaic.Name","Voltaic","صاعق"
 "keywords.facets.razor.Description","Gain Bleed Infusion",
 "keywords.facets.stable.Description","Poise Defense increased",
 "keywords.sets.maxFocus.Description","Max Focus",
-"keywords.facets.keen.Name","Keen",
+"keywords.facets.keen.Name","Keen","حاد"
 "keywords.facets.fireproof.Description","Fire Resistance increased",
-"keywords.facets.fireproof.Name","Fireproof",
+"keywords.facets.fireproof.Name","Fireproof","مقاوم للنار"
 "keywords.facets.festering.Description","Gain Plague Infusion",
 "keywords.facets.purified.Description","Plague Resistance increased",
 "keywords.facets.dense.Description","Physical Resistance increased",
-"keywords.sets.criticalDamage.Description","Critical Damage",
+"keywords.sets.criticalDamage.Description","Critical Damage","ضرر الضربة الحرجة"
 "keywords.facets.agile.Description","Stamina Regen increased",
 "keywords.facets.frigid.Description","Gain Ice Infusion",
 "keywords.facets.frostwoven.Description","Ice Resistance increased",
 "keywords.facets.mystic.Description","Innate Focus increased",
-"keywords.facets.flaming.Name","Flaming",
-"keywords.facets.reliable.Name","Reliable",
+"keywords.facets.flaming.Name","Flaming","مشتعل"
+"keywords.facets.reliable.Name","Reliable","موثوق"
 "keywords.facets.heavy.Description","Damage increased
-Attack Stamina Cost increased",
-"keywords.facets.clumsy.Name","Clumsy",
+Attack Stamina Cost increased","زيادة الضرر
+زيادة تكلفة تحمل الهجوم"
+"keywords.facets.clumsy.Name","Clumsy","أخرق"
 "keywords.sets.retaliation.Description","Retaliation",
 "keywords.sets.attackSpeed.Description","Attack Speed",
 "keywords.sets.movementSpeed.Description","Movement Speed",

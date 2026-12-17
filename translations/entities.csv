@@ -830,7 +830,7 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.friendly.quest.scuttlers.marBettis.name","Mar Bettis",
 "entities.npcs.friendly.quest.bornGod.amabel.name","Amabel",
 "entities.npcs.friendly.quest.sacramentGuard.gaffin.name","Sutler Gaffin",
-"entities.npcs.friendly.windowDressing.sacrament.dossROF.name","Doss",
+"entities.npcs.friendly.windowDressing.sacrament.dossROF.name","Doss","دوس"
 "entities.npcs.friendly.quest.severedHand.bickel.name","Bickel",
 "entities.npcs.friendly.quest.hunters.livia.name","Livia",
 "entities.npcs.friendly.quest.hunters.hew.name","Hew",
@@ -849,7 +849,7 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.friendly.quest.sacramentGuard.hasker.name","Lieutenant Hasker",
 "entities.npcs.friendly.quest.hunters.ynes.name","Kennelmaster Ynes",
 "entities.npcs.friendly.quest.sacramentGuard.morne.name","Corporal Morne",
-"entities.npcs.friendly.quest.scuttlers.temon.name","Quartermaster Temon",
+"entities.npcs.friendly.quest.scuttlers.temon.name","Quartermaster Temon","مسؤول المؤن تيمون"
 "entities.npcs.friendly.quest.scuttlers.marGenne.name","Mar Genne",
 "entities.npcs.friendly.quest.scuttlers.marSquinn.name","Mar Squinn",
 "entities.npcs.friendly.quest.severedHand.rinTheWidow.name","Rin the Widow",
@@ -869,7 +869,7 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.friendly.windowDressing.sacrament.marnell.name","Marnell",
 "entities.interactives.resourceNodes.farming.farmableGroundData.assetNoCureHintTextRecordRef","Need a Nettle Draught",
 "entities.interactives.resourceNodes.farming.farmableGroundData.stageSeedling","Seedling",
-"entities.npcs.friendly.vendors.danos.projects.structures.gallowsScaffolding.location","Sacrament",
+"entities.npcs.friendly.vendors.danos.projects.structures.gallowsScaffolding.location","Sacrament","ساكرامنت"
 "entities.npcs.friendly.vendors.danos.projects.vendors.mirabelleAndMeriweather.level6description","A more advanced <b><color=#F2E6BD>Sewing Table</color></b> allows for crafting even stronger cloth and leather armors. An improved <b><color=#F2E6BD>Tanning Rack</color></b> and <b><color=#F2E6BD>Spinning Wheel</color></b> will refine materials even faster than before. Mira and Meri will also be able to offer a wider variety of items to buy.",
 "entities.npcs.friendly.windowDressing.sacrament.jaska.name","Jaska",
 "entities.npcs.friendly.vendors.danos.projects.vendors.whittacker.level5description","A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more advanced furniture and utilities. An improved <b><color=#F2E6BD>Sawmill</color></b> can refine wood into planks even faster than before. Whittacker will also be able to offer a wider variety of items to buy.",
@@ -901,7 +901,7 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.friendly.quest.scuttlers.marCybil.name","Mar Cybil",
 "entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.fifthCrucibleStatue.description","Unlocks the 5th Trial Statue",
 "entities.npcs.enemies.plagued.blightHeart.Name","Blight Heart",
-"entities.npcs.enemies.critters.harvesterCrab.Name","Harvester Crab",
+"entities.npcs.enemies.critters.harvesterCrab.Name","Harvester Crab","سرطان حاصد"
 "entities.npcs.friendly.vendors.danos.projects.vendors.filmore.level6description","A better <b><color=#F2E6BD>Anvil</color></b> will allow crafting more advanced weapons and armors. A larger <b><color=#F2E6BD>Furnace</color></b> will melt ore into ingots even faster than before. Fillmore will also be able to offer a wider variety of items to buy.",
 "entities.npcs.friendly.windowDressing.sacrament.quintonRandolphsSon.name","Quinton",
 "entities.interactives.resourceNodes.farming.farmableGroundData.stageMature","Mature",
@@ -912,7 +912,7 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.enemies.bounties.warricksRemnant.Name","Warrick's Remnant",
 "entities.npcs.friendly.vendors.danos.projects.structures.marinWoodElevator.description","Danos will repair the </color></b>old elevator which once carried passengers from Marin Wood exit all the way up to the Castle.</color></b> ",
 "entities.interactives.resourceNodes.farming.farmableGroundData.statusStunted","Stunted",
-"entities.npcs.enemies.plagued.tornRetcher.Name","Torn Retcher",
+"entities.npcs.enemies.plagued.tornRetcher.Name","Torn Retcher","متقيئ مسوخ"
 "entities.npcs.friendly.vendors.danos.projects.structures.orumMasonry.description","Danos will finish building <b><color=#F2E6BD>the Masonry</color></b>",
 "entities.npcs.friendly.windowDressing.sacrament.risha.name","Risha",
 "entities.interactives.generalInteractives.fallenEmberOfferingGeneralInteractable.assetAnotherPlayerInteractingHintRef","Another player is currently making an offering.",
@@ -921,10 +921,10 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.friendly.windowDressing.sacrament.bellopTheLaughingGuy.name","Bellop",
 "entities.npcs.friendly.vendors.danos.projects.structures.painterScaffolding.name","Painter Scaffolding",
 "entities.npcs.friendly.quest.bornGod.myrna.name","Steward Myrna",
-"entities.interactives.resourceNodes.farming.farmableGroundData.stageEmpty","Empty",
+"entities.interactives.resourceNodes.farming.farmableGroundData.stageEmpty","Empty","فارغ"
 "entities.items.houseItems.short.generalCraftorPickupHintRecordRef","Craft or [block] to pick it up",
 "entities.npcs.friendly.vendors.danos.projects.vendors.mirabelleAndMeriweather.level5description","A more advanced <b><color=#F2E6BD>Sewing Table</color></b> allows for crafting even stronger cloth and leather armors. An improved <b><color=#F2E6BD>Tanning Rack</color></b> and <b><color=#F2E6BD>Spinning Wheel</color></b> will refine materials even faster than before. Mira and Meri will also be able to offer a wider variety of items to buy.",
-"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.secondCrucibleStatue.name","Trial of the Horde",
+"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.secondCrucibleStatue.name","Trial of the Horde","محنة الحشد"
 "entities.npcs.friendly.windowDressing.sacrament.elga.name","Elga",
 "entities.npcs.friendly.vendors.danos.projects.vendors.gordon.level6description","Gordon will be able to offer a wider variety of <b><color=#F2E6BD>ingredients</color></b> and <b><color=#F2E6BD>cooked meals.</color></b> A more advanced <b><color=#F2E6BD>Stove</color></b> will allow for cooking even <b><color=#F2E6BD>more advanced meals.</color></b>",
 "entities.interactives.resourceNodes.farming.farmableGroundData.stagePrime","Prime",
@@ -936,8 +936,8 @@ A superior <b><color=#F2E6BD>Workbench</color></b> allows for crafting even more
 "entities.npcs.friendly.windowDressing.sacrament.ladyYsanne.name","Lady Ysanne",
 "entities.items.houseItems.short.generalRefineorPickupHintRecordRef","Refine or [block] to pick it up",
 "entities.npcs.friendly.vendors.danos.projects.vendors.danos.level5description","Danos will upgrade the <b><color=#F2E6BD>Scribe Table</color></b> and sell more advanced crafting tables and refineries. Allows for development of Filmore, Whittacker, Mira and Meri, Ilaria and Eleanor upgrades.",
-"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.thirdCrucibleStatue.name","Trial of the Wicked",
-"entities.interactives.resourceNodes.farming.farmableGroundData.statusPlagued","Plagued",
+"entities.npcs.friendly.vendors.crucibleVendor.projects.vendors.thirdCrucibleStatue.name","Trial of the Wicked","محنة الأشرار"
+"entities.interactives.resourceNodes.farming.farmableGroundData.statusPlagued","Plagued","موبوءة"
 "entities.npcs.friendly.vendors.danos.projects.structures.squareBeggarConnection.name","Square Beggar Connection",
 "entities.npcs.enemies.types.devout","The Devout",
 "entities.npcs.enemies.types.hollowborn","Hollowborn",

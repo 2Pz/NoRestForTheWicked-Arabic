@@ -3657,7 +3657,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.quintonRandolphsSon.default.sequentialLine1","What, don't recognize a member of your own city's guard?",
 "NPC.sacramentgeneric.morrisPosingThief.default.randomLine4","I'm not plundering, I'm... organizing! Taking stock of the inventory. You're one to talk - you look like a right plunderer yourself.",
 "NPCs.sacramentGeneric.guards.gerris.beforeSpeech.interaction1Line1","If you insist on staying in Sacrament, the least you can do is hear the Governor out in the town square.",
-"NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.rotatingEavesdrop3","Sacrament stands.",
+"NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.rotatingEavesdrop3","Sacrament stands.","ساكرامنت صامدة."
 "NPCs.sacramentGeneric.beggars.amaranthTheCommunityChestBeggar.afterAllRoadsLead.randomLine2","When I peddled that drunk's pendant, for a moment I held the silver in my hands... The weight of it! It made my arms sore!",
 "NPCs.quests.rootsThatBind.marinVillagers.kova.afterMountainBreach.eavesdrop","It's as if a kind of doom has always followed Ellsworth...",
 "NPCs.sacramentGeneric.guards.kuro.afterBreach.interactLine3","Just to see. To know for myself, if anyone survived. Greyol, Brynne... My mentor Lurna.",
@@ -3684,7 +3684,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.elga.learlTristanFinal.randomLine1","I've had a revelation. I've found my match - fortune! Acres of glittering gold, that's who I'm meant to marry! Never mind all these sods around here.",
 "NPCs.sacramentVendors.enchantressEleanor.rotatingEavesdrop4","Your mother was wrong - you should play with fire.",
 "NPCs.sacramentGeneric.elga.eavesdrop1","No such thing as too shiny if it's going on me!",
-"NPCs.sacramentGeneric.sashaTheWasherwoman.afterROFJointInteract.eavesdrop3","…",
+"NPCs.sacramentGeneric.sashaTheWasherwoman.afterROFJointInteract.eavesdrop3","…","..."
 "NPCs.sacramentGeneric.orumTheStonemason.afterCrucible.interaction2Line4","You’d be surprised what one can overhear in a cemetery.",
 "NPCs.quests.rootsThatBind.marinVillagers.tali.afterQuestFirstInteractLine1","Some people say Marin Village was named after Marin Woods. But some people say it's the other way around.",
 "NPCs.sacramentVendors.builderDanos.firstInteractNewLine4","Most days you'll find me near there in the town square. Maker Danos. I can repair anything with the right materials, except laziness.",
@@ -3746,7 +3746,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPC.sacramentgeneric.morrisPosingThief.AfterRaven.randomLine2","Raven? Is he an author? Can't say I've heard of him. And my own collection is vast. Puts this whole place to shame.",
 "NPCs.sacramentVendors.rareItemsMerchantFinley.afterRatsAndRaiders.interactionLine2","Or simply mold and rot like bread.",
 "NPC.sacramentGeneric.callunJadedCleric.after1stBornGod.firstSequentialInteract2","Orison Haley is a good man, I think... Being slowly crushed beneath a stone the size of the heavens. But a good man.",
-"NPCs.sacramentGeneric.guards.sarin.randomeavesdrop2","The eyes of the city. ",
+"NPCs.sacramentGeneric.guards.sarin.randomeavesdrop2","The eyes of the city. ","عيون المدينة الساهرة."
 "NPCs.sacramentGeneric.lukaTheCombativeMan.caged.retalk","Of course, with the reputation I have, magistrate might keep me in here quite a while. If he's even brave enough to sentence me.",
 "NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.randomLine1","I guess it's kinda fun when you think about it. Wearing all that armor, marching around.",
 "NPCs.sacramentGeneric.guards.druo.eavesdrop4","These streets are too quiet.",
@@ -3828,7 +3828,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.orumTheStonemason.afterCrucible.interaction2Line2","My family chiseled every grave you see outside. Why, these two hands even shaped the grave of Annora Bolein herself!",
 "NPCs.sacramentGeneric.orumTheStonemason.afterInquisition.Retalk","Maybe Maker Danos just wants all of Sacrament's noble dead honored in a big stinkin' pile.",
 "NPCs.sacramentGeneric.orumTheStonemason.afterRepairing.Retalk2","And may god strike me and my masonry down if these ain't the finest damn stones in all of Sacra.",
-"NPCs.sacramentGeneric.guards.pallos.interaction0","Gods I'm hungry.",
+"NPCs.sacramentGeneric.guards.pallos.interaction0","Gods I'm hungry.","يا إلهي، كم أنا جائع."
 "NPCs.sacramentVendors.farmerWill.sacramentFirstInteractionLine5","You'll need the right tools - I can sell you those too, for a fair price - and... well, it takes a bit of patience.",
 "NPCs.sacramentGeneric.orisonHaleyTheAbbot.openingChurchRetalkLine1","Even when God answers our prayers, it’s never quite how we expected, is it?",
 "NPCs.quests.spilledBlood.plagueSystemKickoffNew.roan.retalkLine1","Far be it for me to command your efforts, Cerim, but we’ve no one else. Help Winnick or Ellsworth. Help the Watcher.",
@@ -3973,7 +3973,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.pioTheNaturePainter.retalk","Time to start another. It is all one work, one piece, only the canvas changes...",
 "NPC.sacramentgeneric.jonathanGrievingHusband.InitialPresentation.SequentialEavesdrop1","Hello, Bella, it's me again. I have some wonderful news to tell you. I... I'll be leaving Sacra soon!",
 "NPCs.sacramentGeneric.marnell.eavesdrop4","Why won't the words come?",
-"NPCs.quests.holdstates.ellsworth.inCemeteryAfterMountainGateBreach.interaction1Line5","I need to... find my daughter.",
+"NPCs.quests.holdstates.ellsworth.inCemeteryAfterMountainGateBreach.interaction1Line5","I need to... find my daughter.","وعليّ أن... أجد ابنتي."
 "NPCs.quests.spilledBlood.plagueSystemKickoffNew.watcher.interaction1Line4","Burn your belongings in a sickened flame to strengthen the plague’s ferocity. And its rewards.",
 "NPCs.sacramentGeneric.balwinTheRichDrunk.afterEllsworthSpeech.eavesdrop1","It's simply despicable, I've been robbed...!",
 "NPC.sacramentgeneric.jonathanGrievingHusband.InitialPresentation.SequentialEavesdrop2","They've offered me the post in Bayscathe. The one I was telling you about. They seem very eager to have me!",
@@ -4040,10 +4040,10 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.orumTheStonemason.afterCrucible.eavesdrop1","It’ll take weeks to put this right...",
 "NPCs.sacramentGeneric.guards.sarin.randomeavesdrop4","It's a grim duty this one.",
 "NPCs.quests.rootsThatBind.marinVillagers.tali.afterQuestThirdInteractLine4","My uncle fishes there all the time, catches bass and trout, we actually call them marani. Sounds kinda like Marin Village, right?",
-"NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.rotatingEavesdrop2","On patrol.",
+"NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.rotatingEavesdrop2","On patrol.","في دورية حراسة."
 "NPCs.sacramentVendors.carolineTheInnkeeper.eavesdrop7","What'll it be, then?",
 "npcCarolineUponExitingMenu_Line3","Keep that belly filled!",
-"NPCs.sacramentVendors.carolineTheInnkeeper.afterRTB.interact1Line2","Why can’t the lot of you just be civil? One god, one king, simple as that.",
+"NPCs.sacramentVendors.carolineTheInnkeeper.afterRTB.interact1Line2","Why can’t the lot of you just be civil? One god, one king, simple as that.","لماذا لا يتحلى جمعكم ببعض التحضر؟ إله واحد، وملك واحد، الأمر بهذه البساطة."
 "NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.randomLine2","And a salute for you. And a salute for him. And a salute for me.",
 "NPC.sacramentGeneric.callunJadedCleric.afterMountainBreach.newEavesdrop2","Now the Madrigal will see what's become of Caylen.",
 "NPCs.sacramentVendors.carolineTheInnkeeper.eavesdrop6","Damn drafty. Did you shut the door behind you?",
@@ -4131,7 +4131,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.gregorTheRamblingFarmer.interaction18","821. The mainland promised to send fresh loads of grain stock. Sent soldiers instead. Hmph. Nothing grows under a boot.",
 "NPCs.sacramentGeneric.pioTheNaturePainter.afterFaithAndFlame.givePainting","I see your interest, traveler, and we all deserve to have our longings fulfilled. It is yours.",
 "NPCs.sacramentGeneric.gustavTheGravedigger.eavesdrop2","We all go in the ground.",
-"NPCs.sacramentVendors.carolineTheInnkeeper.afterWS.interact1Line2","Other husbands wander in stinking of cheap perfume. Mine comes home smelling of cheese and jam.",
+"NPCs.sacramentVendors.carolineTheInnkeeper.afterWS.interact1Line2","Other husbands wander in stinking of cheap perfume. Mine comes home smelling of cheese and jam.","الأزواج الآخرون يعودون ورائحتهم تفوح بالعطور الرخيصة. أما زوجي فيعود ورائحته جبن ومربى."
 "NPCs.sacramentVendors.farmerWill.sewersEavesdrop6","Maybe it’s not so bad down here.",
 "NPCs.sacramentGeneric.bellopTheLaughingGuy.default.rotatingEavesdrop1","I can't get it out of my head...",
 "NPCs.sacramentGeneric.prisoners.halericTheSkittish.afterFaithAndFlame.interaction3","They buried Ava in a ditch. But not soon enough... Governor's daughter got her own tower and an early pardon. Me? All I got was pox.",
@@ -4165,7 +4165,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.quintonRandolphsSon.default.sequentialLine2","Don't worry, if you want to join, it's easy. You just gotta sit down right on a sharp stick!",
 "NPCs.sacramentVendors.carolineTheInnkeeper.afterRTB.interact1Line1","Trouble in Marin Woods? Pfft, maybe you’re the trouble. Like them Dasha, or the Governor’s daughter.",
 "NPCs.sacramentGeneric.valTheHavenportMerchant.arrangeMeeting.interact1","Hello, traveler, what can I do for you? Or who can I do for you? Hehe.",
-"NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.rotatingEavesdrop1","On point.",
+"NPCs.sacramentGeneric.quintonRandolphsSon.afterSalutedBack.rotatingEavesdrop1","On point.","على أهبة الاستعداد."
 "npcDossSPMarket3_Line1","Oof - is this harassment? Are you drunk? Or merely sick of walking about on unbroken legs?",
 "NPCs.sacramentVendors.rareItemsMerchantFinley.afterWeepingSisters.interactionLine2","You'd have to ask the ancient Dasha. I would but... we're not on speaking terms.",
 "NPCs.sacramentGeneric.frella.randomLine2","Every face in Sacrament deserves love. You just have to find... the right kind of love.",
@@ -4187,12 +4187,12 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentVendors.farmerWill.menuExit1","Oh, well, goodbye.",
 "NPCs.sacramentGeneric.marnell.afterBreach.eavesdrop3","There is poetry in horror.",
 "NPCs.sacramentGeneric.marnell.afterBreach.randomLine1","The breach of the Gate was horrific — but also beautiful, in a sort of dark, melancholy way.",
-"NPCs.sacramentGeneric.bellopTheLaughingGuy.talk4.interactionLine1","…",
+"NPCs.sacramentGeneric.bellopTheLaughingGuy.talk4.interactionLine1","…","..."
 "NPCs.sacramentGeneric.risha.firstInteract.sequentialLine3","You should have seen it. Thousands of ribbons, curling in the air - blue as lightning! - when they carried his bier through the streets.",
 "NPCs.quests.rootsThatBind.marinVillagers.tali.duringQuestInteraction","Pay attention...",
 "NPCs.sacramentGeneric.balwinTheRichDrunk.afterAmaranth.interaction5","...Yes, I, I did do that. I remember now.",
 "NPCs.sacramentGeneric.jeniaTheNihilist.afterBreach.interaction1","That Madrigal got everything she deserved. Now I'm just waiting for the day when you get yours.",
-"NPCs.sacramentGeneric.AldenTheCaretaker.sacrament.interaction2Line2","I promised her - I promised <i>them</i> I wouldn’t return to Marin empty-handed.",
+"NPCs.sacramentGeneric.AldenTheCaretaker.sacrament.interaction2Line2","I promised her - I promised <i>them</i> I wouldn’t return to Marin empty-handed.","لقد قطعتُ لها عهداً... عاهدتُ <i>أهل قريتي</i> ألا أعود إلى مارين صفر اليدين."
 "NPCs.sacramentGeneric.quintonRandolphsSon.default.retalk1","Square those shoulders! Don't spill your soup! And don't talk back to me, young man!",
 "NPCs.sacramentVendors.farmerWill.ellsworthSpeechInteractionLine2","No. Why would he have mentioned me? I... don't know why I said that.",
 "NPCs.sacramentVendors.enchantressEleanor.afterEllsworthSpeech.interactLine1","Ellsworth has done much for the Dasha. But he is only one man.",
@@ -4209,7 +4209,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.balwinTheRichDrunk.afterEllsworthSpeech.firstInteraction1","Cerim, you have eyes about town... Have you seen it?",
 "NPCs.sacramentGeneric.beggars.amaranthTheCommunityChestBeggar.afterEllsworthSpeech.firstInteract1","You know, when I was young, my mum told me ale was the Forsaken's blood. She said all it can bring is evil.",
 "NPCs.sacramentGeneric.bavosTheSurlyFisherman.afterState3.randomLine4","Splashing about. No stench of fish guts on my hands neither. Just smells... clean. What's not to love?",
-"NPCs.sacramentGeneric.guards.sarin.randomeavesdrop3","On alert.",
+"NPCs.sacramentGeneric.guards.sarin.randomeavesdrop3","On alert.","في حالة تأهب."
 "NPCs.sacramentGeneric.guards.gerard.afterFNF.retalkLine1","Since then, perhaps I've been toasting to my new station a bit too much, but it seems the less I'm at my post, the better off the city.",
 "NPCs.sacramentGeneric.sashaTheWasherwoman.afterROFJointInteract.randomLine1","My basket's already half-full. This supposed to be hard or something? ",
 "NPCs.sacramentGeneric.bramPestilenceResearcher.eavesdrop3","Whence the plague? ...Who the plague?",
@@ -4270,7 +4270,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentGeneric.mabelTheTavernRegular.eavesdrop3","Better not come over here.",
 "NPC.sacramentGeneric.callunJadedCleric.afterMountainBreach.sequentialInteraction6","And death came bubbling up from the ground, swallowing the city. Red as blood. As though the plague had wounded the earth itself.",
 "NPCs.sacramentVendors.cookGordon.uponPurchase.eavesdropLine1","You'll never guess the recipe, and I'll never tell.",
-"NPCs.quests.rootsThatBind.marinVillagers.kova.afterFirstArrival.rotatingEavesdrop1","You know, not all Dasha are pacifists.",
+"NPCs.quests.rootsThatBind.marinVillagers.kova.afterFirstArrival.rotatingEavesdrop1","You know, not all Dasha are pacifists.","في الحقيقة، ليس كل الداشا دعاة سلام."
 "NPCs.sacramentVendors.enchantressEleanor.rotatingEavesdrop5","Let us whisper a new death into your blade.",
 "NPCs.sacramentGeneric.beggars.amaranthTheCommunityChestBeggar.afterAllRoadsLead.eavesdrop1","Ain't life remarkable.",
 "NPCs.sacramentVendors.builderDanos.uponUpgradingVendor.eavesdrop1","Ahh... Growth. Progress. Can you smell it?",
@@ -4307,7 +4307,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.sacramentVendors.carolineTheInnkeeper.eavesdrop4","Pull up a stool, or just pass out under one.",
 "NPCs.sacramentGeneric.beggars.amaranthTheCommunityChestBeggar.afterAllRoadsLead.eavesdrop3","Fate is fickle, fate is fine...",
 "NPCs.sacramentGeneric.gregorTheRamblingFarmer.interaction20","This year... I’ve spoken more to worms than people this year.",
-"NPCs.sacramentGeneric.bavosTheSurlyFisherman.eavesdrop1","Scaly bastards, always nibblin’, never bitin’.",
+"NPCs.sacramentGeneric.bavosTheSurlyFisherman.eavesdrop1","Scaly bastards, always nibblin’, never bitin’.","أوغاد بقشور، ينقرون الطعم خلسة ولا يبتلعون الصنارة أبداً!"
 "NPCs.sacramentGeneric.orumTheStonemason.afterCrucible.interactionLine4","All because of some ancient ruin that won’t even yield its secrets.",
 "NPCs.sacramentGeneric.gregorTheRamblingFarmer.interaction14","831, there was a comet that year. Lit up the whole sky. Harriet said it was a sign of good fortune - ha! Comet's just a shite star.",
 "NPCs.sacramentGeneric.bavosTheSurlyFisherman.afterState3.eavesdrop2","Clean as a whistle.",
@@ -4332,7 +4332,7 @@ Well, they know my face. And my reputation! My unmatched reputation!","كنتُ 
 "NPCs.quests.spilledBlood.plagueSystemKickoffNew.vignetteLine3","But the ancients, they spoke of this... where is it... Yes, here. Here!",
 "NPCs.quests.spilledBlood.plagueSystemKickoffNew.vignetteLine4","The plague, Cerim - perhaps it carries its own death within it.",
 "NPCs.quests.spilledBlood.newFirstEffigy.interactLine3","Burn this in a plagued fire to summon the infestation’s heart.",
-"NPCs.quests.spilledBlood.newFirstEffigy.interactLine2","Wait, is this... it’s an effigy.",
+"NPCs.quests.spilledBlood.newFirstEffigy.interactLine2","Wait, is this... it’s an effigy.","مهلاً، أهذا... إنه مجسم طقسي."
 "NPCs.quests.spilledBlood.newFirstEffigy.interactLine1","“A Watcher regards but never interferes. A Watcher observes but never affects.” 
 No. No longer.",
 "NPCs.quests.spilledBlood.plagueSystemKickoffNew.vignetteLine1","The Gate falls... The plague will swallow us whole...",
@@ -4383,7 +4383,7 @@ No. No longer.",
 "NPCs.sacramentGeneric.gilesAndPetraShyCouple.strolling.interactLine7","...someone to share it with.",
 "NPCs.sacramentGeneric.bressianTheTirTraderValMerchant.jointInteractLine3","There is nothing dishonest in discretion! Now, the merchandise, if you please.",
 "NPCs.sacramentGeneric.bavosTheSurlyFisherman.afterROF.retalk1","I love you, Sasha, I truly do, but you won't last half a morning in my shoes.",
-"NPCs.sacramentGeneric.gilesAndPetraShyCouple.strolling.interactLine8","...",
+"NPCs.sacramentGeneric.gilesAndPetraShyCouple.strolling.interactLine8","...","..."
 "NPCs.sacramentGeneric.durganAndMoraArguingCouple.afterBreach.line4","Don't tease me, Mora. I'm going. I'm doing it!",
 "NPCs.sacramentGeneric.durganAndMoraArguingCouple.afterBreachRetalk.line2","More likely out dancing with a husband who treats me right after you choke on a bone in your soup.",
 "NPCs.sacramentGeneric.bressianTheTirTraderValMerchant.jointInteractLine5","Oh, succulent delight! Oh, feast of feasts! This...! This is what I have come for.",

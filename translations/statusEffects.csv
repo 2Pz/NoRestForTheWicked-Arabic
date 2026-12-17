@@ -14,7 +14,7 @@ While in combat, after 0.5 seconds with no enemy seeing you, gain <style=Heavy>C
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.healthCapDecreasedRare.Name","Lasting Scars",
 "statusEffects.classes.rogue.traits.raggedCuts.Description","For 5 seconds after a <style=TraitAction>Rune Attack</style>, <style=TraitAction>Attacks</style> gain the <style=Heavy>Bloodlust</style> bonus.",
 "statusEffects.classes.pyromancer.traits.pumpUpTheHeat.Name","Pump Up The Heat",
-"statusEffects.boons.rush.common.recklessConfidence.Name","Reckless Confidence",
+"statusEffects.boons.rush.common.recklessConfidence.Name","Reckless Confidence","ثقة متهورة"
 "statusEffects.classes.cutthroat.traits.legendaryCutthroatA.Name","Showstopper",
 "statusEffects.classes.archer.traits.secondVersion.huntersInstinct.Name","Hunter's Instinct",
 "statusEffects.classes.monk.withCategoriesTraits.wayOfTheFist.Description","<style=Highlight>Basic Attack hits</style> grant <style=Positive>2</style> <style=Heavy>Combo</style>.",
@@ -28,7 +28,7 @@ Enemies give up searching for you <style=TraitStat>{0} faster</style>.",
 
 <style=Highlight>Rune Attacks</style> cost <style=Negative>{3}</style> of your [StatMaxHealth] maximum Health as <style=Negative>Regainable Health</style>.",
 "statusEffects.classes.berserker.traits.upgradableTraits.bearskinStamina.Name","Open Wounds",
-"statusEffects.classes.harbinger.soulKit.harbingerTraitFestering.Name","Festering",
+"statusEffects.classes.harbinger.soulKit.harbingerTraitFestering.Name","Festering","متقيح"
 "statusEffects.classes.fencer.traits.needleGuard.Name","Needle Guard",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitFleetfoot.Description","<style=TraitAction>Ranged Attack hits</style> grant <style=Heavy>Quick</style>.",
 "statusEffects.classes.rogue.traits.runicReprise.Description","<style=Highlight>Back attacks</style> grant <style=Positive>{1}</style> <style=Heavy>{0}</style>.",
@@ -64,7 +64,7 @@ Enemies give up searching for you <style=TraitStat>{0} faster</style>.",
 "statusEffects.classes.warlord.bloodlustKit.bloodyBattlefield.Description","<style=Positive>2</style> consecutive Perfect <style=Highlight>Charged Attacks</style> spill <style=Positive>3</style> <style=Bleed>Blood Blobs</style> from the enemy.",
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitGhostDance.Name","Ghost Dance",
 "statusEffects.classes.cleric.traits.vesselOfGrace.Description","Accumulate healing and damage taken as charges. Once it is full, grant <style=Highlight>Mend</style> to self and nearby allies.",
-"statusEffects.keywordModifiers.buffs.savor.savorBankFire.Name","Savor",
+"statusEffects.keywordModifiers.buffs.savor.savorBankFire.Name","Savor","لذة"
 "statusEffects.classes.guardian.traits.projectileRicochet.Description","<style=Highlight>Parrying</style> a projectile ricochets it back and grants <style=Positive>{1}</style> <style=Heavy>Aegis</style>.",
 "statusEffects.classes.archer.traits.secondVersion.huntersInstinctPrecisionFlag.Description","<style=Highlight>Hunter's Instinct</style> also grants a stack of <style=Highlight>Precision</style>.",
 "statusEffects.classes.assassin.shadowKit.assassinShadowTraitSlipPast.Description","<style=TraitAction>Perfect Dodges</style> grant <style=Heavy>Cloaked</style>.",
@@ -80,7 +80,7 @@ Kills restore 50% of it, 100% on enemies out of combat.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.loseFocusOnFocusUsePlague.Name","Blood Runes",
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitRunicCounter.Name","Runic Counter",
 "statusEffects.classes.frostMage.traits.iceTomb.Description","When a <style=Ice>Frozen</style> enemy thaws or dies, they release a <style=Ice>Ice Tomb</style> blast, dealing damage to themselves and nearby enemies.",
-"statusEffects.actions.playerRig.cerimRunes.plaguebearer.plagueResistance.plagueResistance.Name","Plague Resistance",
+"statusEffects.actions.playerRig.cerimRunes.plaguebearer.plagueResistance.plagueResistance.Name","Plague Resistance","مقاومة الوباء"
 "statusEffects.classes.cutthroat.savorKit.cutthroatSavorTraitPowderKeg.Description","<style=TraitAction>Bomb hits</style> and <style=TraitAction>Aimed Action hits</style> attach 1 <style=Heavy>Pocket Bomb</style>.",
 "statusEffects.classes.cutthroat.traits.weak.Name","Weak",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixStaggerResistanceIncreasedPlague.Description","Enemies take {0} less <b>Stagger</b>.",
@@ -207,7 +207,7 @@ It explodes, dealing <style=TraitDamage>225% base Bomb damage</style> and [StatS
 <style=TraitAction>Being hit</style> or <style=TraitAction>Blocking</style> an attack removes all <style=Heavy>Surge</style>.",
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitIronWill.Name","Iron Will",
 "statusEffects.classes.archer.traits.secondVersion.barrageClarityFlag.Description","Reaching maximum <style=Highlight>Barrage</style> stacks grants <style=Highlight>Clarity</style>.",
-"statusEffects.keywordModifiers.buffs.dexterity.Name","Dexterity",
+"statusEffects.keywordModifiers.buffs.dexterity.Name","Dexterity","الرشاقة"
 "statusEffects.keywordModifiers.buffs.mirage.wraithMirageArmed.Description","Reaching <style=Positive>8</style> stacks spends all <style=Heavy>Mirage</style> and grants <style=Positive>3</style> <style=Highlight>Blinks</style>. While you have <style=Highlight>Blinks</style>, your <style=Highlight>Dodge</style> becomes a <style=Highlight>Blink</style> that deals <style=Positive>25%</style> weapon damage to nearby enemies. No <style=Heavy>Mirage</style> can be gained while you have <style=Highlight>Blinks</style>.",
 "statusEffects.classes.marauder.traits.secondVersion.vengeful.Description","Taking damage grants <style=Positive>1</style> <style=Heavy>Hoarfrost</style> every <style=Positive>3</style> seconds for <style=Positive>9</style> seconds.
 This can occur once every <style=Positive>10</style> seconds.",
@@ -274,7 +274,7 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.classes.stormbringer.reworkKit.stormbringerReworkTraitInsulated.Description","<style=TraitLightning>Shocking</style> an enemy grants a [StatBarrier]  <style=TraitStat>Barrier</style> of 5% of your [StatMaxHealth]  <style=TraitStat>Max Health</style>, up to 10%.",
 "statusEffects.classes.harbinger.traits.finalHour.Name","Final Hour",
 "statusEffects.classes.warlord.bloodlustKit.bloodhunt.Name","Bloodhunt",
-"statusEffects.entities.items.consumables.weaponOils.actionData.oilSparkApplyActionData.Name","Sparkscale Oil",
+"statusEffects.entities.items.consumables.weaponOils.actionData.oilSparkApplyActionData.Name","Sparkscale Oil","زيت قشور الشرر"
 "statusEffects.classes.stormbringer.reworkKit.stormbringerReworkTraitLiveWire.Name","Live Wire",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitKeepDistance.Description","While no enemy is <style=Heavy>Nearby</style>, <style=TraitAction>Ranged Attack hits</style> grant 2 <style=Heavy>Kinship</style> and <style=TraitAction>Aimed Action hits</style> grant 8.",
 "statusEffects.keywordModifiers.buildups.resolve.Name","Charged Resolve",
@@ -288,7 +288,7 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitTempestConduit.Description","<style=TraitAction>Spells</style> no longer spend <style=Heavy>Tempest Spheres</style> when launching them.",
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitEternalFurnace.Description","While in combat, every second gain 1 <style=Heavy>Heat</style>, but add <style=TraitLoss>10%</style> to your [StatFireDamage]  <style=TraitFire>Burn buildup</style>. <style=TraitAction>Spells</style> remove all your buildup.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.focusCostIncreasedPlagued.Description","<b>Runes</b> cost {0} more <b>Focus</b>.",
-"statusEffects.entities.items.cooking.vegetables.potato.Name","Potato",
+"statusEffects.entities.items.cooking.vegetables.potato.Name","Potato","بطاطس"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.plagueBoundGearPlagued.Description","For each <b>Plagued</b> item you wear, you take {0} more <b>Damage</b> and your <b>Healing</b> is reduced by {1}.",
 "statusEffects.classes.monk.withCategoriesTraits.handOfWrath.Name","Hand of Wrath",
 "statusEffects.classes.frostMage.traits.deepRime.Name","Deep Rime",
@@ -307,7 +307,7 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.keywordModifiers.buffs.tempestSphere.tempestSphere.Name","Tempest Sphere",
 "statusEffects.enchantments.plagued.statusEffects.damageIncreasedAfterBlock.Name","Damage Increased After Block Status Data Asset A Modifier A",
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testHammerFists.Description","When Combo crosses a threshold of <style=Positive>10</style>, your next hit grants <style=Highlight>Bone Crusher</style>.",
-"statusEffects.classes.cutthroat.traits.savor.Name","Savor",
+"statusEffects.classes.cutthroat.traits.savor.Name","Savor","لذة"
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitWeightOfCommitment.Name","Weight of Commitment",
 "statusEffects.classes.cutthroat.traits.infamyB.Description","Increases damage and Health regeneration momentum. Taking damage removes <style=Highlight>Infamous</style> and drops <style=Highlight>Infamy</style> progress.",
 "statusEffects.classes.guardian.aegisKit.guardianAegisTraitSmiteTheFallen.Name","Smite the Fallen",
@@ -324,16 +324,16 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitShrugItOff.Description","<style=TraitAction>Being hit</style> grants {1} <style=Heavy>{0}</style>.",
 "statusEffects.keywordModifiers.buffs.stormlance.stormlanceCap2.Description","Lasts 10 seconds. Your next <style=TraitAction>Rune Attack</style> or <style=TraitAction>Aimed Action hit</style> launches every <style=Heavy>Stormlance</style> through the target. Max 2 at once.",
 "statusEffects.classes.plaguebearer.traits.plagueBarrier.Name","Plague Barrier",
-"statusEffects.classes.frostMage.traits.wintersEmbraceA.Name","Winter's Embrace",
+"statusEffects.classes.frostMage.traits.wintersEmbraceA.Name","Winter's Embrace","عناق الشتاء"
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitBristleback.Description","<style=TraitAction>Basic Attack hits</style> grant 1 <style=Heavy>Carapace</style>, 2 for a <style=TraitAction>Charged Attack</style>.",
 "statusEffects.classes.berserker.rallyKit.monster.Name","Monster",
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitEarthshaker.Description","After unleashing <style=Heavy>Primal Smash</style>, your next 3 <style=TraitAction>Attack hits</style> apply <style=Heavy>Vulnerability</style> and have [StatDamage]  <style=TraitStat>Damage</style> increased by 25%.
 <style=Heavy>Primal Smash</style> cannot be gained until all hits are used.",
-"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.vegetableCake.Name","Vegetable Cake",
+"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.vegetableCake.Name","Vegetable Cake","كعكة خضار"
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitBrawn.Name","Brawn",
 "statusEffects.classes.rogue.traits.adrenalineSpike.Name","Adrenaline Spike",
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitEarthshaker.Name","Earthshaker",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreased.Description","<b>Damage Taken</b> increased by {0}",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreased.Description","<b>Damage Taken</b> increased by {0}","زيادة <b>الضرر المتلقى</b> بمقدار {0}"
 "statusEffects.keywordModifiers.buffs.sated.Name","Sated",
 "statusEffects.entities.items.consumables.potions.rejuvenation.vialOfRejuvenationStatusEffect.Name","Vial of Rejuvenation",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.maxStaminaDecreasedRare.Name","Short of Breath",
@@ -346,7 +346,9 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitNoRestInWinter.Description","<style=TraitAction>Spells</style> that cost 50 or more [StatFocus]  <style=TraitStat>Focus</style> create 1 <style=Heavy>Black Ice</style> beneath you.",
 "statusEffects.entities.interactives.housing.comfortSystem.tier4RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}
 [StatMaxStamina] <b>Max Stamina</b> increased by {1}
-[StatMaxFocus] <b>Max Focus</b> increased by {2}",
+[StatMaxFocus] <b>Max Focus</b> increased by {2}","[StatMaxHealth] زيادة <b>الحد الأقصى للصحة</b> بمقدار {0}
+[StatMaxStamina] زيادة <b>الحد الأقصى للتحمل</b> بمقدار {1}
+[StatMaxFocus] زيادة <b>الحد الأقصى للتركيز</b> بمقدار {2}"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.focusDrainPlagued.Description","In combat, you lose 6 <b>Focus</b> every second.",
 "statusEffects.classes.guardian.traits.reservoir.Name","Reservoir",
 "statusEffects.classes.dragoon.traits.measuredThrust.Name","Measured Thrust",
@@ -374,7 +376,7 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.keywordModifiers.debuffs.catalyzed.Name","Catalyzed",
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitGhostTempo.Description","Every 4 <style=TraitAction>Attack hits</style> grant 1 <style=Heavy>Afterimage</style>.",
 "statusEffects.keywordModifiers.debuffs.marauderArmorStealBuff.Description","The target's <style=Highlight>Armor</style> is reduced by <style=Negative>15%</style>.",
-"statusEffects.classes.knight.traits.ironResolve.Name","Iron Resolve",
+"statusEffects.classes.knight.traits.ironResolve.Name","Iron Resolve","عزم حديدي"
 "statusEffects.enchantments.magical.statusEffects.staggerDamageIncreasedAfterKill.Name","Stagger Damage Increased After Kill Status Data Asset A Modifier A",
 "statusEffects.keywordModifiers.buffs.pipes.tranquilFatigue.Name","Tranquil Fatigue",
 "statusEffects.classes.assassin.shadowKit.assassinShadowTraitMistrial.Name","Mistrial",
@@ -388,7 +390,7 @@ Damage: <style=Positive>2.5%</style> expected damage per <style=Negative>1%</sty
 "statusEffects.keywordModifiers.buffs.pyromania.Description","Your <style=Highlight>Fire Damage Over Time</style> increases by <style=Positive>50%</style> while <style=Highlight>Burn</style> decays faster, enhancing your overall damage output.",
 "statusEffects.classes.frostMage.traits.hoarfrost.Description","Every <style=Positive>33%</style> <style=Ice>Freeze</style> buildup you apply grants <style=Positive>{3}</style> <style=Heavy>{1}</style>. When your <style=Heavy>{1}</style> is consumed, gain <style=Heavy>Stillwinter</style>.",
 "statusEffects.keywordModifiers.buffs.aim.aim.Name","Aim",
-"statusEffects.actions.playerRig.cerimRunes.stormbringer.electricEnchantment.electricEnchantment.Name","Electric Enchantment",
+"statusEffects.actions.playerRig.cerimRunes.stormbringer.electricEnchantment.electricEnchantment.Name","Electric Enchantment","سحر الكهرباء"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixAfterimageRare.Name","Afterimage",
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitRecklessButcher.Name","Reckless Butcher",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.loseStaminaOnDamageTakenRare.Description","You lose {0} <b>Stamina</b> when you take <b>Damage</b>.",
@@ -441,7 +443,7 @@ While in combat, you can Backstab enemies once their [StatStaggerDamage]  <style
 "statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitUnfelled.Name","Unfelled",
 "statusEffects.classes.plaguebearer.traits.decay.Description","Enemies afflicted with active <style=Plague>Plague</style> are also afflicted with <style=Highlight>Weak</style>.",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitWellspring.Description","Being healed restores [StatFocus]  <style=TraitStat>Focus</style> equal to 10% of the healing.",
-"statusEffects.entities.items.consumables.weaponOils.actionData.oilToxinApplyActionData.Name","Plaguescale Oil",
+"statusEffects.entities.items.consumables.weaponOils.actionData.oilToxinApplyActionData.Name","Plaguescale Oil","زيت قشور الوباء"
 "statusEffects.classes.marauder.traits.secondVersion.iceShardKeyword.Name","Ice Shard",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixSlowingAuraPlagued.Name","Heavy Air",
 "statusEffects.classes.cutthroat.savorKit.cutthroatSavorTraitOnTheHouse.Description","<style=TraitAction>Spells</style> have a <style=TraitStat>20% chance</style> to refund their [StatFocus]  <style=TraitStat>Focus cost</style>.",
@@ -458,7 +460,7 @@ While in combat, you can Backstab enemies once their [StatStaggerDamage]  <style
 "statusEffects.classes.berserker.rallyKit.bloodRage.Description","[StatDamage]  <style=TraitStat>Damage</style> is also increased by 6% and [StatStaminaCost]  <style=TraitStat>Stamina Cost</style> is reduced by 5% per <style=Heavy>Rage</style> stack.
 [StatHealthRally]  <style=TraitStat>Regainable Health</style> recovers <style=TraitStat>twice as fast</style>.",
 "statusEffects.classes.archer.traits.secondVersion.wildernessTrainingPersistIntoCombatFlag.Description","<style=Highlight>Wilderness Training</style> and <style=Highlight>Preparation</style> effects remain active while in combat.",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHarvestCommon.Name","Harvest",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHarvestCommon.Name","Harvest","حصاد"
 "statusEffects.keywordModifiers.buffs.bloodFrenzy.Name","Blood Frenzy",
 "statusEffects.classes.rogue.traits.premeditation.Description","<style=Highlight>Critical Hits</style> grant <style=Positive>{1}</style> <style=Heavy>{0}</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.dodgeStaminaCostIncreasedPlagued.Description","<b>Dodges</b> cost {0} more <b>Stamina</b>.",
@@ -477,7 +479,7 @@ This can occur once every <style=Positive>2</style> seconds.",
 "statusEffects.keywordModifiers.buildups.pumpUpTheHeatBuildupCounter.Description","Increases your <style=Highlight>Buildup</style> by <style=Positive>5</style> for each consecutive attack.",
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitBlinkReflex.Name","Blink Reflex",
 "statusEffects.keywordModifiers.buildups.furyCharge.Description","<style=Highlight>Fury Charge</style> stacks up to <style=Positive>4</style> charges. Channeled abilities or Charged Attacks consume charges for bonus damage per charge.",
-"statusEffects.boons.rush.rare.endlessRoad.Name","Endless Road",
+"statusEffects.boons.rush.rare.endlessRoad.Name","Endless Road","طريق بلا نهاية"
 "statusEffects.classes.pyromancer.traits.brand.Name","Brand",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitRazorRain.Name","Razor Rain",
 "statusEffects.keywordModifiers.buildups.hoarfrostBuildupCounter.Name","Frostmage Trait Glacial Bastion Modifier Buildup Counter",
@@ -496,7 +498,7 @@ This can occur once every <style=Positive>2</style> seconds.",
 "statusEffects.classes.fencer.traits.threadTheNeedle.Description","<style=Positive>+3</style> maximum <style=Heavy>Needle Thread</style>. <style=Highlight>Rune Attacks</style> also consume it, and at <style=Positive>6</style> stacks the bonus is <style=Positive>+100%</style>.",
 "statusEffects.classes.guardian.traits.steadyForce.Name","Steady Force",
 "statusEffects.keywordModifiers.buffs.plaguebearerMalady.plaguebearerMalady.Description","[StatHealing]  <style=TraitStat>Healing Efficiency</style> is increased by 3% and [StatDamageTaken]  <style=TraitStat>Damage Resistance</style> is increased by 1% per stack. Each stack lasts 6 seconds. Max 10 stacks.",
-"statusEffects.entities.items.consumables.beverages.winesAndCiders.emberDraught.Name","Ember Draught",
+"statusEffects.entities.items.consumables.beverages.winesAndCiders.emberDraught.Name","Ember Draught","جرعة الجمر"
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitShardstorm.Description","Every 33% of [StatColdDamage]  <style=TraitIce>Frost buildup</style> you apply creates 1 <style=Heavy>Ice Shard</style> near the target.
 <style=TraitAction>Spell hits</style> also create 1 <style=Heavy>Ice Shard</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixCarapacePlagued.Name","Carapace",
@@ -521,7 +523,7 @@ This can occur once every <style=Positive>2</style> seconds.",
 "statusEffects.classes.crusader.reworkKit.crusaderReworkTraitStormInfusion.Description","Gain [StatLightningDamage]  <style=TraitLightning>Lightning</style> Infusion.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.focusGainDecreasedCommon.Description","You gain {0} less <b>Focus</b>.",
 "statusEffects.classes.rogue.traits.overTheEdge.Name","Over the Edge",
-"statusEffects.entities.items.cooking.fruits.apple.Name","Apple",
+"statusEffects.entities.items.cooking.fruits.apple.Name","Apple","تفاحة"
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitBloodRain.Description","<style=TraitAction>Rune Attack hits</style> rip out 2 <style=Heavy>Blood Blobs</style>.",
 "statusEffects.keywordModifiers.debuffs.lightningMarked.Description","The target takes increased damage from all sources and is marked for a cascading effect that removes the Lightning Marked status upon receiving damage.",
 "statusEffects.classes.rogue.traits.blindside.Name","Blindside",
@@ -555,7 +557,7 @@ While at Max <style=Heavy>Savagery</style>, [StatMaxHealth]  <style=TraitStat>Ma
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixQuickStrikePlagued.Description","After being hit, an enemy's next attack is 25% faster.",
 "statusEffects.classes.archer.traits.secondVersion.windRunnerQuickFlag.Name","Follow The Wind",
 "statusEffects.classes.cleric.traits.livingEffigy.Name","Living Effigy",
-"statusEffects.boons.rush.plagued.rushedMight.Name","Rushed Might",
+"statusEffects.boons.rush.plagued.rushedMight.Name","Rushed Might","بأس مستعجل"
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitRazorRain.Description","<style=TraitAction>Ranged Attack hits</style> grant {0} <style=Heavy>{2}</style>.
 <style=TraitAction>Spell hits</style> spend all <style=Heavy>{2}</style> to rain feathers on the target, dealing <style=TraitDamage>50% damage</style> for every 4 stacks spent.",
 "statusEffects.classes.wraith.traits.firstBlood.Description","Rear Attacks apply <style=Positive>15</style> <style=Highlight>Bleed</style> buildup.",
@@ -566,7 +568,7 @@ While at Max <style=Heavy>Savagery</style>, [StatMaxHealth]  <style=TraitStat>Ma
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBastionRare.Description","Enemies gain <b>Bastion</b> for 6 seconds when they land a hit: 20% less <b>Damage</b> taken.",
 "statusEffects.classes.berserker.rallyKit.coup.Name","Coup",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.maxHungerDecreasedPlagued.Description","Your <b>Max Hunger</b> is reduced by {0}.",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHarvestPlagued.Name","Harvest",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHarvestPlagued.Name","Harvest","حصاد"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedAtLowHealthPlagued.Name","Cornered",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitHitAndRun.Description","Hitting an enemy within <style=Positive>3</style> seconds after any <style=Highlight>Dodge</style> grants <style=Positive>{2}</style> <style=Heavy>{0}</style>, once per <style=Highlight>Dodge</style>.",
 "statusEffects.keywordModifiers.buffs.RegainableHealth.Description","Recovered by damaging enemies. Holds up to 50% of your [StatMaxHealth]  <style=TraitStat>Max Health</style>.",
@@ -577,10 +579,10 @@ While at Max <style=Heavy>Savagery</style>, [StatMaxHealth]  <style=TraitStat>Ma
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixArmorPenetrationPlagued.Name","Piercing Blows",
 "statusEffects.keywordModifiers.buffs.carapace.bruteCarapaceStoneshell.Description","<style=TraitAction>Being hit</style> deals <style=TraitDamage>5% base</style> [StatRetaliation]  <style=TraitDamage>Retaliation damage</style> per stack to the attacker. At max stacks, gain a [StatBarrier]  <style=TraitStat>Barrier</style> of 2% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> every second, up to 10%. Stacks are never unleashed. Loses 1 stack every 3 seconds. Max 8 stacks.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.staggerTakenIncreasedCommon.Description","You are <b>Staggered</b> {0} more easily.",
-"statusEffects.keywordModifiers.buffs.quickStrike.Name","Quick Strike",
+"statusEffects.keywordModifiers.buffs.quickStrike.Name","Quick Strike","ضربة خاطفة"
 "statusEffects.classes.monk.withCategoriesTraits.lightFeet.Name","Light Feet",
 "statusEffects.enchantments.new.gems.fusions.undecided.strength.strengthBuff.Name","Strength Buff",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPestilenceRare.Name","Pestilence",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPestilenceRare.Name","Pestilence","وباء"
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitPhoenixFlame.Description","<style=TraitFire>Burning</style> enemies restore 10 <style=TraitStat>Focus</style> [StatFocus] to you every 5 seconds.",
 "statusEffects.keywordModifiers.buffs.surge.Name","Surge",
 "statusEffects.classes.berserker.traits.upgradableTraits.doubleEdgedAxeBasePeriodicProxy.Description","[StatPhysicalDamage]  <style=TraitPhysical>Physical damage</style> is increased by {2}, but [StatPhysicalDamageTaken]  <style=TraitPhysical>Physical damage</style> taken is increased by <style=TraitLoss>{3}</style>.",
@@ -640,7 +642,7 @@ Losing <style=Heavy>Cloaked</style> grants <style=Heavy>Quick</style> for 2 seco
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitSlowGrowth.Name","Slow Growth",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitWarChant.Name","War Chant",
 "statusEffects.classes.plaguebearer.rotKit.miasma.Description","At max <style=Heavy>Rot</style> stacks, your next <style=Highlight>Basic Attack</style> consumes all of them. Every <style=Heavy>Rot</style> stage change applies <style=Highlight>Weak</style> to all nearby enemies.",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPestilencePlagued.Name","Pestilence",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPestilencePlagued.Name","Pestilence","وباء"
 "statusEffects.keywordModifiers.buildups.slipstream.Name","Slipstream",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBurstingBoilsRare.Description","Every 50% of <b>Health</b> an enemy loses, a boil bursts, dealing 45% of its <b>Damage</b> as <b>Plague</b> around it.",
 "statusEffects.classes.warlord.bloodlustKit.trophyTaker.Name","Trophy Taker",
@@ -655,7 +657,7 @@ Losing <style=Heavy>Cloaked</style> grants <style=Heavy>Quick</style> for 2 seco
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitEchoingSteps.Description","<style=TraitAction>Blinks</style> grant <style=Heavy>Afterimage</style> for 3 seconds.",
 "statusEffects.classes.dragoon.stormKit.dragoonStormTraitSlipstreamRecovery.Description","While at Max <style=Heavy>Slipstream</style>, [StatStaminaRegen]  <style=TraitStat>Stamina Regeneration</style> is increased by 50%.",
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitProperCuts.Description","For 5 seconds after unleashing <style=Heavy>Bloodlust</style>, your next <style=TraitAction>Rune Attack</style> also gains the <style=Heavy>Bloodlust</style> bonus.",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRazorPlagued.Name","Razor",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRazorPlagued.Name","Razor","قاطع"
 "statusEffects.actions.playerRig.cerimRunes.frostMage.blizzard.blizzardStatusAFocusDrain.Name","Blizzard Status A Focus Drain",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixExploitWeaknessPlagued.Description","Enemies deal {0} more <b>Damage</b> to <b>Staggered</b> players.",
 "statusEffects.keywordModifiers.debuffs.openedVeins.Name","Opened Veins",
@@ -732,7 +734,7 @@ Reduce [StatFocusGain] Focus Gain by <style=Negative>{0}</style>.",
 "statusEffects.enchantments.infusions.fireInfusion.Name","Fire Infusion",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixIceInfusionPlagued.Description","Enemy attacks deal <b>Ice Damage</b> and build <b>Frost</b> {0} faster.",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitOffering.Description","<style=TraitAction>Basic Attack hits</style> grant {1} <style=Heavy>{0}</style>. <style=TraitAction>Charged Attack hits</style> grant {2} <style=Heavy>{0}</style>.",
-"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.crabStuffedMushroom.Name","Crab Stuffed Mushroom",
+"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.crabStuffedMushroom.Name","Crab Stuffed Mushroom","فطر محشو بالسلطعون"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreasedCommon.Description","You take {0} more <b>Damage</b>.",
 "statusEffects.enchantments.magical.statusEffects.damageTakenDecreasedAfterConsumeFood.Name","Damage Taken Decreased After Consume Food Status Data Asset A Modifier A",
 "statusEffects.classes.harbinger.traits.dreadHarvest.Name","Dread Harvest",
@@ -740,9 +742,9 @@ Reduce [StatFocusGain] Focus Gain by <style=Negative>{0}</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBuildupResistanceRare.Name","Unafflicted",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.staggerTakenIncreasedPlagued.Name","Unsteady",
 "statusEffects.classes.cutthroat.traits.legendaryCutthroat.Name","Legendary Cutthroat",
-"statusEffects.entities.items.cooking.vegetables.tomato.Name","Tomato",
+"statusEffects.entities.items.cooking.vegetables.tomato.Name","Tomato","طماطم"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.healingDecreasedPlague.Name","Tainted Blood",
-"statusEffects.entities.interactives.inn.restedBonuses.tier1InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}",
+"statusEffects.entities.interactives.inn.restedBonuses.tier1InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}","[StatExperience] زيادة <b>اكتساب الخبرة</b> بمقدار {0}"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRegenHealthPlagued.Description","Enemies below half <b>Health</b> regenerate 5% of their <b>Max Health</b> each second.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.runesCostHealthRare.Description","Using a <b>Rune</b> costs {0} of your <b>Max Health</b>.",
 "statusEffects.classes.stormbringer.traits.stormbringerConductionFlag.Name","Conduction",
@@ -782,7 +784,7 @@ Can only activate once every <style=Negative>30</style> seconds.",
 "statusEffects.classes.assassin.shadowKit.assassinShadowTraitVeiledPresence.Name","Veiled Presence",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.plagueBoundGearPlagued.Name","Plague-Bound Gear",
 "statusEffects.keywordModifiers.buildups.mirage.Description","Every <style=Positive>3rd</style> successful combo hit grants <style=Highlight>Mirage</style>. Dodging with <style=Highlight>Mirage</style> turns the dodge into a free <style=Highlight>Blink</style>.",
-"statusEffects.keywordModifiers.buildups.malice.Name","Malice",
+"statusEffects.keywordModifiers.buildups.malice.Name","Malice","ضغينة"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreased.Name","Damage Taken Increased",
 "statusEffects.classes.harbinger.soulKit.harbingerSoulTraitMortification.Description","Every 1% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> lost grants 2 <style=Heavy>Soul</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.plagueTouchedPlagued.Name","Plague-Touched",
@@ -793,14 +795,14 @@ Can only activate once every <style=Negative>30</style> seconds.",
 "statusEffects.classes.harbinger.soulKit.harbingerSoulTraitDeathKnell.Description","<style=Highlight>Charged Attacks</style> grant <style=Positive>2</style> <style=Heavy>Harvest</style>, <style=Positive>3</style> when perfect. Their <style=Heavy>Harvests</style> heal <style=Positive>+5%</style> of your [StatMaxHealth] maximum Health.
 
 They cost <style=Negative>5%</style> Health when they end.",
-"statusEffects.entities.interactives.inn.restedBonuses.tier2InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}",
+"statusEffects.entities.interactives.inn.restedBonuses.tier2InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}","[StatExperience] زيادة <b>اكتساب الخبرة</b> بمقدار {0}"
 "statusEffects.classes.stormbringer.reworkKit.stormbringerReworkTraitThunderclap.Description","<style=TraitLightning>Shocking</style> an enemy grants 8 <style=Heavy>Surge</style>.",
 "statusEffects.keywordModifiers.buffs.unbroken.Name","Unbroken",
 "statusEffects.classes.dragoon.stormKit.dragoonStormTraitMeasuredThrust.Description","<style=TraitAction>Parries</style> no longer remove <style=Heavy>Spear's Reach</style>.
 They also create 2 <style=Heavy>Stormlances</style> and launch all your current <style=Heavy>Stormlances</style> at the attacker.",
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testPathOfManyHands.Name","Path of Many Hands",
 "statusEffects.classes.wraith.traits.phantomDaggers.Name","Phantom Daggers",
-"statusEffects.actions.playerRig.cerimRunes.plaguebearer.plagueEnchantment.plagueEnchantment.Name","Plague Enchantment",
+"statusEffects.actions.playerRig.cerimRunes.plaguebearer.plagueEnchantment.plagueEnchantment.Name","Plague Enchantment","سحر الوباء"
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitEyeOfTheStorm.Description","<style=TraitAction>Spells</style> no longer launch <style=Heavy>Tempest Spheres</style>.
 At 3 <style=Heavy>Spheres</style>, they orbit you for 8 seconds, each dealing <style=TraitDamage>20% damage</style>.",
 "statusEffects.classes.assassin.shadowKit.assassinShadowTraitBloodInTheWater.Name","Bad Omen",
@@ -833,7 +835,7 @@ At 3 <style=Heavy>Spheres</style>, they orbit you for 8 seconds, each dealing <s
 "statusEffects.classes.barbarian.traits.crackThemOpen.Name","Crack Them Open",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixExploitWeaknessRare.Name","Exploit Weakness",
 "statusEffects.enchantments.unique.bows.cherryWoodBow.huntersMarkLightning.Name","Hunters Mark Lightning Status Modifier A",
-"statusEffects.entities.items.consumables.rations.rancidMeatJerky.Name","Rancid Meat Jerky",
+"statusEffects.entities.items.consumables.rations.rancidMeatJerky.Name","Rancid Meat Jerky","لحم مقدد فاسد"
 "statusEffects.classes.monk.comboKit.monkComboTraitUnbrokenForm.Name","Unbroken Form",
 "statusEffects.keywordModifiers.buffs.savor.savorWithdrawal.Description","Cannot gain <style=Heavy>Savor</style>. [StatDamageTaken]  <style=TraitStat>Damage Resistance</style> is reduced by <style=TraitLoss>{0}</style>. Lasts 10 seconds.",
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testWillOfTheBulwark.Name","Will of the Bulwark",
@@ -1049,7 +1051,7 @@ Health spent this way grants <style=Highlight>Rotten</style>.",
 [StatBarrier]  <style=TraitStat>Barrier gain</style> is increased by 15%.",
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitAzurefire.Description","While at Max <style=Heavy>Brand</style>, your <style=TraitFire>Burn</style> turns blue and has [StatDamage]  <style=TraitStat>Damage</style> increased by 100%. While <style=TraitFire>Burning</style>, [StatFireDamage]  <style=TraitFire>Fire damage</style> is increased by 20%.",
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitWintersCalm.Description","<style=TraitIce>Freezing</style> an enemy restores 25 <style=TraitStat>Focus</style> [StatFocus].",
-"statusEffects.keywordModifiers.buffs.shatter.Name","Shatter",
+"statusEffects.keywordModifiers.buffs.shatter.Name","Shatter","تحطيم"
 "statusEffects.classes.warlord.bloodlustKit.lacerate.Description","<style=Highlight>Basic Attack</style> hits grant <style=Positive>1</style> <style=Highlight>Bloodlust</style>.",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitWardingVerse.Name","Warding Verse",
 "statusEffects.classes.guardian.aegisKit.guardianAegisTraitAegisCharge.Name","Aegis Charge",
@@ -1063,7 +1065,7 @@ Health spent this way grants <style=Highlight>Rotten</style>.",
 "statusEffects.classes.monk.comboKit.monkComboTraitWayOfTheFist.Name","Way of the Fist",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.plagueTouchedRare.Name","Plague-Touched",
 "statusEffects.classes.berserker.traits.doubleEdgedSword.Description","Deal <style=Positive>15%</style> increased damage, but take <style=Negative>20%</style> increased damage from Physical sources.",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRegenHealth.Description","Regenerates <b>Health</b> over time",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRegenHealth.Description","Regenerates <b>Health</b> over time","تجديد <b>الصحة</b> بمرور الوقت"
 "statusEffects.classes.monk.comboKit.monkComboTraitOneTwo.Description","After completing a <style=TraitAction>Basic Attack chain</style>, your next <style=TraitAction>Skill</style> has [StatDamage]  <style=TraitStat>Damage</style> increased by 50%.",
 "statusEffects.classes.knight.traits.completeHarness.Description","When wearing armor pieces with the <style=Highlight>same material</style> in all slots, reduce <style=Highlight>Weight</style> by <style=Positive>25%</style>.",
 "statusEffects.classes.paladin.traits.forgebrand.Name","Final Ember",
@@ -1116,7 +1118,7 @@ Only <style=TraitAction>Spell hits</style> recover [StatHealthRally]  <style=Tra
 "statusEffects.classes.fencer.traits.runeConduit.Description","<style=Highlight>Parries</style> grant <style=Positive>{3}</style> <style=Heavy>{2}</style>.",
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitThickSkin.Description","<style=TraitAction>Being hit</style> deals <style=TraitDamage>30% base</style> [StatRetaliation]  <style=TraitDamage>Retaliation damage</style> to the attacker.
 [StatDamageTaken]  <style=TraitStat>Damage Resistance</style> is increased by 5%.",
-"statusEffects.classes.stormbringer.reworkKit.stormbringerReworkTraitInsulated.Name","Insulated",
+"statusEffects.classes.stormbringer.reworkKit.stormbringerReworkTraitInsulated.Name","Insulated","معزول"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRageRare.Name","Rage",
 "statusEffects.classes.barbarian.primalKit.barbarianTraitDemonWithinModifierBuff.Name","Demon Within",
 "statusEffects.classes.marauder.reworkKit.marauderReworkTraitFrostforged.Description","<style=TraitAction>Charged Attacks</style> always gain the <style=Heavy>Winter's Bite</style> bonus without spending <style=Heavy>Winter's Bite</style>.",
@@ -1135,7 +1137,7 @@ Only <style=TraitAction>Spell hits</style> recover [StatHealthRally]  <style=Tra
 "statusEffects.classes.harbinger.soulKit.harbingerTraitGraveThirst.Description","Gain <style=Heavy>Vampirism</style>.",
 "statusEffects.keywordModifiers.buffs.killerInstinct.assassinKillerInstinctText.Name","Sixth Sense",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.staminaRegenDecreasedCommon.Description","Your <b>Stamina</b> recovers {0} more slowly.",
-"statusEffects.keywordModifiers.buffs.lowHealth.Name","Low Health",
+"statusEffects.keywordModifiers.buffs.lowHealth.Name","Low Health","صحة منخفضة"
 "statusEffects.entities.items.consumables.cookedMeals.succulentFeast.shepherdsPie.Name","Shepherds Pie",
 "statusEffects.entities.interactives.inn.restedBonuses.tier6InnRestedBonus.Name","Well Rested",
 "statusEffects.classes.harbinger.rotKit.harbingerRotTraitDeathKnell.Name","Death Knell",
@@ -1176,7 +1178,7 @@ Running in combat clears the charge.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.movementSpeedDecreasedPerNearbyEnemyPlague.Description","Your <b>Movement Speed</b> is reduced by {0}.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.healthCapDecreasedCommon.Name","Lasting Scars",
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitSlowGrowth.Description","While in combat, gain 1 <style=Heavy>Carapace</style> every 3 seconds.",
-"statusEffects.actions.playerRig.cerimRunes.cerim.staminaWellspring.staminaWellspring.Name","Stamina Wellspring",
+"statusEffects.actions.playerRig.cerimRunes.cerim.staminaWellspring.staminaWellspring.Name","Stamina Wellspring","ينبوع قوة التحمل"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreasedAfterFoodCommon.Description","After eating, you cannot be healed again for 4 seconds.",
 "statusEffects.classes.cutthroat.traits.secondVersion.rumRunnerSavor.Description","Using a <style=Highlight>Consumable</style> quick item grants a stack of <style=Highlight>Savor</style>.",
 "statusEffects.classes.marauder.reworkKit.marauderReworkTraitShedWinter.Description","Losing <style=Heavy>Frostplate</style> creates 3 <style=Heavy>Ice Shards</style> around you.
@@ -1198,7 +1200,7 @@ Each stack lost deals <style=TraitIce>50% base Ice damage</style> to enemies aro
 "statusEffects.entities.items.consumables.cookedMeals.succulentFeast.herbInfusedRiverfeast.Name","Herb Infused Riverfeast",
 "statusEffects.classes.wraith.traits.fleetFootedA.Description","Actions cost no Stamina while active.",
 "statusEffects.classes.harbinger.traits.reapersClaim.Name","Reaper's Claim",
-"statusEffects.actions.playerRig.cerimRunes.cerim.focusHalo.focusHalo.Name","Focus Halo",
+"statusEffects.actions.playerRig.cerimRunes.cerim.focusHalo.focusHalo.Name","Focus Halo","هالة التركيز"
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitLightTouch.Name","Light Touch",
 "statusEffects.classes.berserker.traits.upgradableTraits.gritBase.Description","Gain <style=Highlight>Grit</style>.
 
@@ -1282,7 +1284,7 @@ Consume <style=Highlight>Wounded Beast</style> on your next attack to deal <styl
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitGatheringStorm.Description","Hitting an enemy grants <style=Positive>{1}</style> <style=Highlight>Momentum</style>. Moving grants <style=Positive>{2}</style> <style=Highlight>Momentum</style> per unit travelled.
 
 Enables <style=Lightning>Storm Momentum</style>: consuming <style=Highlight>Momentum</style> unleashes <style=Lightning>Chain Lightning</style>.",
-"statusEffects.entities.interactives.housing.comfortSystem.tier1RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}",
+"statusEffects.entities.interactives.housing.comfortSystem.tier1RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}","[StatMaxHealth] زيادة <b>الحد الأقصى للصحة</b> بمقدار {0}"
 "statusEffects.enchantments.unique.weapons.tarnishedWand.enlightmentStatusDataAssetA.Name","Enlightment Status Data Asset A Modifier Data Asset A",
 "statusEffects.classes.plaguebearer.traits.suffering.Description","When damage from an enemy hit or self inflicted damage exceeds <style=Negative>10%</style> of your maximum Health, release a <style=Highlight>Suffering Pulse</style> that deals damage based on the percentage of Health lost.",
 "statusEffects.actions.playerRig.cerimRunes.monk.zenState.zenStateStatusAOnHitCounterStack.Name","Zen State Status A On Hit Counter Stack",
@@ -1319,7 +1321,7 @@ Each <style=Heavy>Kinship</style> call reduces this cooldown by 10 seconds.",
 "statusEffects.classes.crusader.reworkKit.crusaderReworkTraitMartyrsAnswer.Name","Martyr's Answer",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.weakOnHitRare.Name","Weakening Blows",
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitHack.Name","Hack",
-"statusEffects.actions.playerRig.cerimRunes.marauder.poiseShield.poiseShield.Name","Poise Shield",
+"statusEffects.actions.playerRig.cerimRunes.marauder.poiseShield.poiseShield.Name","Poise Shield","درع الثبات"
 "statusEffects.classes.paladin.traits.zealousRadiance.Description","<style=Highlight>Perfect Charged Attacks</style> grant <style=Positive>{1}</style> <style=Fire>{0}</style>.",
 "statusEffects.keywordModifiers.buffs.infusedStrikes.infusedStrikeShock.Description","Your next <style=TraitAction>hit</style> gains [StatLightningDamage]  <style=TraitLightning>Lightning</style> Infusion, [StatDamage]  <style=TraitStat>Damage</style> increased by 20% and [StatLightningDamage]  <style=TraitLightning>Shock buildup</style> increased by 75%. Max 3 stacks.",
 "statusEffects.staticStatuses.delayedHealing.Name","Delayed Healing",
@@ -1355,8 +1357,8 @@ Each <style=Heavy>Kinship</style> call reduces this cooldown by 10 seconds.",
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitKindling.Description","Each <style=TraitFire>Burning</style> enemy grants you 1 <style=Heavy>Brand</style> every second.",
 "statusEffects.classes.cleric.traits.sacredReserve.Description","Increase maximum <style=Highlight>Holy</style> charges and retain a small portion of Holy when Benediction consumes your stacks.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixStaggerDamageIncreasedCommon.Name","Crushing Blows",
-"statusEffects.actions.playerRig.cerimRunes.pyromancer.heatResistance.heatResistance.Name","Heat Resistance",
-"statusEffects.classes.knight.traits.secondWindEffect.Name","Second Wind",
+"statusEffects.actions.playerRig.cerimRunes.pyromancer.heatResistance.heatResistance.Name","Heat Resistance","مقاومة الحرارة"
+"statusEffects.classes.knight.traits.secondWindEffect.Name","Second Wind","فرصة ثانية للحياة"
 "statusEffects.keywordModifiers.buffs.fervor.Description","[StatStaminaRegen]  <style=TraitStat>Stamina Regeneration</style> is increased by {0}. Lasts 10 seconds.",
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitMeetItHeadOn.Description","<style=TraitAction>Being hit</style> while attacking grants 2 <style=Heavy>{0}</style>.",
 "statusEffects.classes.harbinger.traits.deathKnell.Name","Death Knell",
@@ -1485,7 +1487,7 @@ Unleashing <style=Heavy>{0}</style> grants a decaying <style=Positive>10%</style
 "statusEffects.classes.guardian.traits.barrierRenewal.Name","Steadfast Will",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedAtFullHealthRare.Description","Enemies at full <b>Health</b> deal {0} more <b>Damage</b>.",
 "statusEffects.classes.cleric.traits.livingEffigyCooldown.Name","Living Effigy Cooldown",
-"statusEffects.boons.rush.plagued.staminaSpike.Name","Stamina Spike",
+"statusEffects.boons.rush.plagued.staminaSpike.Name","Stamina Spike","طفرة التحمل"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBurstingBoilsPlagued.Description","Every 30% of <b>Health</b> an enemy loses, a boil bursts, dealing 60% of its <b>Damage</b> as <b>Plague</b> around it.",
 "statusEffects.classes.warlord.traits.momentumCut.Description","Rune Attacks grant <style=Highlight>Momentum Cut</style>, reducing the Stamina cost of your next melee attack.",
 "statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitStandfast.Name","Standfast",
@@ -1502,7 +1504,7 @@ Unleashing <style=Heavy>{0}</style> grants a decaying <style=Positive>10%</style
 "statusEffects.classes.cutthroat.traits.quickstep.Description","Your next dodge becomes a <style=Highlight>Quickstep</style>.",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitHitAndRun.Name","Hit and Run",
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitShadowStep.Description","<style=Highlight>Perfect Dodges</style> grant <style=Positive>1</style> <style=Heavy>Afterimage</style>, <style=Positive>2</style> while below <style=Positive>50%</style> Stamina.",
-"statusEffects.keywordModifiers.buffs.faith.Name","Faith",
+"statusEffects.keywordModifiers.buffs.faith.Name","Faith","الإيمان"
 "statusEffects.keywordModifiers.buffs.barrier.Name","Barrier",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixChampionsPlagued.Name","Champions",
 "statusEffects.classes.dragoon.stormKit.dragoonStormTraitFocusedTrajectory.Description","<style=TraitAction>Aimed Action hits</style> create 2 <style=Heavy>Stormlances</style>. Killing an enemy with an <style=TraitAction>Aimed Action</style> creates Max <style=Heavy>Stormlances</style>.",
@@ -1533,7 +1535,7 @@ While at maximum <style=Heavy>Aegis</style>, the effect granted by any shield is
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.runicStrainPlagued.Description","Each <b>Rune</b> you use makes your <b>Runes</b> cost 6 more <b>Focus</b> for 20 seconds, stacking up to 4 times.",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitEagleEyeActive.Description","The <style=Highlight>Perfect Charged Attack</style> window is longer.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedAtFullHealthPlagued.Name","Unbloodied",
-"statusEffects.classes.stormbringer.stormKit.stormKitTraitStormcaller.Name","Stormcaller",
+"statusEffects.classes.stormbringer.stormKit.stormKitTraitStormcaller.Name","Stormcaller","مستدعي العواصف"
 "statusEffects.classes.crusader.traits.hallowedGround.Description","<style=TraitAction>Staggering</style> an enemy creates <style=Heavy>Struck Earth</style> for 6 seconds.",
 "statusEffects.classes.fencer.traits.freeQuickstep.Name","Free Quickstep",
 "statusEffects.classes.plaguebearer.maladyKit.plaguebearerTraitPatientZero.Name","Patient Zero",
@@ -1554,7 +1556,7 @@ While at maximum <style=Heavy>Aegis</style>, the effect granted by any shield is
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitPerfectPlay.Description","Every <style=Positive>3rd</style> <style=Highlight>attack hit</style> strikes with <style=Heavy>Afterimage</style>. <style=Negative>Damage taken is increased by 10%.</style>",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.parryFeastUnique.Description","You cannot eat <b>Food</b>. Each <b>Parry</b> restores 15% of your <b>Max Health</b>.",
 "statusEffects.keywordModifiers.buffs.vampirism.vampirism.Name","Vampirism",
-"statusEffects.entities.items.cooking.vegetables.mushroom.Name","Mushroom",
+"statusEffects.entities.items.cooking.vegetables.mushroom.Name","Mushroom","فطر"
 "statusEffects.classes.fencer.traits.freeQuickstep.Description","Your next <style=Highlight>Quickstep</style> costs no Stamina.",
 "statusEffects.classes.archer.traits.secondVersion.huntersInstinct.Description","Empowers your next attack against a <style=Highlight>Distant</style> enemy to deal <style=Positive>20%</style> increased damage. Later traits can let <style=Highlight>Hunter's Instinct</style> stack up to <style=Positive>2</style> times.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixWintersBitePlagued.Name","Winter's Bite",
@@ -1568,7 +1570,7 @@ That <style=TraitAction>Attack</style> deals extra damage equal to 15% of your [
 "statusEffects.classes.wraith.traits.finalCut.Name","Final Cut",
 "statusEffects.classes.wraith.traits.closingShadow.Description","Taking projectile damage grants <style=Positive>1</style> <style=Highlight>Mirage</style> and <style=Highlight>Quick</style> for <style=Positive>3s</style>. Can trigger once every <style=Positive>2s</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.ironBurdenUnique.Description","You always count as <b>Heavy</b>: your <b>Dodge</b> is a <b>Heavy Roll</b>, whatever you wear.",
-"statusEffects.keywordModifiers.buffs.savor.fireInTheHole.Name","Savor",
+"statusEffects.keywordModifiers.buffs.savor.fireInTheHole.Name","Savor","لذة"
 "statusEffects.classes.rogue.traits.cruelVerdict.Description","While at Max <style=Heavy>Razor</style>, your next <style=TraitAction>Spell</style> becomes a <style=TraitAction>Critical Hit</style> and spends all <style=Heavy>Razor</style>.",
 "statusEffects.keywordModifiers.buffs.dexterity.Description","[StatDodge] <b>Next Dodge</b> does not consume Stamina for {1} seconds",
 "statusEffects.classes.crusader.reworkKit.crusaderReworkTraitJudgement.Description","<style=TraitAction>Staggering</style> an enemy applies <style=Heavy>Vulnerability</style> to it.",
@@ -1639,7 +1641,7 @@ The attack has [StatAttackSpeed]  <style=TraitStat>Attack Speed</style> increase
 "statusEffects.classes.rogue.traits.overTheEdge.Description","Reaching Max <style=Heavy>Razor</style> grants <style=Heavy>Maniac</style>.
 <style=Heavy>Razor</style> doesn't decay while <style=Heavy>Maniac</style> lasts, but is completely lost once it ends.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.elementalDamageTakenIncreasedPlagued.Name","Elemental Weakness",
-"statusEffects.entities.items.consumables.weaponOils.actionData.oilFrostApplyActionData.Name","Frostscale Oil",
+"statusEffects.entities.items.consumables.weaponOils.actionData.oilFrostApplyActionData.Name","Frostscale Oil","زيت قشور الصقيع"
 "statusEffects.keywordModifiers.buffs.bastion.Description","[StatDamageTaken]  <style=TraitStat>Damage Resistance</style> is increased by {0}. Lasts 8 seconds.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixCriticalChancePlagued.Description","Enemy hits have a {0} chance to be <b>Critical Hits</b>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPlagueInfusionCommon.Description","Enemy attacks deal <b>Plague Damage</b>.",
@@ -1657,21 +1659,21 @@ The attack has [StatAttackSpeed]  <style=TraitStat>Attack Speed</style> increase
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitHoldTheLine.Description","<style=TraitAction>Charged Attacks</style> grant a [StatBarrier]  <style=TraitStat>Barrier</style> of 15% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> until the attack ends.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixMaxHealthIncreasedCommon.Description","Enemies have {0} more <b>Max Health</b>.",
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitHeavyHands.Name","Heavy Hands",
-"statusEffects.keywordModifiers.buffs.mirage.wraithMirageWraithform.Name","Blink",
+"statusEffects.keywordModifiers.buffs.mirage.wraithMirageWraithform.Name","Blink","وميض"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedAtLowHealthPlague.Description","Enemies deal 2% more <b>Damage</b> for every 10% of <b>Health</b> they have lost.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixIceInfusionPlagued.Name","Chilling Blows",
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitCoagulate.Description","Every 10% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> lost grants {2} <style=Heavy>Serration</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPestilencePlagued.Description","<b>Elite</b> enemies are surrounded by <b>Pestilence</b> that gains 1 stack every second in combat, up to 10.",
 "statusEffects.classes.brute.traits.lowBlow.Description","Striking an enemy from the side while you have <style=Highlight>Breach</style> consumes Breach to instantly knock down non-minor enemies and deal <style=Positive>50%</style> increased Poise Damage to elites.",
 "statusEffects.keywordModifiers.buffs.brand.pyromancerAzurefireText.Name","Azurefire",
-"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.applePie.Name","Apple Pie",
+"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.applePie.Name","Apple Pie","فطيرة تفاح"
 "statusEffects.keywordModifiers.buffs.savagery.savageryBloodFeud.Name","Savagery",
 "statusEffects.keywordModifiers.buildups.resolve.Description","Increases your <style=Highlight>Focus</style> regeneration by <style=Positive>50%</style> and grants a <style=Highlight>Barrier</style> that absorbs up to <style=Positive>200</style> damage.",
 "statusEffects.classes.frostMage.traits.iceShard.Name","Shatter Into Pieces",
 "statusEffects.classes.warlord.bloodlustKit.bloodletter.Description","Unleashing <style=Heavy>{1}</style> spill <style=Positive>3</style> <style=Bleed>Blood Blobs</style>.
 <style=Highlight>Rune Attacks</style> explodes all nearby <style=Bleed>Blood Blobs</style>, dealing <style=Bleed>200%</style> weapon damage.",
 "statusEffects.keywordModifiers.buffs.killerInstinct.assassinKillerInstinctText.Description","Reveals enemy sight.",
-"statusEffects.entities.items.cooking.vegetables.pumpkin.Name","Pumpkin",
+"statusEffects.entities.items.cooking.vegetables.pumpkin.Name","Pumpkin","يقطين"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.singleLife.Description","The Escalation starts with only <b>1 Life</b>.",
 "statusEffects.classes.dragoon.stormKit.dragoonStormTraitSpearsReach.Description","<style=TraitAction>Rune Attack hits</style> from 6 units away and <style=TraitAction>Aimed Action hits</style> grant <style=Heavy>{0}</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.boss.cascades.lifestealCascade.Name","Lifesteal Cascade",
@@ -1681,7 +1683,7 @@ The attack has [StatAttackSpeed]  <style=TraitStat>Attack Speed</style> increase
 "statusEffects.classes.cleric.holyKit.clericHolyTraitAegisChant.Description","The <style=Heavy>Litany</style> [StatBarrier]  <style=TraitStat>Barrier</style> is 9% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> per stack. While at max stacks, <style=TraitAction>Blocking</style> an attack spends all stacks.
 Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=TraitStat>Barrier</style> to <style=Heavy>Nearby</style> allies.",
 "statusEffects.classes.stormbringer.traits.stormbringerSwiftness.Name","Swiftness",
-"statusEffects.classes.harbinger.soulKit.harbingerSoulTraitReapersShroud.Name","Reaper's Shroud",
+"statusEffects.classes.harbinger.soulKit.harbingerSoulTraitReapersShroud.Name","Reaper's Shroud","كفن الحاصد"
 "statusEffects.classes.monk.withCategoriesTraits.tranquility.Name","Unbroken Form",
 "statusEffects.classes.warlord.traits.bloodHuntA.Name","Blood Hunt",
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitFirstCut.Description","Every 50% of [StatBleed]  <style=TraitBleed>Bleed buildup</style> you apply grants {2} <style=Heavy>Serration</style>.",
@@ -1697,7 +1699,7 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.keywordModifiers.buildups.aim.Description","At <style=Positive>10</style> stacks, <style=Highlight>Aim</style> becomes <style=Highlight>Perfect Aim</style>.",
 "statusEffects.classes.brute.traits.offBalance.Name","Off-Balance",
 "statusEffects.classes.sentinel.traits.profaneGraceFlag.Name","Profane Grace",
-"statusEffects.actions.playerRig.cerimRunes.frostMage.coldResistance.coldResistance.Name","Cold Resistance",
+"statusEffects.actions.playerRig.cerimRunes.frostMage.coldResistance.coldResistance.Name","Cold Resistance","مقاومة البرد"
 "statusEffects.classes.monk.comboKit.monkComboTraitOpenPalm.Name","Open Palm",
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitEarthshatter.Description","<style=TraitAction>Charged Attack hits</style> create a shockwave that deals <style=TraitPhysical>60% Physical damage</style> to enemies around the impact.
 <style=TraitAction>Charged Attacks</style> have <style=TraitStat>Wind-up Duration</style> increased by <style=TraitLoss>{0}</style>.",
@@ -1706,7 +1708,7 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitSpectralRhythm.Name","Spectral Rhythm",
 "statusEffects.enchantments.magical.statusEffects.focusCostDecreasedAfterRuneAttack.Name","Focus Cost Decreased After Rune Attack Status Data Asset A Modifier A",
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitBellows.Name","Bellows",
-"statusEffects.entities.items.cooking.fruits.firebrandBerries.Name","Firebrand Berries",
+"statusEffects.entities.items.cooking.fruits.firebrandBerries.Name","Firebrand Berries","توت الشعلة"
 "statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitSpiritWarden.Name","Spirit Warden",
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitThornwake.Name","Thornwake",
 "statusEffects.keywordModifiers.buildups.wayOfThePilgrimStack.Name","Way Of The Pilgrim Stack",
@@ -1720,7 +1722,7 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.keywordModifiers.buffs.blackIce.blackIce.Description","Standing on it grants [StatFocusGain]  <style=TraitStat>Focus Gain</style> increased by 15% and adds 10% to the [StatColdDamage]  <style=TraitIce>Frost buildup</style> of enemies every second, per stack. Grows with stacks. Lasts 20 seconds. Max 3 stacks.",
 "statusEffects.classes.marauder.reworkKit.marauderReworkTraitRimeCrown.Description","While in combat and wearing the same material in every armor slot, gain 1 <style=Heavy>Frostplate</style> every 2 seconds.",
 "statusEffects.keywordModifiers.buffs.plaguebearerMalady.plaguebearerMalady.Name","Malady",
-"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHarvestRare.Name","Harvest",
+"statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHarvestRare.Name","Harvest","حصاد"
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testCombatMastery.Description","When Combo crosses a threshold of <style=Positive>10</style>, your next hit deals <style=Positive>10%</style> increased damage.",
 "statusEffects.entities.interactives.housing.comfortSystem.tier6RestedBonus.Name","Well Rested",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRelentlessPlagued.Description","Each time you <b>Block</b> an enemy's attack, that enemy deals 10% more <b>Damage</b> for 8 seconds, stacking up to 4 times.",
@@ -1736,7 +1738,7 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.keywordModifiers.buffs.desecration.Name","Desecration",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitSnapShotStacks.Description","<style=Positive>15%</style> Critical Chance per consecutive <style=Highlight>Perfect Charged Attack</style> hit, up to <style=Positive>45%</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixRelentlessRare.Name","Relentless",
-"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.sirloinPlatter.Name","Sirloin Platter",
+"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.sirloinPlatter.Name","Sirloin Platter","طبق شريحة لحم الخاصرة"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.equipmentDisabledUnique.Name","Disarmed",
 "statusEffects.classes.barbarian.primalKit.barbarianTraitDemonWithin.Description","Reaching Max <style=Heavy>Savagery</style> grants [StatPhysicalDamage]  <style=TraitPhysical>Physical</style> and [StatBleed]  <style=TraitBleed>Bleed damage</style> increased by 25% and [StatDamageTaken]  <style=TraitStat>Damage Resistance</style> increased by 20% for 10 seconds.
 <style=TraitAction>Dodging</style> ends it early. When it ends, lose all <style=Heavy>Savagery</style>.",
@@ -1789,13 +1791,13 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.classes.plaguebearer.maladyKit.plaguebearerMaladyTraitPlagueKiss.Name","Plague Kiss",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPlagueMoonPlagued.Name","Plague Moon",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixEnemiesDrinkRare.Name","Battle Draught",
-"statusEffects.actions.playerRig.cerimRunes.cerim.illuminate.illuminate.Name","Illuminate",
+"statusEffects.actions.playerRig.cerimRunes.cerim.illuminate.illuminate.Name","Illuminate","إنارة"
 "statusEffects.keywordModifiers.buffs.infusedStrikes.infusedStrikeFire.Name","Zealot's Flame",
 "statusEffects.classes.archer.traits.hunterSInstinct.Name","Hunter's Instinct",
 "statusEffects.classes.warlord.traits.spinToWin.Name","Spin to Win",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHulkingRare.Name","Hulking",
 "statusEffects.petDog.Description","Increases your <style=Highlight>Max Health</style> by <style=Positive>20%</style>.",
-"statusEffects.actions.playerRig.cerimRunes.knight.damageSurge.damageSurge.Name","Damage Surge",
+"statusEffects.actions.playerRig.cerimRunes.knight.damageSurge.damageSurge.Name","Damage Surge","فورة الضرر"
 "statusEffects.classes.harbinger.traits.mortalWeight.Description","Focus-spending actions deal <style=Positive>40%</style> increased <style=Highlight>Poise</style> damage. Against <style=Highlight>Doomed</style> enemies, this becomes <style=Positive>80%</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixPhysicalResistanceCommon.Description","Enemies take {0} less <b>Physical Damage</b> but {1} more <b>Elemental Damage</b>.",
 "statusEffects.classes.berserker.traits.upgradableTraits.woundedBeastBase.Name","Wounded Beast",
@@ -1803,7 +1805,7 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.classes.guardian.aegisKit.guardianAegisTraitGuardianAngel.Description","Reaching <style=Heavy>Low Health</style> grants a [StatBarrier]  <style=TraitStat>Barrier</style> of 50% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> until combat ends, once every 3 minutes.",
 "statusEffects.classes.rogue.traits.treacherousBlade.Description","For 3 seconds after a <style=TraitAction>Perfect Dodge</style>, <style=TraitAction>hits</style> grant 5 <style=Heavy>Razor</style>.",
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitSlowBurn.Name","Cinder Trail",
-"statusEffects.entities.items.consumables.weaponOils.actionData.oilBladeApplyActionData.Name","Blade Oil",
+"statusEffects.entities.items.consumables.weaponOils.actionData.oilBladeApplyActionData.Name","Blade Oil","زيت الشفرة"
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testZen.Name","Zen",
 "statusEffects.classes.marauder.traits.secondVersion.frostboundCrown.Description","Your weapon gains <style=Ice>Cold Infusion</style>. While nearby a <style=Ice>Frozen</style> enemy, gain <style=Positive>{2}</style> <style=Heavy>{1}</style> every <style=Positive>{0}</style> seconds.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.focusCostIncreasedPlagued.Name","Runic Toll",
@@ -1812,12 +1814,12 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitQuillward.Name","Quillward",
 "statusEffects.classes.fencer.traits.threadTheNeedle.Name","Thread the Needle",
 "statusEffects.classes.harbinger.traits.patientReaper.Description","<style=Highlight>Charge Attacks</style> grant <style=Positive>1</style> <style=Highlight>Reaping</style>, even against a single enemy.",
-"statusEffects.boons.rush.unique.adrenalineRush.Name","Adrenaline Rush",
+"statusEffects.boons.rush.unique.adrenalineRush.Name","Adrenaline Rush","تدفق الأدرينالين"
 "statusEffects.classes.warlord.traits.spinToWin.Description","Spinning attacks apply <style=Highlight>Spin to Win Bleed</style> buildup and gain <style=Highlight>Movement Speed</style> while hitting Bleeding enemies.",
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitRazorGale.Name","Razor Gale",
 "statusEffects.classes.fencer.traits.parryMastery.Name","Parry Mastery",
 "statusEffects.classes.paladin.traits.temperingBlows.Description","<style=TraitAction>Being hit</style> grants 1 <style=Heavy>Conviction</style>, 2 while winding up a <style=TraitAction>Charged Attack</style>.",
-"statusEffects.actions.playerRig.cerimRunes.barbarian.thorns.thorns.Name","Thorns",
+"statusEffects.actions.playerRig.cerimRunes.barbarian.thorns.thorns.Name","Thorns","أشواك"
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitStillMind.Description","<style=TraitAction>Parries</style> restore {0} of your [StatMaxFocus]  <style=TraitStat>Max Focus</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.boss.cascades.regenHealthCascade.Name","Regen Health Cascade",
 "statusEffects.classes.monk.withCategoriesTraits.relentlessAdvance.Name","Relentless Advance",
@@ -1828,7 +1830,7 @@ Spending <style=Heavy>Litany</style> also grants the [StatBarrier]  <style=Trait
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.brandOnHitPlagued.Description","Enemy hits <b>Brand</b> you: 15% more <b>Damage over Time</b> taken per stack, up to 5. Lasts until you leave combat.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreasedAfterFood.Description","<b>Damage Taken</b> increased after <b>Consuming Food</b>",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedAtLowHealth.Description","Deals {0} more <b>Damage</b> at low <b>Health</b>",
-"statusEffects.actions.playerRig.cerimRunes.pyromancer.heatEnchantment.heatEnchantment.Name","Heat Enchantment",
+"statusEffects.actions.playerRig.cerimRunes.pyromancer.heatEnchantment.heatEnchantment.Name","Heat Enchantment","سحر الحرارة"
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitCrosswind.Name","Crosswind",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.healingDecreased.Description","<b>Healing</b> decreased by {0}",
 "statusEffects.classes.cleric.traits.absolution.Name","Absolution",
@@ -1894,13 +1896,13 @@ Each <style=Heavy>Force Palm</style> grants the next element's Infusion and [Sta
 "statusEffects.keywordModifiers.buffs.fortress.Name","Fortress",
 "statusEffects.keywordModifiers.buffs.arcCharge.Name","Arc Charge",
 "statusEffects.enchantments.unique.bows.cherryWoodBow.heatDamageIncreasedAfterColdDamageDealt.Name","Heat Damage Increased After Cold Damage Dealt Modifier A Status Data Asset A Modifier A",
-"statusEffects.classes.dragoon.stormKit.dragoonStormTraitSkybreaker.Name","Skybreaker",
+"statusEffects.classes.dragoon.stormKit.dragoonStormTraitSkybreaker.Name","Skybreaker","كاسر السماء"
 "statusEffects.enchantments.unique.weapons.corpseSmearedBlade.taint.Name","Taint Status A Modifier A",
 "statusEffects.classes.cutthroat.traits.secondVersion.devilsBrew.Name","Devil's Brew",
 "statusEffects.classes.warlord.bloodlustKit.bloodyBattlefield.Name","Bloody Battlefield",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.loseFocusOnDamageTaken.Name","Lose Focus On Damage Taken",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitRefrain.Description","<style=TraitAction>Perfect Dodges</style> grant 2 <style=Heavy>{1}</style> to you and <style=Heavy>Nearby</style> allies.",
-"statusEffects.entities.items.cooking.vegetables.corn.Name","Corn",
+"statusEffects.entities.items.cooking.vegetables.corn.Name","Corn","ذرة"
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitCreepingFrost.Name","Creeping Frost",
 "statusEffects.keywordModifiers.buffs.quickStaminaRunningReduced.Description","You gain <style=Positive>20%</style> increased <style=Highlight>Movement Speed</style>.",
 "statusEffects.keywordModifiers.buffs.sated.Description","[StatHealthRegen] <b>Health Regeneration</b> increased by {0} for {1} seconds
@@ -1931,7 +1933,7 @@ Attacks on you while you have a <style=Heavy>Barrier</style> are automatically b
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDoubleStrikeRare.Description","Enemy hits have a 10% chance to strike twice.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreasedRare.Name","Frailty",
 "statusEffects.classes.plaguebearer.maladyKit.plaguebearerMaladyTraitCarrier.Name","Carrier",
-"statusEffects.boons.rush.common.quickStrike.Name","Quick Strike",
+"statusEffects.boons.rush.common.quickStrike.Name","Quick Strike","ضربة خاطفة"
 "statusEffects.keywordModifiers.buildups.adrenalineSpikeA.Name","Adrenaline Spike",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixLightningInfusionRare.Description","Enemy attacks deal <b>Lightning Damage</b> and build <b>Shock</b> {0} faster.",
 "statusEffects.classes.guardian.aegisKit.guardianAegisTraitBlessedSteel.Description","Blocked hits have [StatDamage]  <style=TraitStat>Damage</style> reduced by 20%.",
@@ -1947,7 +1949,7 @@ Attacks on you while you have a <style=Heavy>Barrier</style> are automatically b
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.openGuardUnique.Description","You cannot <b>Block</b> or <b>Parry</b>. Dodging costs 75% less <b>Stamina</b>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.bossAtEveryLevel.Description","Every Escalation level ends with a final <b>Boss</b> fight.",
 "statusEffects.classes.stormbringer.reworkKit.stormbringerReworkTraitLiveWire.Description","<style=TraitAction>Skill hits</style> restore 5 <style=TraitStat>Focus</style> [StatFocus].",
-"statusEffects.classes.harbinger.traits.harvest.Name","Harvest",
+"statusEffects.classes.harbinger.traits.harvest.Name","Harvest","حصاد"
 "statusEffects.enchantments.magical.statusEffects.movementSpeedIncreasedAfterKill.Name","Movement Speed Increased After Kill Status Data Asset A Modifier A",
 "statusEffects.keywordModifiers.buffs.harbingerPestilence.harbingerPestilence.Description","Deals <style=TraitPlague>5% Plague damage</style> to enemies within 4 units every second, plus <style=TraitPlague>2%</style> for every 10 stacks. Counts as <style=TraitStat>Damage Over Time</style>. Lasts 4 seconds, refreshed by gaining a stack or hitting an enemy with an attack. Max 150 stacks.",
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitBristleback.Name","Bristleback",
@@ -2002,7 +2004,7 @@ Your next attack consumes all stacks of <style=Highlight>Wounded Beast</style> t
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitSpiritVeilPenalty.Name","Spirit Veil",
 "statusEffects.keywordModifiers.buffs.vigil.sentinelVigilBulwark.Description","Each stack reduces incoming damage by <style=Positive>0.5%</style> of your maximum Health, up to <style=Positive>50%</style> of the hit. Lost when combat ends. Maximum <style=Positive>12</style> stacks.",
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitFlicker.Name","Flicker",
-"statusEffects.classes.dragoon.traits.skybreaker.Name","Skybreaker",
+"statusEffects.classes.dragoon.traits.skybreaker.Name","Skybreaker","كاسر السماء"
 "statusEffects.classes.knight.traits.faceTheStorm.Description","Reduces physical incoming attack damage by <style=Positive>20%</style> if you are hit from the <style=Highlight>Front</style>.",
 "statusEffects.keywordModifiers.buffs.precision.Description","While active, <style=Highlight>Precision</style> increases your <style=Positive>Critical Hit</style> chance by <style=Positive>12%</style> for each of up to <style=Positive>8</style> stacks.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHealOnStaggerRare.Name","Feeding on Weakness",
@@ -2037,7 +2039,7 @@ Your next attack consumes all stacks of <style=Highlight>Wounded Beast</style> t
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitAnsweringSteel.Description","For 2 seconds after a <style=TraitAction>Parry</style>, your next <style=TraitAction>hit</style> fills the target's <style=Heavy>Needle Thread</style>.",
 "statusEffects.classes.pyromancer.reworkKit.pyromancerReworkTraitPrideOfTheSun.Description","Max <style=Heavy>Heat</style> is increased by 5.
 While above 5 stacks, <style=TraitAction>Spells</style> unleash a <style=Heavy>Heat Burst</style> and spend only 1 stack.",
-"statusEffects.entities.interactives.inn.restedBonuses.tier5InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}",
+"statusEffects.entities.interactives.inn.restedBonuses.tier5InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}","[StatExperience] زيادة <b>اكتساب الخبرة</b> بمقدار {0}"
 "statusEffects.classes.cutthroat.traits.savor.Description","At max stacks, <style=TraitAction>consuming Food</style> activates it: [StatCritical]  <style=TraitStat>Critical Chance</style> and [StatCritical]  <style=TraitStat>Critical Damage</style> are increased by 15% for every 5 stacks. Each stack lasts 3 seconds. Max 10 stacks.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBulwarkGroundRare.Description","<b>Elite</b> enemies raise a <b>Fortress</b> at half <b>Health</b>: enemies within 4 meters take 20% less <b>Damage</b> for 8 seconds.",
 "statusEffects.classes.plaguebearer.traits.necrosis.Description","Recover Health based on the percentage of enemy Health lost to damage over time effects. <style=Plague>Plague</style> applied by you deals damage over time, but decays <style=Negative>200%</style> faster.",
@@ -2068,7 +2070,7 @@ Nearby allies gain <style=Positive>+10%</style> damage for <style=Positive>10</s
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixLightningInfusionCommon.Name","Shocking Blows",
 "statusEffects.actions.playerRig.cerimRunes.monk.zenState.zenStateStatusAPlague.Name","Zen State Status A Plague",
 "statusEffects.classes.marauder.reworkKit.marauderReworkTraitFrostRites.Description","<style=TraitAction>Spells</style> grant 3 <style=Heavy>Frostplate</style>.",
-"statusEffects.entities.items.cooking.fruits.blueberries.Name","Blueberries",
+"statusEffects.entities.items.cooking.fruits.blueberries.Name","Blueberries","توت أزرق"
 "statusEffects.classes.cleric.holyKit.clericHolyTraitMeasuredBlows.Name","Measured Blows",
 "statusEffects.classes.fencer.traits.flawless.Description","Your next <style=Highlight>Basic Attack</style> briefly deals <style=Highlight>True Damage</style>.",
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitVanishingActLockout.Description","You can't gain <style=Heavy>Mirage</style>.",
@@ -2167,9 +2169,9 @@ Nearby allies gain <style=Positive>+10%</style> damage for <style=Positive>10</s
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.chargeSpeedDecreasedRare.Name","Heavy Arms",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixManiacPlagued.Name","Maniac",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixMaxHealthIncreasedPlague.Name","Hardy Foes",
-"statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitBulwark.Name","Bulwark",
+"statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitBulwark.Name","Bulwark","المتراس"
 "statusEffects.classes.archer.traits.barrage.Name","Barrage",
-"statusEffects.boons.rush.common.grittedTeeth.Name","Gritted Teeth",
+"statusEffects.boons.rush.common.grittedTeeth.Name","Gritted Teeth","صرير الأسنان"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.plagueBoundGearRare.Name","Plague-Bound Gear",
 "statusEffects.classes.paladin.traits.afterglow.Name","Afterglow",
 "statusEffects.keywordModifiers.buffs.mirage.wraithMirageArmed.Name","Mirage",
@@ -2192,7 +2194,7 @@ Nearby allies gain <style=Positive>+10%</style> damage for <style=Positive>10</s
 "statusEffects.classes.paladin.traits.stokeTheFlames.Description","Every 3 <style=TraitAction>hits</style> grant 1 <style=Heavy>Radiant Fire</style>. <style=TraitAction>Charged Attack hits</style> count as 3.",
 "statusEffects.classes.paladin.traits.hammerfall.Name","Hammerfall",
 "statusEffects.keywordModifiers.buffs.spearsReach.spearsReachSteady.Name","Spear's Reach",
-"statusEffects.entities.items.consumables.cookedMeals.elegantPlatter.heartyHarvestRagout.Name","Hearty Harvest Ragout",
+"statusEffects.entities.items.consumables.cookedMeals.elegantPlatter.heartyHarvestRagout.Name","Hearty Harvest Ragout","يخنة الحصاد الدسمة"
 "statusEffects.classes.harbinger.soulKit.harbingerSoulTraitPlagueWind.Name","Plague Wind",
 "statusEffects.classes.pyromancer.traits.toAshesWithThem.Description","When <style=Highlight>Damage Over Time</style> effects would kill an enemy within the next <style=Positive>5</style> seconds, execute them immediately. This includes <style=Fire>Burn</style>, <style=Plague>Necrosis</style> and <style=Highlight>Bleed</style>.",
 "statusEffects.classes.wraith.traits.exsanguinate.Description","Your <style=Highlight>Bleed</style> buildup is increased by <style=Positive>25%</style>, and <style=Highlight>Final Cut</style>'s strikes are strengthened from <style=Positive>35%</style> to <style=Positive>50%</style> damage each.",
@@ -2223,7 +2225,7 @@ After 10 seconds, gain <style=Heavy>Bastion</style> instead.
 <style=TraitAction>Being hit</style> or <style=TraitAction>Blocking</style> an attack removes the resistance and <style=Heavy>Bastion</style>.",
 "statusEffects.classes.marauder.traits.secondVersion.iceboundAdvanceFlag.Name","Savage Winter",
 "statusEffects.classes.brute.carapaceKit.bruteCarapaceTraitWeightedQuills.Name","Weighted Quills",
-"statusEffects.keywordModifiers.buffs.quick.Name","Quick",
+"statusEffects.keywordModifiers.buffs.quick.Name","Quick","سريع"
 "statusEffects.classes.plaguebearer.rotKit.miasma.Name","Miasma",
 "statusEffects.classes.plaguebearer.maladyKit.plaguebearerTraitBrainFever.Name","Brain Fever",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.staminaRegenDecreasedPlagued.Description","Your <b>Stamina</b> recovers {0} more slowly.",
@@ -2253,7 +2255,7 @@ Your next hit deals <style=Positive>+5%</style> damage per second <style=Highlig
 "statusEffects.classes.fencer.traits.quickstep.Description","Your next dodge becomes a <style=Heavy>Quickstep</style>. Lasts <style=Positive>10</style> seconds.",
 "statusEffects.classes.cutthroat.traits.infamy.Name","Infamy",
 "statusEffects.keywordModifiers.debuffs.mark.Description","The target suffers a <style=Negative>10% increase in damage taken</style> from all sources.",
-"statusEffects.actions.playerRig.cerimRunes.stormbringer.electricResistance.electricResistance.Name","Electric Resistance",
+"statusEffects.actions.playerRig.cerimRunes.stormbringer.electricResistance.electricResistance.Name","Electric Resistance","مقاومة الكهرباء"
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitStillness.Name","Stillness",
 "statusEffects.classes.monk.comboKit.monkComboTraitHandOfTheTiger.Name","Hand of the Tiger",
 "statusEffects.keywordModifiers.buffs.carapace.bruteCarapaceQuillstorm.Description","At max stacks, gain a [StatBarrier]  <style=TraitStat>Barrier</style> of 10% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> and <style=Heavy>Uninterruptible</style>. <style=TraitAction>Being hit</style> unleashes all stacks as a ring of spikes, dealing <style=TraitDamage>60%</style> [StatRetaliation]  <style=TraitDamage>Retaliation damage</style> to enemies hit. Max 4 stacks.",
@@ -2300,7 +2302,9 @@ The <style=Heavy>Unyielding</style> [StatBarrier]  <style=TraitStat>Barrier</sty
 "statusEffects.classes.rogue.traits.adrenalineSpike.Description","Every 4 <style=TraitAction>Critical Hits</style> grant <style=Heavy>Clarity</style>.",
 "statusEffects.entities.interactives.housing.comfortSystem.tier5RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}
 [StatMaxStamina] <b>Max Stamina</b> increased by {1}
-[StatMaxFocus] <b>Max Focus</b> increased by {2}",
+[StatMaxFocus] <b>Max Focus</b> increased by {2}","[StatMaxHealth] زيادة <b>الحد الأقصى للصحة</b> بمقدار {0}
+[StatMaxStamina] زيادة <b>الحد الأقصى للتحمل</b> بمقدار {1}
+[StatMaxFocus] زيادة <b>الحد الأقصى للتركيز</b> بمقدار {2}"
 "statusEffects.classes.fencer.traits.coupDeGrace.Name","Coup de Grace",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.maxHungerDecreasedPlagued.Name","Poor Appetite",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.criticalChanceDecreasedRare.Name","Dulled Edge",
@@ -2310,7 +2314,7 @@ The <style=Heavy>Unyielding</style> [StatBarrier]  <style=TraitStat>Barrier</sty
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitGutRip.Description","Unleashing <style=Heavy>Bloodlust</style> also rips out 2 <style=Heavy>Blood Blobs</style>.",
 "statusEffects.classes.brute.traits.lowBlow.Name","Low Blow",
 "statusEffects.classes.guardian.traits.focusedStrikes.Name","Focused Strikes",
-"statusEffects.keywordModifiers.buffs.harvest.harvest.Name","Harvest",
+"statusEffects.keywordModifiers.buffs.harvest.harvest.Name","Harvest","حصاد"
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitPikeBreaker.Description","While in combat with 2 or more enemies, gain <style=Heavy>Bastion</style>.",
 "statusEffects.classes.dragoon.traits.focusedTrajectory.Name","Focused Trajectory",
 "statusEffects.classes.wraith.traits.shadowStep.Description","Blinking grants <style=Highlight>Shadow Step</style> for <style=Positive>4s</style>. Your next Rear Attack deals <style=Positive>25%</style> increased damage, then Shadow Step is consumed.",
@@ -2355,11 +2359,11 @@ The <style=Heavy>Unyielding</style> [StatBarrier]  <style=TraitStat>Barrier</sty
 "statusEffects.keywordModifiers.buffs.stormlance.stormlanceCap2Aimed.Description","A spear of lightning that waits <style=Positive>10</style> seconds. Your next <style=Highlight>Rune</style> or <style=Highlight>Aimed Action</style> hit sends every <style=Heavy>Stormlance</style> through the target. Maximum <style=Positive>2</style>.",
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testPathOfWarding.Name","Path Of Warding",
 "statusEffects.classes.knight.traits.fullHarness.Description","When wearing <style=Highlight>Plate armor</style> pieces in all slots, taking a hit deals <style=Highlight>Poise</style> damage to the attacker, scaling with pre-mitigation damage.",
-"statusEffects.classes.archer.kinshipKit.archerKinshipTraitEagleEyeActive.Name","Eagle Eye",
+"statusEffects.classes.archer.kinshipKit.archerKinshipTraitEagleEyeActive.Name","Eagle Eye","عين الصقر"
 "statusEffects.classes.archer.traits.secondVersion.barrageAdditionalProjFlag.Name","Split Shot",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixStaggerResistanceIncreasedPlagued.Description","Enemies take {0} less <b>Stagger</b>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreasedAtLowStamina.Name","Damage Taken Increased At Low Stamina",
-"statusEffects.classes.knight.oathKitV2.knightOathV2TraitSecondWind.Name","Second Wind",
+"statusEffects.classes.knight.oathKitV2.knightOathV2TraitSecondWind.Name","Second Wind","فرصة ثانية للحياة"
 "statusEffects.keywordModifiers.buffs.stormlance.stormlanceCap3Aimed.Name","Stormlance",
 "statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitWardensReach.Name","Warden's Reach",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.ironBurdenUnique.Name","Iron Burden",
@@ -2371,7 +2375,7 @@ The <style=Heavy>Unyielding</style> [StatBarrier]  <style=TraitStat>Barrier</sty
 
 You no longer gain <style=Highlight>Focus</style> while blocking.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.openWoundsPlagued.Name","Open Wounds",
-"statusEffects.keywordModifiers.buffs.pestilence.Name","Pestilence",
+"statusEffects.keywordModifiers.buffs.pestilence.Name","Pestilence","وباء"
 "statusEffects.keywordModifiers.buffs.plaguebearerMalady.plaguebearerVirulent.Name","Outbreak",
 "statusEffects.classes.paladin.traits.stokeTheFlames.Name","Stoke the Flames",
 "statusEffects.classes.cleric.traits.providentialGrace.Name","Providential Grace",
@@ -2430,7 +2434,7 @@ Healing received is reduced by <style=Negative>30%</style> unless a nearby enemy
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitSteadyHand.Name","Keen Eye",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.healingDecreasedPlagued.Name","Tainted Blood",
 "statusEffects.classes.berserker.rallyKit.cleaveDeep.Name","Cleave Deep",
-"statusEffects.boons.rush.plagued.darkFuse.Name","Dark Fuse",
+"statusEffects.boons.rush.plagued.darkFuse.Name","Dark Fuse","فتيل مظلم"
 "statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitTradeBlows.Description","<style=TraitAction>Being hit</style> grants 2 <style=Heavy>Vigil</style>. <style=TraitAction>Parries</style> grant 6 <style=Heavy>Vigil</style>.",
 "statusEffects.classes.cutthroat.savorKit.cutthroatSavorTraitRumRunner.Description","<style=TraitAction>Consuming Food</style> grants 5 <style=Heavy>Savor</style>. Using a <style=TraitAction>Bomb</style> grants 3 <style=Heavy>Savor</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.vulnerableOnStaggerCommon.Name","Left Open",
@@ -2439,7 +2443,7 @@ Healing received is reduced by <style=Negative>30%</style> unless a nearby enemy
 "statusEffects.keywordModifiers.buildups.burningWorldBuildupCounter.Description","The target's <style=Highlight>Health</style> is reduced by <style=Negative>15%</style> for each <style=Highlight>Burning World Buildup</style> stack they have.",
 "statusEffects.classes.marauder.reworkKit.marauderReworkTraitWolfOfWinter.Name","Wolf of Winter",
 "statusEffects.classes.marauder.traits.secondVersion.northernWinds.Name","Northern Winds",
-"statusEffects.keywordModifiers.buffs.RegainableHealth.Name","Regainable Health",
+"statusEffects.keywordModifiers.buffs.RegainableHealth.Name","Regainable Health","الصحة المستردة"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageTakenDecreasedRare.Name","Toughened",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixStaggerResistanceIncreasedPlagued.Name","Unshaken",
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitSwornSteel.Description","Every 3 <style=TraitAction>Charged Attack hits</style> on the same enemy apply <style=Heavy>Vulnerability</style>.",
@@ -2448,7 +2452,7 @@ Healing received is reduced by <style=Negative>30%</style> unless a nearby enemy
 "statusEffects.classes.crusader.reworkKit.crusaderReworkTraitStormInfusion.Name","Storm Infusion",
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitThroughTheGuard.Name","Through the Guard",
 "statusEffects.classes.berserker.traits.upgradableTraits.gritBase.Name","Grit",
-"statusEffects.keywordModifiers.buffs.quickStaminaRunningReduced.Name","Quick",
+"statusEffects.keywordModifiers.buffs.quickStaminaRunningReduced.Name","Quick","سريع"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.openWoundsPlagued.Description","Every hit you take builds 35% <b>Bleed</b> on you.",
 "statusEffects.classes.plaguebearer.traits.suffering.Name","Suffering Pulse",
 "statusEffects.classes.dragoon.traits.slipstreamReversal.Description","When you would take damage, consume <style=Positive>3</style> <style=Highlight>Slipstream</style> stacks to teleport behind the attacker.",
@@ -2476,7 +2480,7 @@ While <style=Heavy>Cloaked</style>, <style=TraitAction>Rune Attacks</style> have
 For 3 seconds after a <style=TraitAction>Perfect Dodge</style>, your next <style=TraitAction>hit</style> creates 2 <style=Heavy>Stormlances</style>.",
 "statusEffects.classes.wraith.traits.shadowStepA.Name","Shadow Step",
 "statusEffects.classes.cutthroat.traits.rearAdvantage.Name","Rear Advantage",
-"statusEffects.keywordModifiers.buffs.savor.savorActiveIronFire.Name","Savor",
+"statusEffects.keywordModifiers.buffs.savor.savorActiveIronFire.Name","Savor","لذة"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixSurgeRare.Name","Surge",
 "statusEffects.keywordModifiers.buffs.bloodBlobs.Description","Walk over it to restore <style=Positive>2.5%</style> of your maximum Health [StatMaxHealth].",
 "statusEffects.classes.rogue.traits.twistTheKnife.Description","<style=Highlight>Backstab</style> grants <style=Positive>{6}</style> <style=Heavy>{4}</style> and <style=Positive>{7}</style> <style=Heavy>{5}</style>.",
@@ -2496,12 +2500,12 @@ For 3 seconds after a <style=TraitAction>Perfect Dodge</style>, your next <style
 "statusEffects.classes.marauder.reworkKit.marauderReworkTraitWolfOfWinter.Description","While your weapon has no elemental infusion, <style=TraitPhysical>Physical</style> <style=TraitAction>hits</style> grant 1 <style=Heavy>Winter's Bite</style>.",
 "statusEffects.classes.monk.traits.monkButWithBasicAttackCountInstead.testFracturingStrikes.Name","Fracturing Strikes",
 "statusEffects.classes.frostMage.traits.wintersEmbraceA.Description","While an enemy is <style=Ice>Frozen</style>, you trigger a <style=Heavy>Mend</style> pulse every <style=Positive>{0}</style> seconds.",
-"statusEffects.keywordModifiers.buffs.harbingerPestilence.harbingerPestilence.Name","Pestilence",
+"statusEffects.keywordModifiers.buffs.harbingerPestilence.harbingerPestilence.Name","Pestilence","وباء"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixEnemiesDrinkPlagued.Description","The first time an <b>Elite</b> drops below half <b>Health</b>, it heals 35% of its <b>Max Health</b> over 3 seconds.",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitToll.Name","Toll",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedCommon.Name","Brutal Foes",
 "statusEffects.keywordModifiers.buffs.clarity.Name","Clarity",
-"statusEffects.keywordModifiers.buffs.intelligence.Name","Intelligence",
+"statusEffects.keywordModifiers.buffs.intelligence.Name","Intelligence","الذكاء"
 "statusEffects.classes.sentinel.vigilKit.sentinelVigilTraitOathspear.Description","<style=TraitAction>Spells</style> with a [StatFocusCost]  <style=TraitStat>Focus Cost</style> of 100 create a <style=Heavy>Fortress</style> for 6 seconds.",
 "statusEffects.keywordModifiers.buffs.unyielding.Name","Unyielding",
 "statusEffects.classes.cutthroat.traits.legendaryCutthroat.Description","At maximum Infamy, Fatalities and attacks against Bleeding enemies refresh Infamous and grant Grand Flourish. If Grand Flourish is already active, the next Focus-spending action deals even more damage.",
@@ -2557,7 +2561,7 @@ While at max stacks, gain a [StatBarrier]  <style=TraitStat>Barrier</style> of 2
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.runicStrainRare.Name","Runic Strain",
 "statusEffects.classes.stormbringer.traits.stormbringerThundercoil.Name","Thundercoil",
 "statusEffects.classes.sentinel.traits.rotbringer.Name","Rotbringer",
-"statusEffects.keywordModifiers.buffs.reflex.Name","Quick Strike",
+"statusEffects.keywordModifiers.buffs.reflex.Name","Quick Strike","ضربة خاطفة"
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitFlinch.Description","<style=Highlight>Perfect Dodges</style> grant <style=Heavy>{1}</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.runesCostHealthPlagued.Name","Blood Runes",
 "statusEffects.classes.paladin.traits.zealousStrike.Name","Zealous Strike",
@@ -2569,13 +2573,13 @@ While at max stacks, gain a [StatBarrier]  <style=TraitStat>Barrier</style> of 2
 "statusEffects.classes.harbinger.soulKit.harbingerSoulTraitUnclean.Description","<style=Highlight>Charged Attacks</style> <style=Plague>Infect</style> you for <style=Positive>6</style> seconds. While <style=Plague>Infected</style>, deal <style=Positive>+25%</style> <style=Plague>Plague</style> damage.
 
 They cost <style=Negative>3%</style> Health.",
-"statusEffects.keywordModifiers.buffs.sneak.assassinSneakText.Name","Sneak",
-"statusEffects.entities.items.consumables.rations.staleShortbread.Name","Stale Shortbread",
+"statusEffects.keywordModifiers.buffs.sneak.assassinSneakText.Name","Sneak","تسلل"
+"statusEffects.entities.items.consumables.rations.staleShortbread.Name","Stale Shortbread","كعك جاف"
 "statusEffects.classes.assassin.shadowKit.assassinShadowTraitVanish.Description","While in combat, after {1} seconds with no enemy <style=Heavy>Nearby</style>, gain <style=Heavy>Cloaked</style>.
 While out of combat, <style=TraitAction>Sidling</style> grants <style=Heavy>Cloaked</style>.",
 "statusEffects.keywordModifiers.debuffs.verdict.verdictModifier.Name","Verdict",
 "statusEffects.classes.stormbringer.traits.stormbringerSwiftness.Description","<style=Highlight>Quick</style> you apply also reduces Stamina cost while running by <style=Positive>50%</style>.",
-"statusEffects.entities.interactives.inn.restedBonuses.tier6InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}",
+"statusEffects.entities.interactives.inn.restedBonuses.tier6InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}","[StatExperience] زيادة <b>اكتساب الخبرة</b> بمقدار {0}"
 "statusEffects.classes.sentinel.traits.deathBloomFlag.Description","<style=Plague>Infused Strike Plague</style> now also unleashes a burst of <style=Plague>Plague</style> around the target, dealing damage equal to <style=Positive>15%</style> of the triggering hit and <style=Positive>healing you</style> for <style=Positive>5%</style> of your maximum Health.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.movementSpeedDecreasedRare.Description","Your <b>Movement Speed</b> is reduced by {0}.",
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitFrostTrail.Description","<style=TraitAction>Perfect Dodges</style> create 2 <style=Heavy>Ice Shards</style> around you.",
@@ -2593,7 +2597,7 @@ While out of combat, <style=TraitAction>Sidling</style> grants <style=Heavy>Cloa
 "statusEffects.classes.monk.traits.relentlessCadence.Description","<style=Highlight>Combo Sequence</style> increases Stamina Regeneration through the authored Relentless Cadence scaling tier.",
 "statusEffects.entities.interactives.housing.comfortSystem.tier3RestedBonus.Name","Well Rested",
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitColdDistance.Description","While no enemy is <style=Heavy>Nearby</style>, <style=TraitAction>Skill hits</style> grant a [StatBarrier]  <style=TraitStat>Barrier</style> of 3% of your [StatMaxHealth]  <style=TraitStat>Max Health</style>, up to 10%.",
-"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.fruitPie.Name","Fruit Pie",
+"statusEffects.entities.items.consumables.cookedMeals.succulentFeast.fruitPie.Name","Fruit Pie","فطيرة فواكه"
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitBloodDrinker.Name","Blood Drinker",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixArmorPenetrationCommon.Name","Piercing Blows",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.movementSpeedDecreasedPerNearbyEnemy.Description","<b>Movement Speed</b> decreased by {0} per nearby <b>Enemy</b>",
@@ -2639,7 +2643,7 @@ While out of combat, <style=TraitAction>Sidling</style> grants <style=Heavy>Cloa
 "statusEffects.keywordModifiers.buffs.mirage.wraithMirageWraithform.Description","Your <style=Highlight>Dodge</style> is a <style=Highlight>Blink</style>.",
 "statusEffects.classes.knight.oathKitV2.knightOathV2TraitEarthshatter.Name","Groundbreaker",
 "statusEffects.classes.cleric.holyKit.clericHolyTraitOpenHand.Description","Every 100 <style=TraitStat>Focus</style> [StatFocus] spent grants <style=Heavy>{1}</style> to you and <style=Heavy>Nearby</style> allies.",
-"statusEffects.classes.cutthroat.traits.activeSavor.Name","Savor",
+"statusEffects.classes.cutthroat.traits.activeSavor.Name","Savor","لذة"
 "statusEffects.classes.marauder.traits.secondVersion.iceShardKeyword.Description","Deals <style=Positive>80%</style> weapon damage as <style=Ice>Cold</style> damage to the first enemy that touches it. Lasts <style=Positive>15</style> seconds.",
 "statusEffects.classes.archer.traits.survivalist.Name","Survivalist",
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitIronStanceEdge.Description","<style=Positive>+10%</style> damage per stack. Getting hit removes all stacks. Maximum <style=Positive>3</style> stacks.",
@@ -2648,7 +2652,7 @@ While out of combat, <style=TraitAction>Sidling</style> grants <style=Heavy>Cloa
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitSlipTheBlade.Name","Slip the Blade",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.openWoundsCommon.Description","Every hit you take builds 15% <b>Bleed</b> on you.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixHulkingRare.Description","Enemies have {0} more <b>Max Health</b> and take {1} less <b>Stagger</b>, but attack {2} more slowly.",
-"statusEffects.boons.rush.unique.manicFury.Name","Manic Fury",
+"statusEffects.boons.rush.unique.manicFury.Name","Manic Fury","غضب جنوني"
 "statusEffects.enchantments.unique.weapons.proudLance.lightningDamageOverrideAfterSprint.Name","Lightning Damage Override After Sprint Modifier A Status Data Asset A Modifier A",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBulwarkGroundPlagued.Name","Fortress",
 "statusEffects.classes.knight.traits.ironHeavy.Description","With a <style=Highlight>two-handed melee</style> weapon, hitting <style=Highlight>3 Charged Attacks</style> in less than <style=Highlight>10s</style> grants <style=Heavy>Alacrity and Fervor</style>.",
@@ -2696,7 +2700,7 @@ Hitting an enemy extends <style=Highlight>Quick</style> by <style=Positive>4</st
 "statusEffects.classes.plaguebearer.traits.theRotRotten.Name","The Rot Rotten",
 "statusEffects.keywordModifiers.buildups.ironHeavyStack.Description","Increases your <style=Highlight>Critical Hit</style> damage by <style=Positive>25%</style> and reduces your movement speed by <style=Negative>15%</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.maxFocusDecreasedCommon.Description","Your <b>Max Focus</b> is reduced by {0}.",
-"statusEffects.keywordModifiers.buffs.strength.Name","Strength",
+"statusEffects.keywordModifiers.buffs.strength.Name","Strength","القوة"
 "statusEffects.keywordModifiers.buffs.unstoppable.Description","Your <style=Highlight>Running Attacks</style> deal <style=Positive>20%</style> increased damage, are <style=Highlight>Uninterruptible</style>, cost <style=Positive>50%</style> less Stamina. <style=Highlight>Unstoppable</style> is consumed on hit.",
 "statusEffects.classes.dragoon.traits.terminalVelocity.Description","<style=Highlight>Ranged Actions</style> deal <style=Positive>20%</style> increased damage.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.loseStaminaOnDamageTakenPlague.Name","Rattled",
@@ -2704,7 +2708,7 @@ Hitting an enemy extends <style=Highlight>Quick</style> by <style=Positive>4</st
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageDecreasedAfterParryOrDodged.Description","Deal less <b>Damage</b> after being <b>Parried</b> or <b>Dodged</b>",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.dodgeStaminaCostIncreasedPlagued.Name","Heavy Steps",
 "statusEffects.actions.playerRig.cerimRunes.assassin.lacerationKnife.lacerationKnifeThrowableData.Name","Laceration Knife Throwable Data Modifier",
-"statusEffects.keywordModifiers.buffs.razor.Name","Razor",
+"statusEffects.keywordModifiers.buffs.razor.Name","Razor","قاطع"
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitGatheringStorm.Name","Gathering Storm",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.movementSpeedDecreasedPerNearbyEnemyPlague.Name","Heavy Legs",
 "statusEffects.classes.stormbringer.traits.stormbringerThundercoilCounter.Name","Stormbringer Thundercoil Counter",
@@ -2765,12 +2769,12 @@ Hitting an enemy extends <style=Highlight>Quick</style> by <style=Positive>4</st
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.elementalDamageTakenIncreasedRare.Name","Elemental Weakness",
 "statusEffects.classes.plaguebearer.maladyKit.plaguebearerTraitPatientZero.Description","While at Max <style=Heavy>Malady</style>, your next <style=TraitAction>Spell hit</style> spends all <style=Heavy>Malady</style> to apply <style=Heavy>Necrosis</style> for 6 seconds. <style=Heavy>Necrosis</style> deals <style=TraitPlague>6%</style> of the target's [StatHealth]  <style=TraitStat>Health</style> as <style=TraitPlague>Plague damage</style> every second.",
 "statusEffects.classes.warlord.bloodlustKit.retaliationInRed.Name","Retaliation in Red",
-"statusEffects.entities.items.consumables.weaponOils.actionData.oilFlameApplyActionData.Name","Flamescale Oil",
+"statusEffects.entities.items.consumables.weaponOils.actionData.oilFlameApplyActionData.Name","Flamescale Oil","زيت قشور اللهب"
 "statusEffects.classes.knight.traits.corneredBeast.Description","Get <style=Highlight>Bastion</style> when fighting <style=Highlight>2 or more</style> Nearby Enemies.",
 "statusEffects.classes.dragoon.stormKit.dragoonStormTraitMarkedDescent.Description","<style=TraitAction>Spell hits</style> with a [StatFocusCost]  <style=TraitStat>Focus Cost</style> of 100 call down a delayed strike on the target that deals <style=TraitLightning>100% base Lightning damage</style> per Max <style=Heavy>Stormlance</style>.",
 "statusEffects.keywordModifiers.buffs.litany.Description","Reaching <style=Heavy>Low Health</style> spends all stacks to grant a [StatBarrier]  <style=TraitStat>Barrier</style> of 6% of your [StatMaxHealth]  <style=TraitStat>Max Health</style> per stack. Max 5 stacks.",
-"statusEffects.boons.rush.common.weaponsDrawn.Name","Weapons Drawn",
-"statusEffects.entities.interactives.inn.restedBonuses.tier3InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}",
+"statusEffects.boons.rush.common.weaponsDrawn.Name","Weapons Drawn","شحذ السلاح"
+"statusEffects.entities.interactives.inn.restedBonuses.tier3InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}","[StatExperience] زيادة <b>اكتساب الخبرة</b> بمقدار {0}"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixBloodlustPlagued.Description","Enemy hits build <b>Bloodlust</b> for 10 seconds. At 4 stacks their next attack is 25% faster, deals more <b>Damage</b> and builds <b>Bleed</b>.",
 "statusEffects.classes.marauder.traits.secondVersion.vengeful.Name","Rimeskin",
 "statusEffects.classes.berserker.traits.upgradableTraits.rageGuardFlag.Name","Rage Guard",
@@ -2785,7 +2789,7 @@ Hitting an enemy extends <style=Highlight>Quick</style> by <style=Positive>4</st
 "statusEffects.keywordModifiers.debuffs.elementalResistanceDown.Name","Elemental Resistance Down",
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitStormcaller.Description","Max <style=Heavy>Tempest Spheres</style> is increased by 2, but they launch only at 3 or more.
 Launching them creates <style=Heavy>Struck Earth</style> for 3 seconds.",
-"statusEffects.entities.interactives.inn.restedBonuses.tier4InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}",
+"statusEffects.entities.interactives.inn.restedBonuses.tier4InnRestedBonus.Description","[StatExperience] <b>Experience Gain</b> increased by {0}","[StatExperience] زيادة <b>اكتساب الخبرة</b> بمقدار {0}"
 "statusEffects.classes.harbinger.soulKit.harbingerTraitGraveThirst.Name","Grave Thirst",
 "statusEffects.classes.stormbringer.stormKit.stormKitTraitConductor.Description","Every 100% of [StatLightningDamage]  <style=TraitLightning>Shock buildup</style> you apply grants {2} <style=Heavy>{1}</style>.",
 "statusEffects.keywordModifiers.buffs.frenzy.Description","While Frenzy is active, your damage is increased by <style=Positive>5%</style> for each stack, up to a maximum of <style=Positive>25%</style>.",
@@ -2814,7 +2818,9 @@ Being <style=Highlight>hit</style> no longer removes <style=Heavy>Combo</style>.
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixStaggerDamageIncreasedRare.Name","Crushing Blows",
 "statusEffects.entities.interactives.housing.comfortSystem.tier3RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}
 [StatMaxStamina] <b>Max Stamina</b> increased by {1}
-[StatMaxFocus] <b>Max Focus</b> increased by {2}",
+[StatMaxFocus] <b>Max Focus</b> increased by {2}","[StatMaxHealth] زيادة <b>الحد الأقصى للصحة</b> بمقدار {0}
+[StatMaxStamina] زيادة <b>الحد الأقصى للتحمل</b> بمقدار {1}
+[StatMaxFocus] زيادة <b>الحد الأقصى للتركيز</b> بمقدار {2}"
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixDamageIncreasedAtFullHealthPlagued.Description","Enemies at full <b>Health</b> deal {0} more <b>Damage</b>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.damageTakenIncreasedAfterFood.Name","Damage Taken Increased After Food",
 "statusEffects.enchantments.infusions.lightningInfusion.Description","Your weapon is infused with lightning, dealing <style=Positive>15%</style> increased damage and applying a <style=Highlight>Shock</style> effect that slows the target's movement speed by <style=Negative>30%</style>.",
@@ -2855,7 +2861,7 @@ At <style=Positive>100%</style> <style=Highlight>Focus</style>, <style=Positive>
 Any other <style=TraitAction>Attack hit</style> resets it.",
 "statusEffects.classes.harbinger.traits.finalHour.Description","Attacks against enemies below <style=Negative>30% Health</style> deal <style=Positive>20%</style> increased damage.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixElementalResistancePlagued.Description","Enemies take {0} less <b>Elemental Damage</b>.",
-"statusEffects.actions.playerRig.cerimRunes.frostMage.coldEnchantment.coldEnchantment.Name","Cold Enchantment",
+"statusEffects.actions.playerRig.cerimRunes.frostMage.coldEnchantment.coldEnchantment.Name","Cold Enchantment","سحر البرد"
 "statusEffects.classes.barbarian.primalKit.barbarianPrimalTraitPainIsFuel.Name","Pain is Fuel",
 "statusEffects.keywordModifiers.buffs.spearsReach.spearsReach.Description","<style=TraitAction>Basic Attacks</style> have <style=TraitStat>Attack Range</style> increased by 50%. <style=TraitAction>Attacks</style> count as <style=TraitAction>Ranged Attacks</style>.
 A <style=TraitAction>Block</style>, a <style=TraitAction>Parry</style> or <style=TraitAction>being hit</style> ends it.",
@@ -2921,7 +2927,7 @@ Unleashing <style=Heavy>{0}</style> also applies <style=Highlight>{1}</style>.",
 "statusEffects.classes.cutthroat.savorKit.cutthroatSavorTraitOnTheHouse.Name","On the House",
 "statusEffects.keywordModifiers.buffs.brand.pyromancerReworkAzurefireBrand.Name","Brand",
 "statusEffects.classes.sentinel.traits.deathBloomFlag.Name","Death Bloom",
-"statusEffects.classes.knight.traits.secondWind.Name","Second Wind",
+"statusEffects.classes.knight.traits.secondWind.Name","Second Wind","فرصة ثانية للحياة"
 "statusEffects.classes.wraith.mirageKit.wraithMirageTraitDreadStep.Name","Dread Step",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixCriticalChanceRare.Name","Keen Foes",
 "statusEffects.classes.monk.comboKit.monkComboTraitCounterflow.Description","For 3 seconds after a <style=TraitAction>Perfect Dodge</style>, <style=TraitAction>Attack hits</style> grant 2 extra <style=Heavy>Combo</style>.",
@@ -2964,7 +2970,8 @@ Unleashing <style=Heavy>{0}</style> also applies <style=Highlight>{1}</style>.",
 "statusEffects.classes.brute.traits.skullCrusher.Name","Skull Crusher",
 "statusEffects.keywordModifiers.buffs.stormlance.stormlanceCap3.Name","Stormlance",
 "statusEffects.entities.interactives.housing.comfortSystem.tier2RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}
-[StatMaxStamina] <b>Max Stamina</b> increased by {1}",
+[StatMaxStamina] <b>Max Stamina</b> increased by {1}","[StatMaxHealth] زيادة <b>الحد الأقصى للصحة</b> بمقدار {0}
+[StatMaxStamina] زيادة <b>الحد الأقصى للتحمل</b> بمقدار {1}"
 "statusEffects.damageBuildups.burnAccumulating.Name","Burn Accumulating A",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixMaxHealthIncreasedPlagued.Name","Hardy Foes",
 "statusEffects.classes.cleric.traits.miraculousOverflow.Description","Healing yourself or an ally already at Full Health causes the excess energy to overflow, granting them Bastion.",
@@ -2988,7 +2995,7 @@ Unleashing <style=Heavy>{0}</style> also applies <style=Highlight>{1}</style>.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.corruptions.affixExploitWeaknessRare.Description","Enemies deal {0} more <b>Damage</b> to <b>Staggered</b> players.",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.loseStaminaOnDamageTakenPlagued.Description","You lose {0} <b>Stamina</b> when you take <b>Damage</b>.",
 "statusEffects.classes.archer.kinshipKit.archerKinshipTraitFletchyRains.Name","Volley of Quills",
-"statusEffects.classes.plaguebearer.traits.pestilence.Name","Pestilence",
+"statusEffects.classes.plaguebearer.traits.pestilence.Name","Pestilence","وباء"
 "statusEffects.classes.frostMage.reworkKit.frostmageReworkTraitGlacierHoard.Name","Glacier Hoard",
 "statusEffects.entities.items.consumables.potions.defense.vialOfDefenseStatusEffect.Name","Vial of Defense",
 "statusEffects.classes.warlord.butcherKit.warlordButcherTraitGutRip.Name","Gut Rip",
@@ -2997,7 +3004,7 @@ Unleashing <style=Heavy>{0}</style> also applies <style=Highlight>{1}</style>.",
 "statusEffects.classes.rogue.traits.bleedOut.Name","Bleed Out",
 "statusEffects.entities.npcs.enemies.enemyAffixes.plagueSystem.hero.loseStaminaOnDamageTakenPlagued.Name","Rattled",
 "statusEffects.classes.rogue.traits.treacherousBlade.Name","Treacherous Blade",
-"statusEffects.classes.archer.kinshipKit.archerKinshipTraitEagleEye.Name","Eagle Eye",
+"statusEffects.classes.archer.kinshipKit.archerKinshipTraitEagleEye.Name","Eagle Eye","عين الصقر"
 "statusEffects.classes.monk.comboKit.monkComboTraitAfterglow.Name","Rushing Water",
 "statusEffects.keywordModifiers.buffs.rotten.plaguebearerRot.Description","Surrounds you with a <style=Plague>Plague Aura</style> that grows one stage stronger every <style=Positive>50</style> stacks.
 It causes <style=Plague>30/40/50% plague damage</style> per second to enemies in a <style=Positive>4/5/6</style> radius.
@@ -3005,4 +3012,6 @@ Decays after <style=Highlight>6</style> seconds without dealing <style=Plague>Pl
 "statusEffects.classes.fencer.needleKit.fencerNeedleTraitUnbrokenFlow.Name","Unbroken Flow",
 "statusEffects.entities.interactives.housing.comfortSystem.tier6RestedBonus.Description","[StatMaxHealth] <b>Max Health</b> increased by {0}
 [StatMaxStamina] <b>Max Stamina</b> increased by {1}
-[StatMaxFocus] <b>Max Focus</b> increased by {2}",
+[StatMaxFocus] <b>Max Focus</b> increased by {2}","[StatMaxHealth] زيادة <b>الحد الأقصى للصحة</b> بمقدار {0}
+[StatMaxStamina] زيادة <b>الحد الأقصى للتحمل</b> بمقدار {1}
+[StatMaxFocus] زيادة <b>الحد الأقصى للتركيز</b> بمقدار {2}"

@@ -1,6 +1,6 @@
 "key","source","target"
 "fragment.arabic","Arabic",
-"fragment.vsync","VSync",
+"fragment.vsync","VSync","المزامنة الرأسية (VSync)"
 "fragment.random","random","عشوائي"
 "fragment.offhand","Offhand","عتاد اليد الثانوية"
 "fragment.tools","Tools","أدوات"
@@ -17,4 +17,4 @@
 "fragment.sampling","Sampling",
 "fragment.fsr","FSR",
 "fragment.fidelityfx","FidelityFX",
-"fragment.resolution","Resolution",
+"fragment.resolution","Resolution","Resolution"

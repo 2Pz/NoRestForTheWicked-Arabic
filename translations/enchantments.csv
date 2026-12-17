@@ -363,7 +363,7 @@
 "enchantments.lightningInfusionRetaliation.Description","Gain [StatLightningDamage] [!sLightning]Lightning[/s] Infusion for [StatRetaliation] <b>Retaliation Damage</b>",
 "enchantments.gainKeywordOnDamageDodgedChance.Description","{0} chance to gain {1} on Damage Dodged",
 "enchantments.gainKeywordOnKill.Description","Gain {0} on Kill",
-"enchantments.gainHealthRegenWhileBlocking.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b> while Blocking",
+"enchantments.gainHealthRegenWhileBlocking.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b> while Blocking","اكتساب {0} [StatHealthRegen] <b>تجدد الصحة</b> أثناء الصد"
 "enchantments.outOfCombatFocusRegenThresholdIncreased.Description","[StatMaxFocus] <b>Innate Focus</b> increased by {0}",
 "enchantments.damageTakenDecreasedAtFullHealth.Description","[StatDamageTaken] <b>Damage Resistance</b> increased by {0} at Full Health",
 "enchantments.maxHealthCapIncreased.Description","[StatMaxHealth] <b>Max Health Cap</b> reduced by {0}",
@@ -380,15 +380,15 @@
 "enchantments.enemyPhysicalDamageTakenIncreasedAfterFreeze.Description","On [!sIce]Freeze[/s]: Enemy [StatPhysicalDamageTaken] <b>Physical Resistance</b> reduced by {0} for {1} seconds",
 "enchantments.damageTakenDecreasedIfHaveBarrier.Description","[StatDamageTaken] <b>Damage Resistance</b> increased by {0} while you have <b>Barrier</b>",
 "enchantments.statCapsRemoved.Description","<b>Stat Caps</b> removed",
-"enchantments.gainHealthRegenInCombat.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b> in Combat",
+"enchantments.gainHealthRegenInCombat.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b> in Combat","اكتساب {0} [StatHealthRegen] <b>تجدد الصحة</b> أثناء القتال"
 "enchantments.powerIncreased.Description","[StatPower] <b>Power</b> increased by {0}",
 "enchantments.plagueInfusionRetaliation.Description","Gain [StatPlagueDamage] [!sPlague]Plague[/s] Infusion for [StatRetaliation] <b>Retaliation Damage</b>",
-"enchantments.plagueInfusion.Description","Gain [StatPlagueDamage] [!sPlague]Plague[/s] Infusion",
+"enchantments.plagueInfusion.Description","Gain [StatPlagueDamage] [!sPlague]Plague[/s] Infusion","اكتساب شحن [StatPlagueDamage] [!sPlague]الوباء[/s]"
 "enchantments.applyFrailOnBlock.Description","Apply <b>Frail</b> on Block",
 "enchantments.healthRegenSwap.Description","[StatHealthRegen] <b>Health Regeneration</b> also works in Combat",
 "enchantments.interruptResistanceIncreased.Description","[StatStaggerResistance] <b>Interruption Resistance</b> increased by {0}",
 "enchantments.criticalDamageIncreasedAgainstInfected.Description","[StatCritical] <b>Critical Damage</b> increased by {0} against Infected Enemies",
-"enchantments.fireInfusion.Description","Gain [StatFireDamage] [!sFire]Fire[/s] Infusion",
+"enchantments.fireInfusion.Description","Gain [StatFireDamage] [!sFire]Fire[/s] Infusion","اكتساب شحن [StatFireDamage] [!sFire]النار[/s]"
 "enchantments.gainStaminaOnCriticalHit.Description","Gain {0} [StatStamina] <b>Stamina</b> on Critical Hit",
 "enchantments.tools.perfectGatherWindowIncreased.Description","<b>Perfect Hit Window</b> increased by {0}",
 "enchantments.gainFocusOnDamageTaken.Description","Gain {0} [StatFocus] <b>Focus</b> on Damage Taken",
@@ -401,8 +401,8 @@
 "enchantments.friendlyDamageTakenDisabled.Description","Take no Damage from Friendly targets",
 "enchantments.gainStaminaOnKill.Description","Gain {0} [StatStamina] <b>Stamina</b> on Kill",
 "enchantments.plagued.Description","Effect grows stronger with each equipped Plagued piece of gear",
-"enchantments.iceInfusion.Description","Gain [StatColdDamage] [!sIce]Ice[/s] Infusion",
-"enchantments.bleedInfsuion.Description","Gain [StatBleed] [!sBleed]Bleed[/s] Infusion",
+"enchantments.iceInfusion.Description","Gain [StatColdDamage] [!sIce]Ice[/s] Infusion","اكتساب شحن [StatColdDamage] [!sIce]الجليد[/s]"
+"enchantments.bleedInfsuion.Description","Gain [StatBleed] [!sBleed]Bleed[/s] Infusion","اكتساب شحن [StatBleed] [!sBleed]النزيف[/s]"
 "enchantments.gainKeywordAtFullFocus.Description","Gain {0} after reaching Full Focus",
 "enchantments.gainKeywordOnConsumeFlask.Description","Gain {0} on Consuming Flask",
 "enchantments.damageTakenDecreasedWhileChanneling.Description","[StatDamageTaken] <b>Damage Resistance</b> increased by {0} while Channeling",
@@ -414,7 +414,7 @@
 "enchantments.lightSource.Description","Provides a Light Source",
 "enchantments.gainKeywordOnPerfectChargedAttack.Description","Gain {0} on Perfect Charged Attack",
 "enchantments.refundFocus.Description","Refund {0} of [StatFocus] <b>Focus</b> spent on Rune Attacks",
-"enchantments.lightningInfusion.Description","Gain [StatLightningDamage] [!sLightning]Lightning[/s] Infusion",
+"enchantments.lightningInfusion.Description","Gain [StatLightningDamage] [!sLightning]Lightning[/s] Infusion","اكتساب شحن [StatLightningDamage] [!sLightning]البرق[/s]"
 "enchantments.rangedDamageIncreasedIfHaveKeyword.Description","[StatRangedDamage] <b>Ranged Damage</b> increased by {0} while {1} is active",
 "enchantments.gainBarrierOnStagger.Description","Gain {0} [StatBarrier] <b>Barrier</b> on Staggering an Enemy",
 "enchantments.blockResistanceIncreased.Desciption","[StatDamageTaken] <b>Block Resistance</b> increased by {0}",
@@ -445,7 +445,7 @@
 "enchantments.corePower3costIncreased.Description","[StatEnchantmentPower] <b>3-cost Cores Power</b> increased by {0}",
 "enchantments.damageIncreasedAtCombatStart.Description","[StatDamage] <b>Damage</b> increased by {0} for {1} seconds as Combat starts",
 "enchantments.refundHealth.Description","Refund {0} of [StatHealth] <b>Health</b> spent on Rune Attacks",
-"enchantments.gainHealthRegen.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b>",
+"enchantments.gainHealthRegen.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b>","اكتساب {0} [StatHealthRegen] <b>تجدد الصحة</b>"
 "enchantments.staminaRegenDecreased.Description","[StatStaminaRegen] <b>Stamina Recovery</b> reduced by {0}",
 "enchantments.enemyTakeBleedDamageWhileStandingAfterBleed.Description","[!sBleed]Bleed[/s] affects stationary targets",
 "enchantments.maxFocusCapDecreased.Description","[StatMaxFocus] <b>Max Focus Cap</b> reduced by {0}",
@@ -458,9 +458,9 @@
 "enchantments.criticalDamageIncreasedAgainstFrozen.Description","[StatCritical] <b>Critical Damage</b> increased by {0} against Frozen Enemies",
 "enchantments.elementalDamageIncreasedIfHaveKeyword.Description","[StatElementalDamage] <b>Elemental Damage</b> increased by {0} while {1} is active",
 "enchantments.gainFocusOnCriticalHit.Description","Gain {0} [StatFocus] <b>Focus</b> on Critical Hit",
-"enchantments.staminaRegenIncreased.Description","[StatStaminaRegen] <b>Stamina Recovery</b> increased by {0}",
+"enchantments.staminaRegenIncreased.Description","[StatStaminaRegen] <b>Stamina Recovery</b> increased by {0}","[StatStaminaRegen] زيادة <b>استعادة التحمل</b> بمقدار {0}"
 "enchantments.focusCostScalesWithMissingHealth.Description","[StatFocusGain] <b>Focus Cost</b> reduced by up to {0} based on Missing Health",
-"enchantments.damageTakenDecreased.Description","[StatDamageTaken] <b>Damage Resistance</b> increased by {0}",
+"enchantments.damageTakenDecreased.Description","[StatDamageTaken] <b>Damage Resistance</b> increased by {0}","زيادة [StatDamageTaken] <b>مقاومة الضرر</b> بمقدار {0}"
 "enchantments.damageIncreasedAtFullStamina.Description","[StatDamage] <b>Damage</b> increased by {0} at Full Stamina",
 "enchantments.blockResistanceReducedOnBlock.Description","[StatDamageTaken] <b>Block Resistance</b> reduced by {0} for {1} seconds on Block",
 "enchantments.blockResistanceScalesWithFocus.Description","[StatDamageTaken] <b>Block Resistance</b> increased by {0} for every {1} Focus",

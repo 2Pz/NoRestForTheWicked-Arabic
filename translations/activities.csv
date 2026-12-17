@@ -499,7 +499,7 @@ Affected areas: Orban Glades","اقضِ على الوباء الذي تفشى ف
 Affected areas: The Black Trench","اقضِ على الوباء الذي تفشى في قناة الصرف السوداء.
 المناطق المتأثرة: قناة الصرف السوداء"
 "activities.runnableArea.sewers.sewersRunA.sewersRunA.name","The Black Trench Pestilence Outbreak","تفشي الوباء في قناة الصرف السوداء"
-"activities.npc.willem.watcher","The Watcher",
+"activities.npc.willem.watcher","The Watcher","المراقب"
 "activities.npc.danos.vendorUpgrades.willem.level2.willemVendorLevel2.name","Willem's Farm Level 2",
 "activities.npc.willem.ilariaFunctions","Martial Arts",
 "activities.npc.filmore.filmoreFunctions","Blacksmith \nWeapon Upgrades",
@@ -522,7 +522,7 @@ Affected areas: The Black Trench","اقضِ على الوباء الذي تفش�
 "activities.npc.willem.watcherPreFaFFunctions","Ichor",
 "activities.npc.markos.markosFunctions","Alchemist",
 "activities.npc.gordon.gordonFunctions","Pantry",
-"activities.npc.caroline.carolineFunctions","The Dusty Loom",
+"activities.npc.caroline.carolineFunctions","The Dusty Loom","النول المغبر"
 "activities.npc.danos.vendorUpgrades.grinnich.level4.merchantVendorLevel5.name","Grinnich's General Goods Level 5",
 "activities.npc.markos.markosLevel2Functions","Alchemist \nAlchemy Table",
 "activities.npc.willem.irmgardFunctions","Trader",
@@ -536,7 +536,7 @@ Affected areas: The Black Trench","اقضِ على الوباء الذي تفش�
 "activities.npc.eleanor.eleanorFunctions","Enchantments \nGem Infusion \nRunes",
 "activities.npc.danos.vendorUpgrades.danos.level6.danosVendorLevel6.name","Danos' Architecture Study Level 6",
 "activities.npc.randolph.randolphFunctions","Bounties \nChallenges",
-"activities.npc.willem.willem","Willem",
+"activities.npc.willem.willem","Willem","ويليم"
 "activities.npc.willem.watcherPostFaFFunctions","Plague Trader \nIchor \nItem Exaltation",
 "activities.npc.danos.vendorUpgrades.willem.level3.willemVendorLevel3.name","Willem's Farm Level 3",
 "activities.npc.willem.finleyFunctions","Curiosity Shoppe",
