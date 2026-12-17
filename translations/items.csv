@@ -6383,7 +6383,7 @@ If you have <style=SimpleNumber>{3}</style> <style=Heavy>Spirit Blades</style>, 
 "items.runes.assassinPlagueKnifeThrow.Description","Throw a knife for <style=TraitPlague>100% Plague damage</style>, or charge to deal <style=TraitPlague>200% Plague damage</style>. Against targets at full Health, deals <style=TraitDamage>50% bonus damage</style> and inflicts extra <style=TraitPlague>Plague</style> buildup.","رمي سكين يُلحق <style=TraitPlague>100% من ضرر الوباء</style>، أو الشحن لإلحاق <style=TraitPlague>200% من ضرر الوباء</style>. ضد الأهداف ذات الصحة الكاملة، يُلحق <style=TraitDamage>50% ضرراً إضافياً</style> ويُحدث تراكماً إضافياً من <style=TraitPlague>الوباء</style>."
 "items.runes.bruteBarbedEdge.Name","Barbed Edge","الحد الشائك"
 "items.runes.dodgeForward.Name","Slipstrike","ضربة الانسلال"
-"items.runes.powerfulHit.Name","Warden's Toll","قرعة المأمور"
+"items.runes.powerfulHit.Name","Warden's Toll","ناقوس المأمور"
 "items.runes.specialDodge.Description","Step out of harm's way, then strike for <style=TraitDamage>{0} damage</style>.","الابتعاد عن طريق الأذى، ثم توجيه ضربة تُلحق <style=TraitDamage>{0} من الضرر</style>."
 "items.runes.bruteBarbedEdge.Description","Requires a one-handed club.
 Roar for <style=TraitDamage>{4} damage</style>. For {0} seconds, <style=TraitAction>Attack hits</style> also deal <style=TraitDamage>20% base Retaliation damage</style>.","يتطلب هراوة بيد واحدة.
