@@ -3014,7 +3014,7 @@ The current amount of Insight for that class is also included under the Class Ic
 "ui.inputBinding.useQuickItem","Use Quick Item","استخدام عنصر سريع"
 "ui.inputBinding.descriptions.toggleSneaking","Toggle stealth movement to reduce noise and avoid detection.","تبديل الحركة المتخفية لتقليل الضجيج وتجنب الاكتشاف."
 "ui.hints.tutorial.shipTutorial.tutorialAlliesAndEnemies.title","Allies and Enemies","الحلفاء والأعداء"
-"ui.tutorials.systems.classScreen.description2","Traits are mechanical augments that allow you to customize your playstyle.","السمات تحسينات آلية تتيح لك تخصيص أسلوب لعبك."
+"ui.tutorials.systems.classScreen.description2","Traits are mechanical augments that allow you to customize your playstyle.","السمات تعزيزات لآليات اللعب تتيح لك تخصيص أسلوب لعبك."
 "ui.tutorials.bombAim.description","While holding a bomb, press and hold [attack] to show a precise travel trajectory and aim it. Release [attack] to throw.","أثناء حمل قنبلة، اضغط مع الاستمرار على [attack] لإظهار مسار طيرانها بدقة وتصويبها. أفلت [attack] للرمي."
 "ui.inputBinding.descriptions.navigateRight","Move menu selection to the right.","تحريك التحديد في القائمة إلى اليمين."
 "ui.tutorials.luring.description","Press [!sHighlight][action_sidle][/s] against a wall to sidle, then knock against the wall with [attack] to make a noise and lure enemies toward you.","اضغط على [!sHighlight][action_sidle][/s] مقابل جدار للمحاذاة، ثم اطرق الجدار بـ [attack] لإحداث صوت واستدراج الأعداء نحوك."
@@ -3059,7 +3059,7 @@ Works best when the game already runs at 60 FPS or more.","يولّد إطارا
 "ui.tutorials.items.foodToggling.controls2.action","Flick to Use","حرّك للاستخدام"
 "ui.inputBinding.openChat","Open Chat","فتح الدردشة"
 "ui.common.runeArchetypeKnockdown","Knockdown","إسقاط"
-"ui.inputBinding.descriptions.confirm","Select or accept the highlighted menu option.","تحديد خيار القائمة المحدد أو قبوله."
+"ui.inputBinding.descriptions.confirm","Select or accept the highlighted menu option.","اختيار خيار القائمة المميَّز أو قبوله."
 "ui.settings.display.uiScreenMargin","UI Screen Margin","هامش شاشة الواجهة"
 "ui.common.runeArchetypeRanged","Ranged","بعيد المدى"
 "ui.inputBinding.housingBuildRemove","Remove Item","إزالة العنصر"
@@ -3215,7 +3215,7 @@ Cores can be assigned or swapped to any <color=#F2E6BD>Core slot</color>.","في
 "ui.tutorials.shipTutorial.food.controls1.action","Eat Food","تناول الطعام"
 "ui.notifications.toasts.coreSlotUnlocked","[!sAmberColor]Cerim Core[/s] Slot Unlocked","فُتحت خانة [!sAmberColor]نواة السيريم[/s]"
 "ui.tutorials.notifications.systems.cannotChangeTraitInCombat.description","You <color=#F2E6BD>cannot change traits</color> while in combat.","<color=#F2E6BD>لا يمكنك تغيير السمات</color> أثناء القتال."
-"ui.boardGames.chess.stalemate","Stalemate","طريق مسدود"
+"ui.boardGames.chess.stalemate","Stalemate","تعادل بالجمود"
 "ui.hints.interactives.farming.noTool","Equip a watering can or hoe to interact with the farm.","جهّز مرشة ماء أو معزقة للتفاعل مع المزرعة."
 "ui.hints.interactives.destructibles.needsSavorBomb","This needs a <color=#F2E6BD>Savor Bomb</color> to destroy.","يحتاج هذا إلى <color=#F2E6BD>قنبلة لذة</color> لتدميره."
 "ui.boardGames.chess.finishedVsHumanDetail","Ask for a rematch, or leave the table.","اطلب مباراة جديدة، أو غادر الطاولة."
@@ -3241,7 +3241,7 @@ Every 5 levels, you unlock a [!sHighlight]Core Slot[/s] and/or [!sHighlight]Core
 "ui.combo.rating.excellent","Excellent!","ممتاز!"
 "ui.combo.label.superMeterReady","READY!","جاهز!"
 "ui.boardGames.mahjong.playingHeadline","Find matching pairs","اعثر على الأزواج المتطابقة"
-"ui.combo.rating.mythic","Mythic!","أسطوري خرافي!"
+"ui.combo.rating.mythic","Mythic!","خرافي!"
 "ui.boardGames.chess.drawOffered","Draw offered","عُرض التعادل"
 "ui.boardGames.mahjong.shuffle","Shuffle","خلط"
 "ui.boardGames.mahjong.title","Shanghai","شنغهاي"
@@ -3298,7 +3298,7 @@ An [!sNegative]![/s] next to the progress bar indicates your rod is too weak for
 or you can play the computer.","يمكن للاعب آخر شغل المقعد الفارغ،
 أو يمكنك اللعب ضد الحاسوب."
 "ui.boardGames.chess.youOfferedDraw","You offered a draw.","عرضت التعادل."
-"ui.combo.rating.godlike","Godlike!","كالآلهة!"
+"ui.combo.rating.godlike","Godlike!","إلهي!"
 "ui.tutorials.systems.fishing.descriptionPC","Use [interact] to cast a line at a fishing spot and wait for a bite.
 
 Keep the reticle on the fish with the mouse and hold [fishing_reel] to reel in. Start reeling right away and [!sHighlight]keep holding[/s] until the reticle turns red, then let go for a moment before reeling again. <color=#F15E4B>Be careful!</color> Reeling while the reticle is red will break the line.
@@ -3373,7 +3373,7 @@ Food healing is replaced by <color=#F2E6BD>Traces</color>.
 يُستبدل العلاج بالطعام بـ<color=#F2E6BD>الآثار</color>.
 
 <color=#F2E6BD>الموت</color> في نمط الحشد سيعيدك إلى البهو، وعليك البدء من جديد من البداية."
-"ui.combo.action.sneakAttack","SNEAK ATTACK","هجوم خاطف"
+"ui.combo.action.sneakAttack","SNEAK ATTACK","هجوم متخفٍّ"
 "ui.combo.action.aimedAction","AIMED ACTION","إجراء مُصوَّب"
 "ui.combo.action.backstab","BACKSTAB","طعنة خلفية"
 "ui.boardGames.chess.offerDraw","Offer a draw","عرض التعادل"
@@ -3384,7 +3384,7 @@ Equip it to your off-hand via the <color=#F2E6BD>Inventory</color>.","لقد ح�
 "ui.boardGames.mahjong.leave","Leave the table","مغادرة الطاولة"
 "ui.combo.action.stagger","STAGGER","ترنح"
 "ui.boardGames.mahjong.playingDetail","Match two free tiles with the same face. A tile is free when nothing lies on it and its left or right side is open.","طابق بين بلاطتين حرتين تحملان الوجه نفسه. تكون البلاطة حرة إن لم يكن فوقها شيء وكان جانبها الأيمن أو الأيسر مفتوحاً."
-"ui.combo.action.perfectDodge","PERFECT DODGE","التفادي المثالي"
+"ui.combo.action.perfectDodge","PERFECT DODGE","تفادٍ مثالي"
 "ui.boardGames.mahjong.newGame","New layout","تشكيلة جديدة"
 "ui.boardGames.mahjong.noMovesDetail","Shuffle the remaining tiles, or deal a new layout.","اخلط البلاطات المتبقية، أو وزّع تشكيلة جديدة."
 "ui.hints.systems.hintBuildMode","<color=#F2E6BD>Build Mode:</color> {2} {5}   {1} Rotate   [HousingToggleSnap] {0}   {6}{3} {4}","<color=#F2E6BD>وضع البناء:</color> {2} {5}   {1} تدوير   [HousingToggleSnap] {0}   {6}{3} {4}"
@@ -3410,7 +3410,7 @@ Equip it to your off-hand via the <color=#F2E6BD>Inventory</color>.","لقد ح�
 "ui.combo.action.fatality","FATALITY","ضربة قاضية"
 "ui.boardGames.mahjong.timeLabel","Time","الوقت"
 "ui.combo.action.shatter","SHATTER","تحطيم"
-"ui.combo.statusEffect.bleed","BLEEDING","ينزف"
+"ui.combo.statusEffect.bleed","BLEEDING","نازف"
 "ui.combo.action.kill","KILL","قتل"
 "ui.notifications.toasts.coreCapacity","[!sAmberColor]Core Capacity[/s] Increased","زادت [!sAmberColor]سعة النوى[/s]"
 "ui.plagueBurn.rewards.commonQuarryPlagueSystemReward","Stone, Coal","حجر، فحم"
@@ -3571,7 +3571,7 @@ The Watcher of Harthe claims most of the afflicted simply perish. Only a wretche
 
 What comfort can I take from that when my very dreams are haunted by the plague? Dreams that twist and break into my waking hours, as though Torn themselves...","مرت أسابيع ولا تحمل غرباني إلا أخباراً قاتمة، أو لا تحمل شيئاً على الإطلاق. إن كان السيريم في مكان ما هناك، فهم لا يجيبون. 
 
-يزعم مراقب هارث أن معظم المصابين يهلكون ببساطة. ولا يتحول إلى مسوخ سوى قلة تعيسة، ما نسميه الآن المسوخ. أهو أمر عشوائي، أم أن الوباء لا يُبقي إلا على أسوأنا؟ 
+يزعم مراقب هارث أن معظم المصابين يهلكون ببساطة. ولا يتحول إلى وحوش مشوهة سوى قلة تعيسة، وهم من نسميهم الآن المسوخ. أهو أمر عشوائي، أم أن الوباء لا يُبقي إلا على أسوأنا؟ 
 
 وأي عزاء أجده في ذلك وأحلامي ذاتها يطاردها الوباء؟ أحلام تلتوي وتتسلل إلى ساعات يقظتي، كأنها هي نفسها من المسوخ..."
 "ui.vendors.buyback","Buyback","إعادة الشراء"
@@ -3638,12 +3638,12 @@ Perhaps no less than my own. The Cerim… I sought them, didn't I? Or was that j
 "ui.stats.staminaCostParry","Parry Cost","تكلفة الصد المتقن"
 "ui.stats.offenseHeader","Offense","الهجوم"
 "ui.tavernGames.detailPlayerShuts","You shut, {0} opens","أنت تغلق، و{0} يفتح"
-"ui.tavernGames.rollDice","Roll {0} dice","رمي {0} نرد"
+"ui.tavernGames.rollDice","Roll {0} dice","رمي {0} من النرد"
 "ui.common.armors","Armors","الدروع"
 "ui.fasttravelscreen.currentCategoryWhispers","{0} Whispers","همسات {0}"
 "ui.tavernGames.resultHostWon","{0} won","فاز {0}"
 "ui.tavernGames.bank","Bank {0}","حفظ {0}"
-"ui.tavernGames.headlineFirstTo","First to {0}","الأول إلى {0}"
+"ui.tavernGames.headlineFirstTo","First to {0}","أول من يبلغ {0}"
 "ui.playerMenu.plagueIchor.journal.plagueBearPlagueIchor.ResearchNotes","Too long have I neglected this journal. If the Cerim can find their way to Sacra, then I must find my own with pen and parchment.   
 
 An ancient text from below the rookery - perhaps a Watcher in the time of the Embrace - writes that the Pestilence ""spoyles each Vessel after its own Kynde."" Man into monstrous man, beast into monstrous beast. But here, woman and beast were not spoiled apart. They were made one.
@@ -3658,7 +3658,7 @@ And if it can do this with two creatures, why not a hundred? A thousand? ","أه
 
 وإن كان قادراً على فعل ذلك بمخلوقين، فلِمَ لا بمئة؟ بألف؟ "
 "ui.bagScreen.bagUpgradeaAcquired","Acquired Upgrades {0}","الترقيات المكتسبة {0}"
-"ui.playerMenu.plagueIchor.claimCore","Claim Core","المطالبة بالنواة"
+"ui.playerMenu.plagueIchor.claimCore","Claim Core","استلام النواة"
 "ui.tavernGames.shutTiles","Shut {0}","إغلاق {0}"
 "ui.playerMenu.plagueIchor.journal.warrickPlagueIchor.ResearchNotes","The Pestilence... No longer can they deny its return. 
 
@@ -3718,7 +3718,7 @@ Now with the Gate fallen, is there something else... Something deep beneath Cayl
 "ui.tavernGames.leaveTable","Leave table","مغادرة الطاولة"
 "ui.repairScreen.helperToolMessageAfterAnvil","Mend damaged tools at an [!sHighlight]Anvil[/s] before they [!sHighlight]break[/s].","أصلح الأدوات التالفة على [!sHighlight]سندان[/s] قبل أن [!sHighlight]تنكسر[/s]."
 "ui.tavernGames.openTiles","Open {0}","فتح {0}"
-"ui.stats.LightingDamageBonus","Lighting Bonus","مكافأة الصواعق"
+"ui.stats.LightingDamageBonus","Lighting Bonus","مكافأة البرق"
 "ui.tavernGames.scoreCaptionLeftOpen","Left open","المتروك مفتوحاً"
 "ui.plagueBurn.noInfectionCanStart","No infection can be started at this time","لا يمكن بدء أي عدوى في هذا الوقت"
 "ui.crucible.statueContributionMenu.playlistSwapWarning","Making an offering for this trial will overwrite the offering made to any other trial, are you sure?","تقديم قربان لهذه المحنة سيستبدل القربان المقدم لأي محنة أخرى، هل أنت متأكد؟"
@@ -3729,7 +3729,7 @@ Now with the Gate fallen, is there something else... Something deep beneath Cayl
 "ui.tavernGames.detailHostShuts","{0} shuts, you open","{0} يغلق، وأنت تفتح"
 "ui.compendium.encounters.participants","Participants:","المشاركون:"
 "ui.coresScreen.overloadWarning","Overloaded: Damage taken increased by {0}","مثقل: زيادة الضرر المتلقى بمقدار {0}"
-"ui.stats.vitalsHeader","Vitals","الحيوية"
+"ui.stats.vitalsHeader","Vitals","المؤشرات الحيوية"
 "ui.plagueBurn.abortEscalationConfirmation","Are you sure you want to abort the current escalation? Doing so will end any current progress and allow you to start a new escalation in its place","هل أنت متأكد من أنك تريد إيقاف التصاعد الحالي؟ سيؤدي ذلك إلى إنهاء أي تقدم حالي ويتيح لك بدء تصاعد جديد مكانه"
 "ui.compendium.encounters.hardDifficulty","Hard","صعب"
 "ui.coresScreen.nextUnlockCapacity","Next unlock: Capacity Increase","الفتح التالي: زيادة السعة"
@@ -3854,8 +3854,8 @@ Runes are unlocked by leveling up a class and earning Insight [!iInsightIcon].",
 "ui.classScreen.traitOffesnive","offensive","هجومية"
 "ui.classScreen.traitTier4","Tier 4","المستوى 4"
 "ui.classScreen.traitAugment","ascension","ارتقاء"
-"ui.settings.controls.pressAnyKey","Press any key","اضغط أي مفتاح"
-"ui.notifications.toasts.power"," Power"," القوة"
+"ui.settings.controls.pressAnyKey","Press any key","اضغط على أي مفتاح"
+"ui.notifications.toasts.power"," Power"," القوة الضاربة"
 "ui.classScreen.oneHandedWeaponRunes","One-Handed Weapon Rune","رون سلاح بيد واحدة"
 "ui.classScreen.ftueToast","Discovery","الاستكشاف"
 "ui.classScreen.classLockedTooltip","Weapon not discovered
@@ -3869,7 +3869,7 @@ Find a compatible weapon to unlock this class.","لم يُكتشف السلاح
 "ui.mannequin.swap","Swap","تبديل"
 "ui.classScreen.dualWeaponRunes","Dual Weapon Rune","رون السلاحين المزدوجين"
 "ui.notifications.toasts.health"," Health"," الصحة"
-"ui.classScreen.ftueHeader","Class Unlocks Available","عمليات فتح الفئة متاحة"
+"ui.classScreen.ftueHeader","Class Unlocks Available","خيارات فتح متاحة للفئة"
 "ui.classScreen.otherTraits","Other","أخرى"
 "ui.inventory.weightClassTier3","Medium","متوسط"
 "ui.control.configs.equip","Equip","تجهيز"
@@ -3878,7 +3878,7 @@ Find a compatible weapon to unlock this class.","لم يُكتشف السلاح
 "ui.classScreen.noOffhand","No Offhand","لا يد ثانوية"
 "ui.mainMenu.earlyAccessTitle","First Born","البكر"
 "ui.codex.tutorials.gameplay.attacks.poisedamage.title","Poise Damage","ضرر الثبات"
-"ui.crucible.horde.decay","You start to decay","بدأت تتآكل"
+"ui.crucible.horde.decay","You start to decay","بدأت صحتك بالتآكل"
 "ui.classScreen.activeTraits","Active Traits:","السمات النشطة:"
 "ui.common.runeArchetype","Archetype:","النمط:"
 "ui.stats.parryWindowBonus","Parry Window Bonus","مكافأة نافذة الصد المتقن"
@@ -3941,5 +3941,5 @@ Quit the game and update your drivers.","اكتشفنا أن برامج تشغي
 "ui.characterCreation.eyebrowsFrown","Brow Frown","تقطيب الحاجبين"
 "ui.characterCreation.nostrils","Nostrils","فتحتا الأنف"
 "ui.characterCreation.checkBones","Cheekbones","عظام الوجنتين"
-"ui.characterCreation.randomizeButton","Randomize","عشوائي"
+"ui.characterCreation.randomizeButton","Randomize","اختيار عشوائي"
 "ui.hints.worlds.sacrament.pvpArenaEntrance","Press [interact] to <color=#F2E6BD>enter the Arena</color>.","اضغط على [interact] <color=#F2E6BD>لدخول الحلبة</color>."

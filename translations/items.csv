@@ -635,9 +635,9 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier1.beggar.tatteredJuteTunic.Name","Tattered Jute Tunic","سترة خيش ممزقة"
 "items.gear.armor.tier1.cleric.heroClericBodyArmor.Description","The stark white robes of a Cleric from the north.","أردية بيضاء ناصعة لكاهن قادم من الشمال."
 "items.gear.armor.tier1.cleric.heroClericBodyArmor.Name","Cleric Vestments","أردية الكاهن"
-"items.gear.armor.tier1.cleric.heroClericGloves.Description","These red leather gloves are a hallmark of the feared Clerics of Coventon.","هذه القفازات الجلدية الحمراء هي العلامة الفارقة لرجال دين كوفنتون المرهوبين."
+"items.gear.armor.tier1.cleric.heroClericGloves.Description","These red leather gloves are a hallmark of the feared Clerics of Coventon.","هذه القفازات الجلدية الحمراء هي العلامة الفارقة لكهنة كوفنتون المرهوبين."
 "items.gear.armor.tier1.cleric.heroClericGloves.Name","Cleric Gloves","قفازات الكاهن"
-"items.gear.armor.tier1.cleric.heroClericHelmet.Description","This prestigious red bonnet is said to protect the Clerics of Coventon from impure thoughts.","يُقال إن هذه القلنسوة الحمراء الرفيعة تحمي رجال دين كوفنتون من الأفكار الدنسة."
+"items.gear.armor.tier1.cleric.heroClericHelmet.Description","This prestigious red bonnet is said to protect the Clerics of Coventon from impure thoughts.","يُقال إن هذه القلنسوة الحمراء الرفيعة تحمي كهنة كوفنتون من الأفكار الدنسة."
 "items.gear.armor.tier1.cleric.heroClericHelmet.Name","Cleric Bonnet","قلنسوة الكاهن"
 "items.gear.armor.tier1.cleric.heroClericPants.Description","These crimson leather trousers weren't woven by mystics; but when you feel them you'll think they were.","لم ينسج المتصوفة هذا السروال الجلدي القرمزي؛ لكن حين تلمسه ستظن أنهم فعلوا."
 "items.gear.armor.tier1.cleric.heroClericPants.Name","Cleric Leggings","لفافات ساقي الكاهن"
@@ -1203,13 +1203,13 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier3.lanark.heroLanarkHelmet.Name","Conjurer's Head Wrap","عصابة رأس المشعوذ"
 "items.gear.armor.tier3.lanark.heroLanarkPants.Description","Slim leather trousers, suitable for those more interested in posture and appearance than protection.","سروال جلدي نحيف، مناسب لأولئك الذين يهتمون بالمظهر والهيئة أكثر من الحماية."
 "items.gear.armor.tier3.lanark.heroLanarkPants.Name","Conjurer's Trousers","سروال المشعوذ"
-"items.gear.armor.tier3.lanark.heroLanarkVariationBBodyArmor.Description","The coat of a traveling seer, who delved too far into the fell arts of the clerics from Giranoth.","معطف عرّاف متجول، تعمق كثيرًا في فنون رجال الدين المشؤومة من غيرانوث."
+"items.gear.armor.tier3.lanark.heroLanarkVariationBBodyArmor.Description","The coat of a traveling seer, who delved too far into the fell arts of the clerics from Giranoth.","معطف عرّاف متجول، تعمق كثيرًا في فنون الكهنة المشؤومة من غيرانوث."
 "items.gear.armor.tier3.lanark.heroLanarkVariationBBodyArmor.Name","Vile Conjurer's Tunic","سترة المشعوذ الخبيث"
 "items.gear.armor.tier3.magetrainer.heroMagetrainerBodyArmor.Description","The drapings of a cleric from Blackhewn, on the eastern edge of The Seethe.","أردية كاهن من بلاك-هيون، على الحافة الشرقية من الغليان."
 "items.gear.armor.tier3.magetrainer.heroMagetrainerBodyArmor.Name","Blackhewn Mage's Robes","أردية ساحر بلاك-هيون"
 "items.gear.armor.tier3.magetrainer.heroMagetrainerGloves.Description","Sewn from a sinister black cloth designed to amplify mystical powers.","خيطت من قماش أسود خبيث صُمم لتضخيم القوى السحرية والغامضة."
 "items.gear.armor.tier3.magetrainer.heroMagetrainerGloves.Name","Blackhewn Mage's Gloves","قفازات ساحر بلاك-هيون"
-"items.gear.armor.tier3.magetrainer.heroMagetrainerPants.Description","Although they wear shoes, it is said that the clerics from Blackhewn never touch the ground.","رغم أنهم يرتدون أحذية، إلا أنه يُقال إن رجال الدين من بلاك-هيون لا يلمسون الأرض أبدًا."
+"items.gear.armor.tier3.magetrainer.heroMagetrainerPants.Description","Although they wear shoes, it is said that the clerics from Blackhewn never touch the ground.","رغم أنهم يرتدون أحذية، إلا أنه يُقال إن الكهنة من بلاك-هيون لا يلمسون الأرض أبدًا."
 "items.gear.armor.tier3.magetrainer.heroMagetrainerPants.Name","Blackhewn Mage's Breeches","سروال ساحر بلاك-هيون"
 "items.gear.armor.tier3.mindcontroller.heroMindcontrollerBodyArmor.Description","The diseased rags of a former Dasha cleric.","الأسمال الموبوءة لكاهن سابق من الداشا."
 "items.gear.armor.tier3.mindcontroller.heroMindcontrollerBodyArmor.Name","The Caretaker's Habit","كسوة الراعي"
@@ -5899,7 +5899,7 @@ Requires a <style=TraitTerm>Perfect Charged Attack</style> in the last <style=Si
 "items.gear.weapons.2Handed.scythes.blightedSickle.Name","Blighted Sickle","المنجل الموبوء"
 "items.runes.bruteHunker.Name","Hunker","التحصّن"
 "items.craftingMaterials.oddities.oddityHelmOfTheFallenCrusader.Name","Helm of the Torn Crusader","خوذة الصليبي الممسوخ"
-"items.gear.offHands.pipes.deadlyHabit.Description","A small woodland creature gave its life so that, in time, it might slowly take your own.","وهب مخلوق غابيّ صغير حياته، لعلّه يسلب حياتك أنت ببطء مع مرور الوقت."
+"items.gear.offHands.pipes.deadlyHabit.Description","A small woodland creature gave its life so that, in time, it might slowly take your own.","وهب مخلوق صغير من الغابة حياته، كي يسلب حياتك أنت ببطء مع مرور الوقت."
 "items.questItems.questItem.warrickPlagueIchor.Name","Warrick's Plague Ichor","إيكور الوباء من واريك"
 "items.runes.plagueFrenzy.Name","Plague Frenzy","هياج الوباء"
 "items.runes.clericPyrePrayer.Description","Plunge your weapon into the ground for <style=TraitFire>{11} Fire damage</style>, then 10 bursts of holy fire strike random enemies within 12 units for <style=TraitFire>40% Fire damage</style> each.
@@ -5908,7 +5908,7 @@ Requires healing 100% of your [StatMaxHealth]  <style=TraitStat>Max Health</styl
 "items.tools.hoes.adeptHoe.Name","Adept Hoe","معزقة الماهر"
 "items.runes.plaguebearerSiphon.Description","Requires an <style=Plague>Infected</style> enemy in combat.
 Hold to channel a plague beam for up to <style=SimpleNumber>{0}</style> seconds, dealing up to <style=DamageInstance>260%</style> <style=Plague>Plague</style> damage [StatPlagueDamage]. An <style=Plague>Infected</style> target heals you up to <style=SimpleNumber>20%</style> of your maximum Health [StatMaxHealth], then loses its <style=Plague>Infection</style>.","يتطلب عدواً <style=Plague>مصاباً بالوباء</style> في القتال.
-الضغط المستمر لتوجيه شعاع وبائي لمدة تصل إلى <style=SimpleNumber>{0}</style> ثوانٍ، يُلحق ما يصل إلى <style=DamageInstance>260%</style> من ضرر <style=Plague>الوباء</style> [StatPlagueDamage]. يعيد الهدف <style=Plague>المصاب بالوباء</style> ما يصل إلى <style=SimpleNumber>20%</style> من الحد الأقصى للصحة [StatMaxHealth]، ثم يفقد <style=Plague>عدواه</style>."
+الضغط المستمر لتوجيه شعاع وبائي لمدة تصل إلى <style=SimpleNumber>{0}</style> ثوانٍ، يُلحق ما يصل إلى <style=DamageInstance>260%</style> من ضرر <style=Plague>الوباء</style> [StatPlagueDamage]. يُعالجك الهدف <style=Plague>المصاب بالوباء</style> بما يصل إلى <style=SimpleNumber>20%</style> من الحد الأقصى للصحة [StatMaxHealth]، ثم يفقد <style=Plague>عدواه</style>."
 "items.runes.sentinelCitadelEcho.Name","Citadel","القلعة"
 "items.runes.knightSunderingThrust.Name","Sundering Thrust","الطعنة الشاقة"
 "items.gear.offHands.tomes.ChannelEffect","Channel for {0} seconds to gain {1}","التوجيه لمدة {0} ثوانٍ لاكتساب {1}"
@@ -5919,10 +5919,10 @@ Hold to channel a plague beam for up to <style=SimpleNumber>{0}</style> seconds,
 "items.gear.weapons.2Handed.halberds.cradleToTheGrave.Name","Cradle to the Grave","من المهد إلى اللحد"
 "items.runes.frostMageFrigidArc.Name","Frigid Arc","قوس بارد"
 "items.runes.plaguebearerPlagueSmite.Description","Create an explosion of plague under your target for <style=TraitPlague>{2} Plague damage</style>. Enemies hit become <style=TraitPlague>Infected</style>.
-Its [StatFocusCost]  <style=TraitStat>Focus Cost</style> is reduced to 25 after you use 3 <style=TraitAction>Skills</style>.","إحداث انفجار وبائي تحت الهدف يُلحق <style=TraitPlague>{2} من ضرر الوباء</style>. يصبح الأعداء المصابون <style=TraitPlague>مصابين بالوباء</style>.
+Its [StatFocusCost]  <style=TraitStat>Focus Cost</style> is reduced to 25 after you use 3 <style=TraitAction>Skills</style>.","إحداث انفجار وبائي تحت الهدف يُلحق <style=TraitPlague>{2} من ضرر الوباء</style>. يصبح الأعداء الذين يصيبهم الانفجار <style=TraitPlague>مصابين بالوباء</style>.
 تنخفض [StatFocusCost]  <style=TraitStat>تكلفة التركيز</style> الخاصة به إلى 25 بعد استخدام 3 <style=TraitAction>مهارات</style>."
 "items.runes.warlordCleaverRush.Name","Cleaver Rush","اندفاعة الساطور"
-"items.runes.frostMageFrostStream.Description","Unleash a frost stream, chilling all foes in its path. Active until releasing the Rune button.","إطلاق تيار من الصقيع يجمّد كل الخصوم في طريقه. يبقى نشطاً حتى إفلات زر الرون."
+"items.runes.frostMageFrostStream.Description","Unleash a frost stream, chilling all foes in its path. Active until releasing the Rune button.","إطلاق تيار من الصقيع يُبرّد كل الخصوم في طريقه. يبقى نشطاً حتى إفلات زر الرون."
 "items.runes.marauderColdSnap.Description","Spin and strike {2} times for <style=TraitDamage>{1} damage</style> each.
 Can only be used within {4} seconds of <style=Heavy>Shattering</style> an enemy.","الدوران وتوجيه {2} ضربات، تُلحق كلٌّ منها <style=TraitDamage>{1} من الضرر</style>.
 لا يمكن استخدامه إلا خلال {4} ثوانٍ من <style=Heavy>تحطيم</style> عدو."
@@ -5950,7 +5950,7 @@ After you <style=TraitAction>Stagger</style> an enemy, its next use creates 2 <s
 "items.runes.archerMultishot.Name","Triple Shot","الرمية الثلاثية"
 "items.runes.shotgunAxe.Description","Hurl three spinning axes toward your enemy, increasing their damage taken and dealing heavy damage.","قذف ثلاث فؤوس دوّارة نحو العدو، لزيادة الضرر الذي يتلقاه وإلحاق ضرر كبير به."
 "items.runes.condemnAxe.Name","Condemn Axe","فأس الإدانة"
-"items.gear.offHands.trinkets.bandolier.Description","The first clerics of the Born God believed the flash of a sudden flame was the glint of many eyes looking in from the beyond.","آمن أوائل رجال دين الإله المولود بأن وميض اللهب المفاجئ هو بريق أعين كثيرة تحدّق من العالم الآخر."
+"items.gear.offHands.trinkets.bandolier.Description","The first clerics of the Born God believed the flash of a sudden flame was the glint of many eyes looking in from the beyond.","آمن أوائل كهنة الإله المولود بأن وميض اللهب المفاجئ هو بريق أعين كثيرة تحدّق من العالم الآخر."
 "items.runes.cutthroatGrabBag.Name","Smuggler's Satchel","حقيبة المهرّب"
 "items.questItems.questItem.meatKingPlagueIchor.Description","A vial of corrupted essence extracted from the Many. It can be turned in to the Watcher to awaken a Cerim Core.","قارورة من جوهر فاسد مستخلص من الكثيرين. يمكن تسليمها إلى المراقب لإيقاظ نواة السيريم."
 "items.questItems.questItem.darakPlagueIchor.Description","A vial of corrupted essence extracted from Falstead Darak. It can be turned in to the Watcher to awaken a Cerim Core.","قارورة من جوهر فاسد مستخلص من فالستيد داراك. يمكن تسليمها إلى المراقب لإيقاظ نواة السيريم."
@@ -6100,7 +6100,7 @@ Its [StatFocusCost]  <style=TraitStat>Focus Cost</style> is reduced to 100 after
 "items.runes.katanaDodge.Description","Slide aside and draw your blade across your enemy for <style=TraitDamage>{2} damage</style>.","الانزلاق جانباً وسحب النصل عبر العدو لإلحاق <style=TraitDamage>{2} من الضرر</style>."
 "items.runes.guardianTwinCut.Description","Cut {3} times in quick succession for <style=TraitDamage>{2} damage</style> each.","القطع {3} مرات متتالية بسرعة، يُلحق كلٌّ منها <style=TraitDamage>{2} من الضرر</style>."
 "items.runes.stormbringerLightningSweep.Name","Lightning Sweep","كنس البرق"
-"items.upgrades.whispers.whisperShard.Description","A faint song seems to emanate from this fragment of the Untold. Offer it to a Cerim Whisper to awaken its connection to other Whispers.","يبدو أن لحناً خافتاً ينبعث من هذه الشظية مما لا يُروى. يمكن تقديمها إلى همسة سيريم لإيقاظ صلتها بالهمسات الأخرى."
+"items.upgrades.whispers.whisperShard.Description","A faint song seems to emanate from this fragment of the Untold. Offer it to a Cerim Whisper to awaken its connection to other Whispers.","يبدو أن لحناً خافتاً ينبعث من هذه الشظية من «المسكوت عنه». يمكن تقديمها إلى همسة سيريم لإيقاظ صلتها بالهمسات الأخرى."
 "items.runes.fireUpswing.Description","Deliver a rising strike that deals <style=Fire>Fire</style> damage.","توجيه ضربة صاعدة تُلحق ضرر <style=Fire>النار</style>."
 "items.gear.weapons.1Handed.maces.throneOfBone.Description","This carved hunk of bone is always searching for its brethren, hidden within the bodies of the unlucky.","تبحث كتلة العظم المنحوتة هذه دائماً عن إخوتها المختبئين في أجساد التعساء."
 "items.runes.shockSlamdown.Description","Bounce forward and strike down from above for <style=TraitLightning>{2} Lightning damage</style>.","الوثب إلى الأمام والهبوط بضربة من الأعلى تُلحق <style=TraitLightning>{2} من ضرر البرق</style>."
@@ -6404,7 +6404,7 @@ Costs <style=TraitLoss>{1}</style> of your [StatMaxHealth]  <style=TraitStat>Max
 If your weapon has <style=Heavy>Winter's Bite</style>, spend 1 stack to deal double damage. While dashing, gain <style=Heavy>Strong Power Armor</style>.","الاندفاع وتوجيه ضربة تُلحق <style=TraitIce>{6} من ضرر الجليد</style>. يُحتسب <style=TraitAction>هجوماً أثناء الركض</style>.
 إذا كان السلاح يحمل <style=Heavy>عضة الشتاء</style>، تُستهلك طبقة واحدة لمضاعفة الضرر. أثناء الاندفاع، يُكتسب <style=Heavy>درع الصمود المعزز</style>."
 "items.runes.barbarianPrimalLeap.Name","Primal Leap","الوثبة البدائية"
-"items.runes.plaguebearerCrabTide.Description","Throw a bile bomb for <style=DamageInstance>150%</style> <style=Plague>Plague</style> damage [StatPlagueDamage], <style=Plague>Infecting</style> every enemy it hits.","رمي قنبلة صفراء تُلحق <style=DamageInstance>150%</style> من ضرر <style=Plague>الوباء</style> [StatPlagueDamage]، مع <style=Plague>إصابة</style> كل عدو تصيبه بالعدوى."
+"items.runes.plaguebearerCrabTide.Description","Throw a bile bomb for <style=DamageInstance>150%</style> <style=Plague>Plague</style> damage [StatPlagueDamage], <style=Plague>Infecting</style> every enemy it hits.","رمي قنبلة الصفراء تُلحق <style=DamageInstance>150%</style> من ضرر <style=Plague>الوباء</style> [StatPlagueDamage]، مع <style=Plague>إصابة</style> كل عدو تصيبه بالعدوى."
 "items.tools.wateringCans.noviceWateringCan.Description","A simple handheld can used to <color=#F2E6BD>water crops</color>.","مرشة يدوية بسيطة تُستخدم لـ <color=#F2E6BD>ري المحاصيل</color>."
 "items.runes.frostMageFrostNeedles.Description","Create <style=SimpleNumber>4</style> ice needles that strike the enemy for <style=DamageInstance>130%</style> <style=Ice>Ice</style> damage [StatColdDamage]  each, then throw a final shard for <style=DamageInstance>85%</style>.","إنشاء <style=SimpleNumber>4</style> إبر جليدية تضرب العدو، تُلحق كلٌّ منها <style=DamageInstance>130%</style> من ضرر <style=Ice>الجليد</style> [StatColdDamage]، ثم رمي شظية أخيرة تُلحق <style=DamageInstance>85%</style>."
 "items.runes.overheadSpin.Name","Warden's Quake","زلزلة المأمور"
