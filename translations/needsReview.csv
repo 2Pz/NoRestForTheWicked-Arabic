@@ -178,3 +178,5 @@ Other child is next to her crying uncontrollably.","تتوسل طلباً للم
 "needsReview.quantumAssetDatabase.quests.sq42_PotionSeller.sq42_Markos.sq42_PotionSeller.sq42_VisionSequence.visionSequence4.audioGroup.subtitle.Text","*Distorted and slowed audio to reflect the effects of the potion.* I told you... my potions aren't fit fit for a beast... let alone a man.","*صوت مشوه ومتباطئ يعكس مفعول الجرعة.* لقد أخبرتك... جرعاتي لا تصلح حتى لوحش... فما بالك بإنسان."
 "needsReview.ui.classScreen.unlockTrait","Unlock","فتح"
 "needsReview.ui.menuSelector.classes","Classes","الفئات"
+"needsReview.AddressableAssets.quantumPrefabs.characters.NPCs.vendors.whittacker.whittackerView_old.talkMenuOption.defaultLineA.audioGroup.subtitle.Text","PLACEHOLDER TALK DIALOG 1",
+"needsReview.AddressableAssets.quantumPrefabs.characters.NPCs.vendors.whittacker.whittackerView_old.talkMenuOption.defaultLineB.audioGroup.subtitle.Text","PLACEHOLDER TALK DIALOG 2",

@@ -75,3 +75,28 @@
 "classes.witchName","Witch","ساحرة"
 "classes.wraithDescription","Swift shinobi using ninjutsu illusions and quick slashes.","شينوبي سريع يستخدم أوهام النينجوتسو والشرطات السريعة."
 "classes.wraithName","Wraith","شبح"
+"classes.keywords.iceShards","Ice Shards",
+"classes.keywords.tempestSpheres","Tempest Spheres",
+"classes.keywords.thorns","Thorns",
+"classes.keywords.infection","Infection",
+"classes.keywords.burn","Burn",
+"classes.keywords.freeze","Freeze",
+"classes.keywords.shock","Shock",
+"classes.factions.factionHuntersName","Hunters' Guild",
+"classes.factions.factionSeveredHandName","Severed Hand",
+"classes.cerimName","Cerim",
+"classes.factions.factionUnspokenName","The Unspoken",
+"classes.lancerName","Lancer",
+"classes.factions.factionScuttlersName","Scuttlers",
+"classes.cerimDescription","TBD",
+"classes.lancerDescription","Mocked description for Lancer.",
+"classes.factions.factionHouseOfBornGodName","House of the Born God",
+"classes.factions.factionSacramentGuardName","Sacrament Guard",
+"classes.ui.slot","Slot",
+"classes.ui.traits","Traits",
+"classes.ui.swapTrait","Swap Trait",
+"classes.ui.traitClass","Trait class:",
+"classes.ui.unlockTrait","Unlock",
+"classes.ui.noTraitsMessage","You haven’t unlocked any traits yet.
+Traits are unlocked by leveling up any class.",
+"classes.ui.viewClass","View class",

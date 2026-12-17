@@ -1,0 +1,5 @@
+"key","source","target"
+"status.guardian.barrier_renewal_progress.name","Barrier Renewal",
+"status.guardian.barrier_renewal_progress.description","At <style=Positive>100</style> Focus spent, <style=Highlight>Barrier Renewal</style> refreshes your <style=Highlight>Barrier</style>.",
+"status.fencer.needle_thread.description","At <style=Positive>3</style> stacks, a <style=Heavy>Riposte</style> deals <style=Positive>+50%</style> damage and consumes <style=Positive>3</style> stacks. Maximum <style=Positive>3</style> stacks.",
+"status.fencer.needle_thread.name","Needle Thread",
