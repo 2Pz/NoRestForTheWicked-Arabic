@@ -655,24 +655,34 @@ ccome
 
 <nobr>جوناس وإيليا ريفن - 6 تهم قتل، 12 تهمة اعتداء، 8 تهم سطو، 3 تهم بتر أطراف، 5 تهم اختطاف، 4 تهم شروع في القتل، وتهمة واحدة بالتهديد ضد التاج</nobr></i>"
 "readableLore.Inscriptions.citadelEricBilsgardTextFirstPass","T– ––r F––her– t–––n ––– ––o–
-–ro– ––– C––––e– ––– –––h– wi–– ––––ys –h–ne",
+–ro– ––– C––––e– ––– –––h– wi–– ––––ys –h–ne","إ– ––ي––ا –––ي –ح– ––ل –و––ه
+–ن –––ه ––ق–ع– –ي––ل ––ر– ––ط––اً –––اً"
 "readableLore.Inscriptions.citadelDorianBilsgardTextFirstPass","T– ––r F––h–r, –ho ––r– ––– C–t–
-I– ––i––te –o ––u, –– ––y ––– C––wn",
-"readableLore.Inscriptions.citadelDorianBilsgardTitle","First Quarrymaster Dorian Bilsgard",
+I– ––i––te –o ––u, –– ––y ––– C––wn","إ– ––ي–ا ا––ي ح––– ––ه ا–م–––ة
+––ر––اً –ك، –ض– –––ا ––ت–ج"
+"readableLore.Inscriptions.citadelDorianBilsgardTitle","First Quarrymaster Dorian Bilsgard","أول رئيس للمنجم، دوريان بيلسغارد"
 "readableLore.Inscriptions.citadelDorianBilsgardTextPartial","T- o-r F-th-r, w-o b--e t--s C-ty
-I- t-ib-te -o Y-u, w- l-y th-s Cr-wn",
+I- t-ib-te -o Y-u, w- l-y th-s Cr-wn","إ-ى أ-ي-ا ا-ذي ح-ل ه-ه ا-م-ي-ة
+ت-ر-م-ا -ك، -ض- ه-ا ا-ت-ج"
 "readableLore.Inscriptions.citadelDorianBilsgardTextClean","To our Father, who bore this City
-In tribute to You, we lay this Crown",
-"readableLore.Inscriptions.citadelEricBilsgardTitle","First Captain Eric Bilsgard",
+In tribute to You, we lay this Crown","إلى أبينا الذي حمل هذه المدينة
+تكريماً لك، نضع هذا التاج"
+"readableLore.Inscriptions.citadelEricBilsgardTitle","First Captain Eric Bilsgard","القائد الأول إريك بيلسغارد"
 "readableLore.Inscriptions.citadelEricBilsgardTextPartial","T– --r F-ther- t–--n to- so--
--rom –--s Ci-ade- yo-- --ght wil- -l--ys s-ine",
+-rom –--s Ci-ade- yo-- --ght wil- -l--ys s-ine","إ-ى أ--ن- ا-ذي ر-ل ق-ل أ-ا-ه
+-ن ه-ه ا-ق-ع- س-ظ- ن--ك س-ط-اً أ-د-ً"
 "readableLore.Inscriptions.citadelEricBilsgardTextClean","To our Father, taken too soon
-From this Citadel your Light will always shine",
+From this Citadel your Light will always shine","إلى أبينا الذي رحل قبل أوانه
+من هذه القلعة سيظل نورك ساطعاً أبداً"
 "readableLore.questItems.DanosRookeryElevatorText","<uppercase><i>NOTICE</uppercase>: Work has been halted on the elevator due to lack of resources.
 
 Seek me in the town square once proper materials are obtained to resume construction.
 
--Danos Tivian, Makers Guild</i>",
+-Danos Tivian, Makers Guild</i>","<uppercase><i>إشعار</uppercase>: توقف العمل على المصعد لنقص الموارد.
+
+ابحثوا عني في ساحة البلدة متى توفرت المواد اللازمة لاستئناف البناء.
+
+-دانوس تيفيان، نقابة الصنّاع</i>"
 "readableLore.factionQuests.readyForDutyMurronNote","If you’re Guard Murron and you’re reading this - 
 
 Lick a siren, you were supposed to be here three hours ago!
@@ -683,4 +693,14 @@ Well, it sounds like... someone screaming. Maybe for help?
 
 Probably just my mind playing tricks. I’m going mad down here with all this dripping and creaking. 
 
-This sure is a shit post innit?",
+This sure is a shit post innit?","إن كنت الحارس مورون وتقرأ هذا - 
+
+تباً لحوريات البحر، كان يُفترض أن تكون هنا قبل ثلاث ساعات!
+
+على أي حال، ذهبت لأتفقد شيئاً في النفق الجنوبي
+ظننت أنني سمعت... 
+حسناً، بدا الأمر وكأن... أحدهم يصرخ. ربما يستغيث؟
+
+الأرجح أنه عقلي يعبث بي. أكاد أجنّ هنا في الأسفل مع كل هذا التقطير والصرير. 
+
+يا له من موقع حراسة قذر، أليس كذلك؟"

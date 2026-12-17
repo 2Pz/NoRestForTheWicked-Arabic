@@ -75,28 +75,29 @@
 "classes.witchName","Witch","ساحرة"
 "classes.wraithDescription","Swift shinobi using ninjutsu illusions and quick slashes.","شينوبي سريع يستخدم أوهام النينجوتسو والشرطات السريعة."
 "classes.wraithName","Wraith","شبح"
-"classes.keywords.iceShards","Ice Shards",
-"classes.keywords.tempestSpheres","Tempest Spheres",
+"classes.keywords.iceShards","Ice Shards","شظايا الجليد"
+"classes.keywords.tempestSpheres","Tempest Spheres","كرات العاصفة"
 "classes.keywords.thorns","Thorns","أشواك"
-"classes.keywords.infection","Infection",
+"classes.keywords.infection","Infection","العدوى"
 "classes.keywords.burn","Burn","احتراق"
-"classes.keywords.freeze","Freeze",
-"classes.keywords.shock","Shock",
-"classes.factions.factionHuntersName","Hunters' Guild",
-"classes.factions.factionSeveredHandName","Severed Hand",
-"classes.cerimName","Cerim",
-"classes.factions.factionUnspokenName","The Unspoken",
-"classes.lancerName","Lancer",
-"classes.factions.factionScuttlersName","Scuttlers",
+"classes.keywords.freeze","Freeze","تجميد"
+"classes.keywords.shock","Shock","صعق"
+"classes.factions.factionHuntersName","Hunters' Guild","نقابة الصيادين"
+"classes.factions.factionSeveredHandName","Severed Hand","اليد المبتورة"
+"classes.cerimName","Cerim","السيريم"
+"classes.factions.factionUnspokenName","The Unspoken","الصامتون"
+"classes.lancerName","Lancer","الرمّاح"
+"classes.factions.factionScuttlersName","Scuttlers","المتسللون البحريون"
 "classes.cerimDescription","TBD",
 "classes.lancerDescription","Mocked description for Lancer.",
-"classes.factions.factionHouseOfBornGodName","House of the Born God",
-"classes.factions.factionSacramentGuardName","Sacrament Guard",
+"classes.factions.factionHouseOfBornGodName","House of the Born God","بيت الإله المولود"
+"classes.factions.factionSacramentGuardName","Sacrament Guard","حرس ساكرامنت"
 "classes.ui.slot","Slot","خانة"
-"classes.ui.traits","Traits",
-"classes.ui.swapTrait","Swap Trait",
-"classes.ui.traitClass","Trait class:",
+"classes.ui.traits","Traits","السمات"
+"classes.ui.swapTrait","Swap Trait","تبديل السمة"
+"classes.ui.traitClass","Trait class:","فئة السمة:"
 "classes.ui.unlockTrait","Unlock","فتح"
 "classes.ui.noTraitsMessage","You haven’t unlocked any traits yet.
-Traits are unlocked by leveling up any class.",
-"classes.ui.viewClass","View class",
+Traits are unlocked by leveling up any class.","لم تُفتح أي سمات بعد.
+تُفتح السمات برفع مستوى أي فئة."
+"classes.ui.viewClass","View class","عرض الفئة"

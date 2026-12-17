@@ -1,3 +1,3 @@
 "key","source","target"
-"plaguePocketBomb_Description","Throw an aimed bomb that explodes for [StatPlagueDamage]  <style=Plague>Plague</style> damage. Counts as a <style=TraitTerm>Bomb</style>.",
-"plaguePocketBomb_Name","Plague Pocket Bomb",
+"plaguePocketBomb_Description","Throw an aimed bomb that explodes for [StatPlagueDamage]  <style=Plague>Plague</style> damage. Counts as a <style=TraitTerm>Bomb</style>.","رمي قنبلة موجَّهة تنفجر مسببةً [StatPlagueDamage] ضرر <style=Plague>الوباء</style>. تُحتسب <style=TraitTerm>قنبلة</style>."
+"plaguePocketBomb_Name","Plague Pocket Bomb","قنبلة جيب وبائية"

@@ -1,3 +1,3 @@
 "key","source","target"
-"lightningPocketBomb_Description","Throw a bomb that explodes for <style=TraitLightning>{0} base Lightning damage</style>. Counts as a <style=TraitAction>Bomb</style>.",
-"lightningPocketBomb_Name","Pocket Thunder",
+"lightningPocketBomb_Description","Throw a bomb that explodes for <style=TraitLightning>{0} base Lightning damage</style>. Counts as a <style=TraitAction>Bomb</style>.","رمي قنبلة تنفجر مسببةً <style=TraitLightning>{0} من ضرر البرق الأساسي</style>. تُحتسب <style=TraitAction>قنبلة</style>."
+"lightningPocketBomb_Name","Pocket Thunder","رعد في الجيب"

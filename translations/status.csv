@@ -1,5 +1,5 @@
 "key","source","target"
-"status.guardian.barrier_renewal_progress.name","Barrier Renewal",
-"status.guardian.barrier_renewal_progress.description","At <style=Positive>100</style> Focus spent, <style=Highlight>Barrier Renewal</style> refreshes your <style=Highlight>Barrier</style>.",
-"status.fencer.needle_thread.description","At <style=Positive>3</style> stacks, a <style=Heavy>Riposte</style> deals <style=Positive>+50%</style> damage and consumes <style=Positive>3</style> stacks. Maximum <style=Positive>3</style> stacks.",
-"status.fencer.needle_thread.name","Needle Thread",
+"status.guardian.barrier_renewal_progress.name","Barrier Renewal","تجديد الحاجز"
+"status.guardian.barrier_renewal_progress.description","At <style=Positive>100</style> Focus spent, <style=Highlight>Barrier Renewal</style> refreshes your <style=Highlight>Barrier</style>.","عند إنفاق <style=Positive>100</style> من التركيز، يُجدد <style=Highlight>تجديد الحاجز</style> <style=Highlight>حاجزك</style>."
+"status.fencer.needle_thread.description","At <style=Positive>3</style> stacks, a <style=Heavy>Riposte</style> deals <style=Positive>+50%</style> damage and consumes <style=Positive>3</style> stacks. Maximum <style=Positive>3</style> stacks.","عند بلوغ <style=Positive>3</style> طبقات، يُلحق <style=Heavy>الهجوم المرتد</style> ضرراً إضافياً بنسبة <style=Positive>+50%</style> ويستهلك <style=Positive>3</style> طبقات. الحد الأقصى <style=Positive>3</style> طبقات."
+"status.fencer.needle_thread.name","Needle Thread","خيط الإبرة"
