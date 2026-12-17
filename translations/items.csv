@@ -1638,7 +1638,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.rings.ringOfTruth.Description","…","خاتم نقي يكشف الأوهام ويهدي حامله نحو الحق في أحلك الظلمات."
 "items.gear.rings.ringOfTruth.Name","Ring of Truth","خاتم الحقيقة"
 "items.gear.rings.runeRing.Description","""The Sayer speaks for us. So we cloak ourselves in silence."" - Elegy of the None","""المتحدث يتكلم نيابة عنا، لذا نستر وجوهنا ونترك أفعالنا تشهد بإيماننا."" - تعاليم الرون"
-"items.gear.rings.runeRing.Name","Rune Ring","خاتم الرونات"
+"items.gear.rings.runeRing.Name","Rune Ring","خاتم الرون"
 "items.gear.rings.scarletRing.Description","""They want what you have. They are what you want. Take."" -  Prayer of Betrayal","""يريدون ما تملك، وهم ما تخشى؛ فاخضب يديك بدمائهم قبل أن يخضبوا أرضك."" - شريعة السيف"
 "items.gear.rings.scarletRing.Name","Scarlet Ring","خاتم قرمزي"
 "items.gear.rings.serendipityRing.Description","""We grow, we build, we search, we pass. But only with all four do we live."" - Hymn of Four","""ننمو، نبني، نبحث، نرحل، وفي خضم الفوضى يقودنا الحظ الخفي نحو غايتنا."" - تأملات الرحالة"
@@ -1810,7 +1810,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.1Handed.wands.nithGate.Description","“One hitch to tie your garter, one weave to warm your bed. One stitch to hold the dark at bay, one knot to crack your head.” - nursery rhyme","""عقدة لربط رداءك، ونسيج لتدفئة قلبك، وضربة واحدة لتفتح بوابة لا رجعة منها."""
 "items.gear.weapons.1Handed.wands.nithGate.Name","Nith Gate","بوابة نيث"
 "items.gear.weapons.1Handed.wands.runeStrickenWand.Description","Put your ear to this wand, and you’ll hear dark whispers. Put your eye to it, and you’ll never see again.","ضع أذنك على هذه العصا، وستسمع همسات مظلمة. ضع عينك عليها، ولن تبصر بعدها أبدًا."
-"items.gear.weapons.1Handed.wands.runeStrickenWand.Name","Rune-Stricken Wand","عصا موشومة بالرونات"
+"items.gear.weapons.1Handed.wands.runeStrickenWand.Name","Rune-Stricken Wand","عصا موشومة بالرون"
 "items.gear.weapons.1Handed.wands.sanglier.Description","What magic simmered in the head of a plagued boar? And what sick soul saw fit to craft with it?","أي سحر كان يغلي في رأس خنزير موبوء؟ وأي روح مريضة رأت أنه من المناسب صنع سلاح منه؟"
 "items.gear.weapons.1Handed.wands.sanglier.Name","Sanglier","سانجلييه"
 "items.gear.weapons.1Handed.wands.tarnishedWand.Description","In the Phalen religion, magic is blasphemy, so the church’s more mystical adherents simply practice “acts of faith.”","في ديانة فالن، يعد السحر تجديفًا، لذا فإن أتباع الكنيسة الأكثر ميلًا للتصوف يمارسون ببساطة ""أفعال إيمان""."
@@ -2138,7 +2138,7 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 يتيح صناعة أسلحة ودروع عالية الجودة تتجاوز السندان المصروق.
 
 يجب وضعه داخل <color=#F2E6BD>منزل</color>."
-"items.houseItems.craftingTables.anvils.runedAnvil.Name","Runed Anvil","سندان منقوش بالرونات"
+"items.houseItems.craftingTables.anvils.runedAnvil.Name","Runed Anvil","سندان منقوش بالرون"
 "items.houseItems.craftingTables.artificerTables.simpleArtificerTable.Description","…","…"
 "items.houseItems.craftingTables.artificerTables.simpleArtificerTable.Name","Simple Artisan Table","طاولة حرفي بسيطة"
 "items.houseItems.craftingTables.firepits.emberFirepit.Description","Used to <color=#F2E6BD>cook meals and stay warm</color>.
@@ -2166,10 +2166,10 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 "items.houseItems.craftingTables.runeTables.apprenticeRuneTable.Description","Used to <color=#F2E6BD>craft basic runes</color>.
 Allows the crafting of simple runes.
 
-Must be placed inside a <color=#F2E6BD>house</color>.","تُستخدم لـ <color=#F2E6BD>صناعة الرونات الأساسية</color>.
+Must be placed inside a <color=#F2E6BD>house</color>.","تُستخدم لـ <color=#F2E6BD>صناعة الرون الأساسية</color>.
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
-"items.houseItems.craftingTables.runeTables.apprenticeRuneTable.Name","Apprentice Rune Table","طاولة رونات المبتدئ"
+"items.houseItems.craftingTables.runeTables.apprenticeRuneTable.Name","Apprentice Rune Table","طاولة رون المبتدئ"
 "items.houseItems.craftingTables.scribeTables.adeptScribeTable.Description","Used to <color=#F2E6BD>research new items</color>.
 Allows research into more advanced designs than the Novice Scribe Table.
 
@@ -4889,7 +4889,7 @@ Enables the <color=#F2E6BD>creation of master-quality arms and armor</color> bey
 This item can only be crafted at a <color=#F2E6BD>Workbench</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>السندان المنقوش بالرون</color>.
 تتيح <color=#F2E6BD>صنع أسلحة ودروع بجودة متقنة</color> مقارنةً بالسندان المطروق.
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة العمل</color>."
-"items.scrolls.blueprintsAndPatterns.housing.craftingTables.runedAnvilBlueprint.Name","Runed Anvil Blueprint","مخطط سندان منقوش بالرونات"
+"items.scrolls.blueprintsAndPatterns.housing.craftingTables.runedAnvilBlueprint.Name","Runed Anvil Blueprint","مخطط سندان منقوش بالرون"
 "items.scrolls.blueprintsAndPatterns.housing.craftingTables.simpleArtificerTableBlueprint.Description","Detailed Instructions for how to craft an <color=#F2E6BD>Simple Artificer Table</color>.
 This item can only be crafted at a <color=#F2E6BD>Workbench</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>طاولة الصانع البسيطة</color>.
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة العمل</color>."
@@ -5976,7 +5976,7 @@ Its [StatFocusCost]  <style=TraitStat>Focus Cost</style> is reduced to 100 after
 "items.runes.sentinelBlightShade.Description","Slam <style=SimpleNumber>{2}</style> times for <style=DamageInstance>{0}</style> damage [StatDamage]  each with <style=SimpleNumber>+{3}</style> Poise Damage [StatStaggerDamage].
 If you have <style=SimpleNumber>{4}</style> <style=Heavy>Spirit Blades</style>, spend them to deal [StatPlagueDamage]  <style=Plague>Plague</style> damage instead with <style=PositiveNumber>+{1}</style> Attack Range. The slam also releases a shockwave for <style=DamageInstance>60%</style> damage [StatDamage]. Gain [StatPlagueDamage]  <style=Plague>Plague</style> Infusion for <style=SimpleNumber>10</style> seconds.","الضرب الساحق <style=SimpleNumber>{2}</style> مرات، يُلحق كلٌّ منها <style=DamageInstance>{0}</style> من الضرر [StatDamage]  مع <style=SimpleNumber>+{3}</style> من ضرر الثبات [StatStaggerDamage].
 إذا توفر <style=SimpleNumber>{4}</style> من <style=Heavy>النصال الروحية</style>، تُنفَق لإلحاق ضرر [StatPlagueDamage]  <style=Plague>الوباء</style> بدلاً من ذلك مع <style=PositiveNumber>+{1}</style> من مدى الهجوم. يُطلق الضرب أيضاً موجة صادمة تُلحق <style=DamageInstance>60%</style> من الضرر [StatDamage]. اكتساب شحن [StatPlagueDamage]  <style=Plague>الوباء</style> لمدة <style=SimpleNumber>10</style> ثوانٍ."
-"items.houseItems.craftingTables.runeTables.adeptRuneTable.Name","Adept Rune Table","طاولة رونات الماهر"
+"items.houseItems.craftingTables.runeTables.adeptRuneTable.Name","Adept Rune Table","طاولة رون الماهر"
 "items.runes.monkThousandFists.Name","Thousand Fists","ألف قبضة"
 "items.runes.monkDragonflyKick.Name","Dragonfly Kick","ركلة اليعسوب"
 "items.runes.stormbringerShockNova.Description","Unleash a burst of electric energy around you, shocking all nearby enemies. Charge it to expand the area of effect and increase its attack power.","إطلاق دفقة من الطاقة الكهربائية في المحيط تصعق كل الأعداء القريبين. يمكن شحنها لتوسيع نطاق التأثير وزيادة قوة الهجوم."
@@ -6428,8 +6428,8 @@ If your weapon has <style=Heavy>Winter's Bite</style>, spend 1 stack to deal dou
 "items.houseItems.craftingTables.runeTables.adeptRuneTable.Description","Used to <color=#F2E6BD>craft runes</color>.
 Allows the crafting of more advanced runes than the Apprentice Rune Table.
 
-Must be placed inside a <color=#F2E6BD>house</color>.","تُستخدم لـ <color=#F2E6BD>صناعة الرونات</color>.
-تتيح صناعة رونات أكثر تقدماً من طاولة رونات المبتدئ.
+Must be placed inside a <color=#F2E6BD>house</color>.","تُستخدم لـ <color=#F2E6BD>صناعة الرون</color>.
+تتيح صناعة رون أكثر تقدماً من طاولة رون المبتدئ.
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
 "items.runes.groundExplosion.Description","<style=Negative>Requires a kill in the last {0} seconds.</style>

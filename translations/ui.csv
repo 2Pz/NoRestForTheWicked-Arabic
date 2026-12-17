@@ -1079,7 +1079,7 @@ Weight Class is decided by the <color=#F2E6BD>total weight</color> of your equip
 "ui.loadingScreenHints.elementalDamage","Elemental damage builds up status effects on targets. Different elemental damage types apply different status effects.","يؤدي ضرر العناصر إلى تراكم تأثيرات الحالة على الأهداف. تطبق أنواع ضرر العناصر المختلفة تأثيرات حالة مختلفة."
 "ui.loadingScreenHints.elementalDamageFire","Burning enemies take fire damage over time. Once dealt enough fire elemental damage to fill their status effect bar, enemies take additional damage.","يتلقى الأعداء المحترقون ضرراً نارياً بمرور الوقت. وبمجرد إلحاق قدر كافٍ من ضرر العناصر الناري لملء شريط تأثير الحالة لديهم، يتلقى الأعداء ضرراً إضافياً."
 "ui.loadingScreenHints.elementalDamageIce","When dealt enough ice elemental damage, enemies are frozen for a limited amount of time. In this state, they can be shattered with physical damage. ","عند إلحاق قدر كافٍ من ضرر العناصر الجليدي، يتجمد الأعداء لفترة محدودة. في هذه الحالة، يمكن تحطيمهم بالضرر الجسدي."
-"ui.loadingScreenHints.elementalDamageLightning","When dealt enough lightning elemental damage, enemies are shocked, damaging themselves and nearby enemies.","عند إلحاق قدر كافٍ من ضرر العناصر الصاعق، يُصاب الأعداء بالصعق، مما يُلحق الضرر بهم وبالأعداء المجاورين."
+"ui.loadingScreenHints.elementalDamageLightning","When dealt enough lightning elemental damage, enemies are shocked, damaging themselves and nearby enemies.","عند إلحاق قدر كافٍ من ضرر البرق العنصري، يُصاب الأعداء بالصعق، مما يُلحق الضرر بهم وبالأعداء المجاورين."
 "ui.loadingScreenHints.elementalDamagePlague","When dealt enough plague elemental damage, enemies are infected, and take additional damage with each subsequent blow. Any of their healing effects are also decreased.","عند إلحاق قدر كافٍ من ضرر عناصر الوباء، يُصاب الأعداء بالعدوى ويتلقون ضرراً إضافياً مع كل ضربة لاحقة. كما تنخفض أي من تأثيرات الشفاء لديهم."
 "ui.loadingScreenHints.enchanting","Eleanor the enchanter can enchant common weapons and armor. Enchanting an item randomly makes it either magical or plagued, adding enchantments as well as removing all but its first gem.","يمكن للمعززة السحرية إليانور تعزيز الأسلحة والدروع الشائعة سحرياً. تعزيز العنصر سحرياً يجعله عشوائياً إما سحرياً أو موبوءاً، مما يضيف تعزيزات سحرية ويزيل جميع جواهره باستثناء الجوهرة الأولى."
 "ui.loadingScreenHints.enchantmentCategories","Each individual enchantment belongs to a specific category. Two enchantments of the same category can never be found or rolled on the same item.","ينتمي كل تعزيز سحري فردي إلى فئة محددة. لا يمكن أبداً العثور على تعزيزين سحريين من الفئة نفسها أو الحصول عليهما على العنصر ذاته."
@@ -2178,8 +2178,8 @@ AMD FSR: زيادة معدل الإطارات على حساب بعض الدقة 
 "ui.stats.coldArmorDescription","Base damage reduction from cold attacks. Each point increases the total cold damage you can take by 1.","تقليل الضرر الأساسي من الهجمات الجليدية. كل نقطة تزيد إجمالي الضرر الجليدي الذي يمكنك تحمله بمقدار 1."
 "ui.stats.currentWeight","Current Weight","الوزن الحالي"
 "ui.stats.defense","DEFENSE","الدفاع"
-"ui.stats.dexterity","Dexterity","الرشاقة"
-"ui.stats.dexterityDescription","Increases the dexterity of your character: Weapons that scale with dexterity receive an attribute bonus.","يزيد من رشاقة شخصيتك: الأسلحة التي تتناسب مع الرشاقة تتلقى مكافأة سمة."
+"ui.stats.dexterity","Dexterity","البراعة"
+"ui.stats.dexterityDescription","Increases the dexterity of your character: Weapons that scale with dexterity receive an attribute bonus.","يزيد من براعة شخصيتك: الأسلحة التي تتناسب مع البراعة تتلقى مكافأة سمة."
 "ui.stats.elementalDamage","Elemental Damage","ضرر العناصر"
 "ui.stats.equipLoad","Equip Load","حمولة العتاد"
 "ui.stats.equipLoad2Description","Maximum equipment weight allowed.","الحد الأقصى المسموح به لوزن العتاد."
@@ -2208,8 +2208,8 @@ AMD FSR: زيادة معدل الإطارات على حساب بعض الدقة 
 "ui.stats.intelligenceDescription","Increases your character's intelligence: Weapons that scale with intelligence receive an attribute bonus.","يزيد من ذكاء شخصيتك: الأسلحة التي تتناسب مع الذكاء تتلقى مكافأة سمة."
 "ui.stats.levelUp","LEVEL-UP","ترقية المستوى"
 "ui.stats.levelUpConfirmation","Are you sure you want to level up?","هل أنت متأكد من أنك تريد ترقية المستوى؟"
-"ui.stats.lightingDamage","Lightning Damage","ضرر الصواعق"
-"ui.stats.lightingResistence","Lightning Resistance","مقاومة الصواعق"
+"ui.stats.lightingDamage","Lightning Damage","ضرر البرق"
+"ui.stats.lightingResistence","Lightning Resistance","مقاومة البرق"
 "ui.stats.lightningArmorDescription","Base damage reduction from electric attacks. Each point increases the total electric damage you can take by 1.","تقليل الضرر الأساسي من الهجمات الكهربائية. كل نقطة تزيد إجمالي الضرر الكهربائي الذي يمكنك تحمله بمقدار 1."
 "ui.stats.maxFocusDescription","This indicates your total Focus capacity. You gain Focus through combat. Focus is crucial for unleashing powerful rune attacks.","يوضح هذا سعة التركيز الإجمالية لديك. تكتسب التركيز من خلال القتال. التركيز ضروري لإطلاق هجمات الرون القوية."
 "ui.stats.maxHealthDescription","This represents the amount of damage you can withstand before dying. The damage you take is first mitigated by your armor, reducing the impact on your health.","يمثل هذا مقدار الضرر الذي يمكنك تحمله قبل الموت. يتم تخفيف الضرر الذي تتلقاه أولاً بواسطة درعك، مما يقلل من تأثيره على صحتك."
@@ -2470,7 +2470,7 @@ You can also find other Utility Runes throughout the game, which can be equipped
 [!sHighlight]Fester[/s] - Dealing Plague damage to a bleeding target will reduce enemy buildup recovery speed","يمكنك الجمع بين مختلف [!sHighlight]تأثيرات حالة العناصر[/s].
 
 [!sHighlight]الحرق الشديد[/s] - إلحاق ضرر ناري بهدف مصاب بالعدوى سيزيد من الضرر الناري المتلقى
-[!sHighlight]الحمل الزائد[/s] - إلحاق ضرر صاعق بهدف محترق سينشئ صاعقة قوية واسعة النطاق
+[!sHighlight]الحمل الزائد[/s] - إلحاق ضرر البرق بهدف محترق سينشئ انفجار برق قوياً واسعة النطاق
 [!sHighlight]التعفن[/s] - إلحاق ضرر الوباء بهدف ينزف سيقلل من سرعة تعافي الأعداء من تراكم الحالات"
 "ui.tutorials.multiplayer.advancedstatuseffects.title","Advanced Status Effects","تأثيرات الحالة المتقدمة"
 "ui.tutorials.multiplayer.combatbalance.description","When multiple Cerim travel together within a realm, [!sHighlight]more enemies will spawn[/s]; and the health, damage and poise resistance values of enemies will increase.
@@ -3587,7 +3587,7 @@ If the plague’s spread is not bound to flesh alone, then what is the risk to t
 إن لم يكن انتشار الوباء مقيداً باللحم وحده، فما الخطر على المملكة؟ أيمكنه عبور المحيط على مجرد نسمة ريح؟"
 "ui.tavernGames.turnScore","Turn score: {0}","نقاط الدور: {0}"
 "ui.tavernGames.leaveStay","Stay","البقاء"
-"ui.stats.lightningResistanceBonus","Lightning Resistance Bonus","مكافأة مقاومة الصواعق"
+"ui.stats.lightningResistanceBonus","Lightning Resistance Bonus","مكافأة مقاومة البرق"
 "ui.stats.rangedDamageBonus","Ranged Bonus","مكافأة الضرر بعيد المدى"
 "ui.classScreen.noOffhandEquipped","No Offhand Equipped","لا يوجد عتاد يد ثانوية مجهز"
 "ui.plagueBurn.tornEffigyOfferingRequired","A Torn Effigy can be offered to summon the Pestilence","يمكن تقديم تمثال المسوخ لاستدعاء الوباء"
