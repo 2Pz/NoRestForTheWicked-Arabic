@@ -2846,30 +2846,30 @@ Research blueprints at the <color=#F2E6BD>Scribe Table</color>.","لم يتم ت
 "ui.worldCleanseScreen.cleanseWorld","Cleanse World","تطهير العالم"
 "ui.worldCleanseScreen.notEnoughGloamSeeds","Not Enough Gloamseed","لا توجد بذور غسق كافية"
 "ui.worldCleanseScreen.worldisCleansedfromPestilemce","World is Cleansed from the Pestilence","تطهير العالم من الوباء"
-"ui.inputBinding.descriptions.rune6","Cast the Rune assigned to slot 6.",
-"ui.tutorials.systems.classScreen.title4","Weapon Runes",
-"ui.settings.graphics.advancedVolumetricLighting","Volumetric Lighting",
-"ui.inputBinding.housingBuildRotateClockwise","Rotate Clockwise",
-"ui.inputBinding.uiAction1","UI Action 1",
-"ui.inputBinding.navigateDown","Navigate Down",
-"ui.stats.criticalChance","Critical Chance",
+"ui.inputBinding.descriptions.rune6","Cast the Rune assigned to slot 6.","إلقاء الرون المعيّن في الخانة 6."
+"ui.tutorials.systems.classScreen.title4","Weapon Runes","رون الأسلحة"
+"ui.settings.graphics.advancedVolumetricLighting","Volumetric Lighting","الإضاءة الحجمية"
+"ui.inputBinding.housingBuildRotateClockwise","Rotate Clockwise","التدوير باتجاه عقارب الساعة"
+"ui.inputBinding.uiAction1","UI Action 1","إجراء الواجهة 1"
+"ui.inputBinding.navigateDown","Navigate Down","التنقل للأسفل"
+"ui.stats.criticalChance","Critical Chance","فرصة الضربة الحرجة"
 "ui.tutorials.items.foodToggling.controls1.action","Open Selector","فتح قائمة الاختيار"
-"ui.inputBinding.descriptions.placeHousingItem","Place the furniture or decoration you are carrying.",
-"ui.inputBinding.farmingRemoveOrUntill","Un-till / Remove Crop",
-"ui.tutorials.luring.title","Luring Enemies",
-"ui.settings.graphics.reflexBoostDescription","Enable to lower input latency further while Frame Generation is on, at the cost of higher power use and possibly some frame rate.",
-"ui.inputBinding.openStatusScreen","Open Status Screen",
-"ui.inputBinding.previousMenu","Previous Menu",
+"ui.inputBinding.descriptions.placeHousingItem","Place the furniture or decoration you are carrying.","وضع قطعة الأثاث أو الزينة التي تحملها."
+"ui.inputBinding.farmingRemoveOrUntill","Un-till / Remove Crop","إلغاء الحراثة / إزالة المحصول"
+"ui.tutorials.luring.title","Luring Enemies","استدراج الأعداء"
+"ui.settings.graphics.reflexBoostDescription","Enable to lower input latency further while Frame Generation is on, at the cost of higher power use and possibly some frame rate.","فعّله لخفض زمن استجابة الإدخال أكثر أثناء تشغيل توليد الإطارات، على حساب استهلاك أعلى للطاقة واحتمال انخفاض معدل الإطارات قليلاً."
+"ui.inputBinding.openStatusScreen","Open Status Screen","فتح شاشة الحالة"
+"ui.inputBinding.previousMenu","Previous Menu","القائمة السابقة"
 "ui.common.runeArchetypeBasic","Basic","أساسي"
-"ui.inputBinding.rune2","Use Rune 2",
-"ui.control.configs.jump","Jump",
-"ui.inputBinding.descriptions.previousMenu","Switch to the previous main menu screen.",
-"ui.settings.controls.mixedInputModeAllow","Allow",
-"ui.inputBinding.descriptions.moveToPointer","Move toward the mouse cursor while held.",
-"ui.tutorials.items.quickItemToggling.controls1.binding","[quickitem] <color=#F2E6BD>(Hold)</color>",
-"ui.inputBinding.placeHousingItem","Place Housing Item",
-"ui.classes.traitRequiresLevel","Requires level {0}",
-"ui.settings.controls.GamepadInputStyleAutoName","Auto",
+"ui.inputBinding.rune2","Use Rune 2","استخدام الرون 2"
+"ui.control.configs.jump","Jump","قفز"
+"ui.inputBinding.descriptions.previousMenu","Switch to the previous main menu screen.","الانتقال إلى شاشة القائمة الرئيسية السابقة."
+"ui.settings.controls.mixedInputModeAllow","Allow","السماح"
+"ui.inputBinding.descriptions.moveToPointer","Move toward the mouse cursor while held.","التحرك نحو مؤشر الفأرة أثناء الاستمرار بالضغط."
+"ui.tutorials.items.quickItemToggling.controls1.binding","[quickitem] <color=#F2E6BD>(Hold)</color>","[quickitem] <color=#F2E6BD>(استمرار)</color>"
+"ui.inputBinding.placeHousingItem","Place Housing Item","وضع عنصر السكن"
+"ui.classes.traitRequiresLevel","Requires level {0}","يتطلب المستوى {0}"
+"ui.settings.controls.GamepadInputStyleAutoName","Auto","تلقائي"
 "ui.inputBinding.cycleOffhandItem","Cycle Offhand Item","تبديل عنصر اليد الثانوية"
 "ui.tutorials.mechanics.runes.descriptionPC","Runes are powerful [!sHighlight]active abilities[/s].
 
@@ -2878,33 +2878,41 @@ Runes are broken down into two categories, [!sHighlight]Spells[/s] and [!sHighli
 Spells use [IconFocus]
 Skills use [IconStamina]
 
-[!sSubtext]Gain [IconFocus] from attacks or parries.[/s]",
-"ui.inputBinding.housingBuildMode","Build Mode",
-"ui.settings.controls.glyphModeKeyboard","Keyboard",
-"ui.inputBinding.rune5","Use Rune 5",
+[!sSubtext]Gain [IconFocus] from attacks or parries.[/s]","الرون [!sHighlight]قدرات نشطة[/s] قوية.
+
+تنقسم الرون إلى فئتين: [!sHighlight]التعاويذ[/s] و[!sHighlight]المهارات[/s].
+
+تستخدم التعاويذ [IconFocus]
+وتستخدم المهارات [IconStamina]
+
+[!sSubtext]اكتسب [IconFocus] من الهجمات أو الصد المتقن.[/s]"
+"ui.inputBinding.housingBuildMode","Build Mode","وضع البناء"
+"ui.settings.controls.glyphModeKeyboard","Keyboard","لوحة المفاتيح"
+"ui.inputBinding.rune5","Use Rune 5","استخدام الرون 5"
 "ui.tutorials.shipTutorial.backstab.controls2.binding","[sneak]","[sneak]"
-"ui.tutorials.systems.classScreen.title1","Current Class",
-"ui.inputBinding.offhandAction","Offhand Action",
-"ui.inputBinding.descriptions.uiAction2","Context-sensitive menu action shown in the footer guide.",
-"ui.settings.graphics.upscalingMode.FSR_4","AMD FSR 4.1",
+"ui.tutorials.systems.classScreen.title1","Current Class","الفئة الحالية"
+"ui.inputBinding.offhandAction","Offhand Action","إجراء اليد الثانوية"
+"ui.inputBinding.descriptions.uiAction2","Context-sensitive menu action shown in the footer guide.","إجراء قائمة حسب السياق يظهر في دليل التذييل."
+"ui.settings.graphics.upscalingMode.FSR_4","AMD FSR 4.1","AMD FSR 4.1"
 "ui.inputBinding.categories.combat","Combat","القتال"
-"ui.inputBinding.openClassScreen","Open Class Screen",
-"ui.common.place","Place",
-"ui.inputBinding.descriptions.housingBuildRemove","Remove the selected housing item and return it to inventory.",
+"ui.inputBinding.openClassScreen","Open Class Screen","فتح شاشة الفئة"
+"ui.common.place","Place","وضع"
+"ui.inputBinding.descriptions.housingBuildRemove","Remove the selected housing item and return it to inventory.","إزالة عنصر السكن المحدد وإعادته إلى المخزون."
 "ui.tutorials.systems.classScreen.description3","Unlocked Traits must be slotted to become active.
-Slot the unlocked Trait here to make it active.",
-"ui.inputBinding.descriptions.cycleOffhandItem","Switch between equipped offhand items.",
+Slot the unlocked Trait here to make it active.","يجب تركيب السمات المفتوحة لتصبح نشطة.
+ركّب السمة المفتوحة هنا لتفعيلها."
+"ui.inputBinding.descriptions.cycleOffhandItem","Switch between equipped offhand items.","التبديل بين عناصر اليد الثانوية المجهزة."
 "ui.inputBinding.categories.movement","Movement","الحركة"
-"ui.settings.gameplay.showPlayerStatsWheelDescription","Toggle the stats display next to the player character on or off",
-"ui.inputBinding.interrupt","Interrupt",
-"ui.inputBinding.housingBuildSelect","Select / Place",
-"ui.inputBinding.farmingPlantSeed","Plant Seed",
-"ui.common.runeArchetypeAoe","AoE",
-"ui.settings.controls.glyphModeSteamDeck","Steam Deck",
-"ui.common.runeArchetypeTeleport","Teleport",
-"ui.settings.controls.mixedInputModeName","Mixed Mode Input",
-"ui.inputBinding.openSettings","Open Settings",
-"ui.inputBinding.descriptions.interact","Talk to NPCs, pick up items, open chests, and use interactables.",
+"ui.settings.gameplay.showPlayerStatsWheelDescription","Toggle the stats display next to the player character on or off","تشغيل أو إيقاف عرض الإحصائيات بجوار شخصية اللاعب"
+"ui.inputBinding.interrupt","Interrupt","مقاطعة"
+"ui.inputBinding.housingBuildSelect","Select / Place","تحديد / وضع"
+"ui.inputBinding.farmingPlantSeed","Plant Seed","زراعة البذرة"
+"ui.common.runeArchetypeAoe","AoE","منطقة تأثير"
+"ui.settings.controls.glyphModeSteamDeck","Steam Deck","Steam Deck"
+"ui.common.runeArchetypeTeleport","Teleport","انتقال آني"
+"ui.settings.controls.mixedInputModeName","Mixed Mode Input","الإدخال المختلط"
+"ui.inputBinding.openSettings","Open Settings","فتح الإعدادات"
+"ui.inputBinding.descriptions.interact","Talk to NPCs, pick up items, open chests, and use interactables.","التحدث إلى الشخصيات، والتقاط العناصر، وفتح الصناديق، واستخدام العناصر التفاعلية."
 "ui.inputBinding.interact","Interact","تفاعل"
 "ui.tutorials.shipTutorial.backstab.description","Sometimes you can use the element of surprise on enemies.
 
@@ -2915,406 +2923,439 @@ Approach enemies <color=#F2E6BD>from behind</color> to reveal a [IconSkull], the
 اقترب من الأعداء <color=#F2E6BD>من الخلف</color> لإظهار [IconSkull]، ثم <color=#F2E6BD>اضغط على</color> [attack] لتنفيذ <color=#F2E6BD>طعنة من الخلف</color>.
 
 [sneak] <color=#F2E6BD>تسلل</color> لتقليل فرصة اكتشافك."
-"ui.inputBinding.descriptions.uiAction1","Context-sensitive menu action shown in the footer guide.",
-"ui.common.exit","Exit",
-"ui.inputBinding.farmingApplyFertilizer","Apply Fertilizer",
-"ui.inputBinding.descriptions.rune2","Cast the Rune assigned to slot 2.",
-"ui.inputBinding.descriptions.moveLeft","Move your character to the left.",
-"ui.inputBinding.descriptions.parkour","Climb ledges, leap gaps, or drop down from edges.",
-"ui.inputBinding.descriptions.reelInFish","Reel in your line while fishing.",
-"ui.inputBinding.farmingUseTool","Use Farm Tool",
-"ui.inputBinding.farmingCycleToolWidth","Cycle Farm Tool Width",
-"ui.inputBinding.descriptions.navigateDown","Move menu selection downward.",
+"ui.inputBinding.descriptions.uiAction1","Context-sensitive menu action shown in the footer guide.","إجراء قائمة حسب السياق يظهر في دليل التذييل."
+"ui.common.exit","Exit","خروج"
+"ui.inputBinding.farmingApplyFertilizer","Apply Fertilizer","وضع السماد"
+"ui.inputBinding.descriptions.rune2","Cast the Rune assigned to slot 2.","إلقاء الرون المعيّن في الخانة 2."
+"ui.inputBinding.descriptions.moveLeft","Move your character to the left.","تحريك شخصيتك إلى اليسار."
+"ui.inputBinding.descriptions.parkour","Climb ledges, leap gaps, or drop down from edges.","تسلق الحواف، والقفز فوق الفجوات، أو النزول من الحواف."
+"ui.inputBinding.descriptions.reelInFish","Reel in your line while fishing.","سحب خيطك أثناء الصيد."
+"ui.inputBinding.farmingUseTool","Use Farm Tool","استخدام أداة الزراعة"
+"ui.inputBinding.farmingCycleToolWidth","Cycle Farm Tool Width","تبديل عرض أداة الزراعة"
+"ui.inputBinding.descriptions.navigateDown","Move menu selection downward.","تحريك التحديد في القائمة إلى الأسفل."
 "ui.tutorials.items.quickItemToggling.title","Quick Item Selection","تحديد العنصر السريع"
-"ui.inputBinding.descriptions.equipSelected","Equip or assign the highlighted item from a selection wheel.",
-"ui.inputBinding.descriptions.housingBuildMode","Enter or exit Housing Build Mode.",
-"ui.settings.controls.onScreenKeyboardName","On Screen Keyboard",
+"ui.inputBinding.descriptions.equipSelected","Equip or assign the highlighted item from a selection wheel.","تجهيز العنصر المحدد أو تعيينه من عجلة اختيار."
+"ui.inputBinding.descriptions.housingBuildMode","Enter or exit Housing Build Mode.","الدخول إلى وضع بناء السكن أو الخروج منه."
+"ui.settings.controls.onScreenKeyboardName","On Screen Keyboard","لوحة المفاتيح على الشاشة"
 "ui.inputBinding.categories.housing","Housing","الإسكان"
-"ui.inputBinding.descriptions.rune5","Cast the Rune assigned to slot 5.",
-"ui.inputBinding.housingBuildRotateCounterClockwise","Rotate Counterclockwise",
-"ui.inputBinding.descriptions.openCompendium","Open directly to the Compendium.",
-"ui.deathScreen.timePlayedMinutes","{0} min",
-"ui.inputBinding.descriptions.moveUp","Move your character upward.",
-"ui.inventory.exaltedEmptyGemSlot","Exalted Empty Gem Slot ({0})",
-"ui.inputBinding.descriptions.navigateLeft","Move menu selection to the left.",
+"ui.inputBinding.descriptions.rune5","Cast the Rune assigned to slot 5.","إلقاء الرون المعيّن في الخانة 5."
+"ui.inputBinding.housingBuildRotateCounterClockwise","Rotate Counterclockwise","التدوير عكس اتجاه عقارب الساعة"
+"ui.inputBinding.descriptions.openCompendium","Open directly to the Compendium.","الانتقال مباشرة إلى الموسوعة."
+"ui.deathScreen.timePlayedMinutes","{0} min","{0} دقيقة"
+"ui.inputBinding.descriptions.moveUp","Move your character upward.","تحريك شخصيتك إلى الأعلى."
+"ui.inventory.exaltedEmptyGemSlot","Exalted Empty Gem Slot ({0})","خانة جوهرة فارغة مُمجدة ({0})"
+"ui.inputBinding.descriptions.navigateLeft","Move menu selection to the left.","تحريك التحديد في القائمة إلى اليسار."
 "ui.settings.graphics.advancedLighting","Lighting","الإضاءة"
-"ui.inputBinding.descriptions.moveDown","Move your character downward.",
-"ui.inputBinding.descriptions.pickUpOrRemoveHousingItem","Pick up or remove a placed housing item.",
+"ui.inputBinding.descriptions.moveDown","Move your character downward.","تحريك شخصيتك إلى الأسفل."
+"ui.inputBinding.descriptions.pickUpOrRemoveHousingItem","Pick up or remove a placed housing item.","التقاط عنصر سكن موضوع أو إزالته."
 "ui.settings.graphics.advancedEnvironment","Environment","البيئة"
-"ui.settings.graphics.advancedSettingsDescription","Adjust lighting, shadows and effects individually. Select Custom in Quality Presets to unlock these settings.",
-"ui.tutorials.items.foodToggling.description","Eat food or change your <color=#F2E6BD>default</color> food from the selector.",
-"ui.common.runeArchetypeSuper","Super",
-"ui.inputBinding.descriptions.openChat","Open the multiplayer chat input.",
-"ui.inputBinding.openQuickMenu","Open Quick Menu",
-"ui.inputBinding.descriptions.selectGesture","Open the gesture wheel to choose an emote.",
-"ui.settings.graphics.advancedShadows","Shadows",
-"ui.tutorials.stealth.title","Stealth",
-"ui.inputBinding.descriptions.farmingCycleTool","Switch to the next farming tool.",
-"ui.settings.controls.glyphModeName","Glyph Mode",
-"ui.inputBinding.selectGesture","Select Gesture",
-"ui.statusEffects.remainingTime","Remaining: {0}s",
-"ui.inputBinding.descriptions.housingBuildRotateCounterClockwise","Rotate the selected housing item counterclockwise.",
-"ui.inputBinding.openInventory","Open Inventory",
-"ui.inputBinding.openRealmScreen","Open Realm Screen",
-"ui.settings.graphics.qualityPreset.veryLow","Best Performance",
-"ui.inputBinding.descriptions.previousTab","Switch to the previous sub-tab within a screen.",
+"ui.settings.graphics.advancedSettingsDescription","Adjust lighting, shadows and effects individually. Select Custom in Quality Presets to unlock these settings.","اضبط الإضاءة والظلال والمؤثرات كلاً على حدة. اختر ""مخصص"" في إعدادات الجودة المسبقة لفتح هذه الإعدادات."
+"ui.tutorials.items.foodToggling.description","Eat food or change your <color=#F2E6BD>default</color> food from the selector.","تناول الطعام أو غيّر طعامك <color=#F2E6BD>الافتراضي</color> من قائمة الاختيار."
+"ui.common.runeArchetypeSuper","Super","خارق"
+"ui.inputBinding.descriptions.openChat","Open the multiplayer chat input.","فتح خانة الدردشة الجماعية."
+"ui.inputBinding.openQuickMenu","Open Quick Menu","فتح القائمة السريعة"
+"ui.inputBinding.descriptions.selectGesture","Open the gesture wheel to choose an emote.","فتح عجلة الإيماءات لاختيار إيماءة."
+"ui.settings.graphics.advancedShadows","Shadows","الظلال"
+"ui.tutorials.stealth.title","Stealth","التخفي"
+"ui.inputBinding.descriptions.farmingCycleTool","Switch to the next farming tool.","التبديل إلى أداة الزراعة التالية."
+"ui.settings.controls.glyphModeName","Glyph Mode","وضع رموز الأزرار"
+"ui.inputBinding.selectGesture","Select Gesture","اختيار إيماءة"
+"ui.statusEffects.remainingTime","Remaining: {0}s","المتبقي: {0} ث"
+"ui.inputBinding.descriptions.housingBuildRotateCounterClockwise","Rotate the selected housing item counterclockwise.","تدوير عنصر السكن المحدد عكس اتجاه عقارب الساعة."
+"ui.inputBinding.openInventory","Open Inventory","فتح المخزون"
+"ui.inputBinding.openRealmScreen","Open Realm Screen","فتح شاشة العالم"
+"ui.settings.graphics.qualityPreset.veryLow","Best Performance","أفضل أداء"
+"ui.inputBinding.descriptions.previousTab","Switch to the previous sub-tab within a screen.","الانتقال إلى التبويب الفرعي السابق داخل الشاشة."
 "ui.inputBinding.cycleMainhandItem","Cycle Mainhand Item","تبديل عنصر اليد الرئيسية"
-"ui.settings.gameplay.showPlayerStatsWheelDisplayName","Show Player Stats Wheel",
-"ui.inputBinding.rune1","Use Rune 1",
-"ui.common.runeArchetypeEvasion","Evasion",
-"ui.inputBinding.descriptions.uiAction3","Context-sensitive menu action shown in the footer guide.",
-"ui.inputBinding.descriptions.openRealmScreen","Open directly to the Realm screen.",
-"ui.settings.graphics.advancedGeometry","Model Detail",
-"ui.inputBinding.farmingCycleCure","Cycle Plague Cure",
-"ui.settings.controls.conflictDuplicateBinding","Conflicts with {0}",
-"ui.tutorials.systems.classScreen.title2","Traits",
-"ui.inputBinding.descriptions.lockTarget","Lock or release camera focus on a nearby enemy.",
-"ui.inputBinding.pickUpOrRemoveHousingItem","Pick up/remove Housing Item",
-"ui.inventory.potentialPoints","Potential Points: {0}",
-"ui.inputBinding.descriptions.parry","Time a deflect to stagger an attacking enemy.",
-"ui.inputBinding.descriptions.interrupt","Cancel your current action, interaction, or item placement.",
-"ui.inputBinding.uiAction2","UI Action 2",
-"ui.inputBinding.farmingCycleTool","Cycle Farm Tool",
-"ui.settings.controls.allowMoveToPointerDuringMovementKeysDescription","Allows moving toward the mouse pointer to remain active whilst using directional movement keys.",
-"ui.inputBinding.housingBuildFloorUp","Floor Up",
-"ui.inputBinding.descriptions.rune3","Cast the Rune assigned to slot 3.",
-"ui.inputBinding.descriptions.farmingUseTool","Use your currently selected farming tool on a plot.",
-"ui.settings.controls.mixedInputModeDescription","Controls whether simultaneous keyboard/mouse and gamepad inputs are allowed.",
-"ui.inputBinding.descriptions.housingBuildRotateClockwise","Rotate the selected housing item clockwise.",
-"ui.inputBinding.rune6","Use Rune 6",
-"ui.inputBinding.descriptions.moveRight","Move your character to the right.",
+"ui.settings.gameplay.showPlayerStatsWheelDisplayName","Show Player Stats Wheel","إظهار عجلة إحصائيات اللاعب"
+"ui.inputBinding.rune1","Use Rune 1","استخدام الرون 1"
+"ui.common.runeArchetypeEvasion","Evasion","مراوغة"
+"ui.inputBinding.descriptions.uiAction3","Context-sensitive menu action shown in the footer guide.","إجراء قائمة حسب السياق يظهر في دليل التذييل."
+"ui.inputBinding.descriptions.openRealmScreen","Open directly to the Realm screen.","الانتقال مباشرة إلى شاشة العالم."
+"ui.settings.graphics.advancedGeometry","Model Detail","تفاصيل النماذج"
+"ui.inputBinding.farmingCycleCure","Cycle Plague Cure","تبديل علاج الوباء"
+"ui.settings.controls.conflictDuplicateBinding","Conflicts with {0}","يتعارض مع {0}"
+"ui.tutorials.systems.classScreen.title2","Traits","السمات"
+"ui.inputBinding.descriptions.lockTarget","Lock or release camera focus on a nearby enemy.","تثبيت تركيز الكاميرا على عدو قريب أو إلغاؤه."
+"ui.inputBinding.pickUpOrRemoveHousingItem","Pick up/remove Housing Item","التقاط/إزالة عنصر السكن"
+"ui.inventory.potentialPoints","Potential Points: {0}","نقاط الإمكانات: {0}"
+"ui.inputBinding.descriptions.parry","Time a deflect to stagger an attacking enemy.","توقيت الصد لإصابة العدو المهاجم بالترنح."
+"ui.inputBinding.descriptions.interrupt","Cancel your current action, interaction, or item placement.","إلغاء الإجراء أو التفاعل أو وضع العنصر الحالي."
+"ui.inputBinding.uiAction2","UI Action 2","إجراء الواجهة 2"
+"ui.inputBinding.farmingCycleTool","Cycle Farm Tool","تبديل أداة الزراعة"
+"ui.settings.controls.allowMoveToPointerDuringMovementKeysDescription","Allows moving toward the mouse pointer to remain active whilst using directional movement keys.","يُبقي التحرك نحو مؤشر الفأرة نشطاً أثناء استخدام مفاتيح الحركة الاتجاهية."
+"ui.inputBinding.housingBuildFloorUp","Floor Up","الطابق الأعلى"
+"ui.inputBinding.descriptions.rune3","Cast the Rune assigned to slot 3.","إلقاء الرون المعيّن في الخانة 3."
+"ui.inputBinding.descriptions.farmingUseTool","Use your currently selected farming tool on a plot.","استخدام أداة الزراعة المحددة حالياً على قطعة أرض."
+"ui.settings.controls.mixedInputModeDescription","Controls whether simultaneous keyboard/mouse and gamepad inputs are allowed.","يتحكم في السماح باستخدام لوحة المفاتيح والفأرة ووحدة التحكم في آن واحد."
+"ui.inputBinding.descriptions.housingBuildRotateClockwise","Rotate the selected housing item clockwise.","تدوير عنصر السكن المحدد باتجاه عقارب الساعة."
+"ui.inputBinding.rune6","Use Rune 6","استخدام الرون 6"
+"ui.inputBinding.descriptions.moveRight","Move your character to the right.","تحريك شخصيتك إلى اليمين."
 "ui.inputBinding.confirm","Confirm","تأكيد"
-"ui.statusEffects.historyTitle","Effects History",
-"ui.inputBinding.descriptions.cancel","Go back or close the current menu prompt.",
-"ui.settings.controls.conflictAmbiguousTapHold","Ambiguous tap/hold binding with {0}",
-"ui.inputBinding.descriptions.cycleMainhandItem","Switch between equipped mainhand weapons.",
+"ui.statusEffects.historyTitle","Effects History","سجل التأثيرات"
+"ui.inputBinding.descriptions.cancel","Go back or close the current menu prompt.","الرجوع أو إغلاق نافذة القائمة الحالية."
+"ui.settings.controls.conflictAmbiguousTapHold","Ambiguous tap/hold binding with {0}","تعيين نقر/استمرار ملتبس مع {0}"
+"ui.inputBinding.descriptions.cycleMainhandItem","Switch between equipped mainhand weapons.","التبديل بين أسلحة اليد الرئيسية المجهزة."
 "ui.common.runeArchetypeUtility","Utility","المساعدة"
-"ui.inputBinding.navigateLeft","Navigate Left",
-"ui.inputBinding.housingBuildFloorDown","Floor Down",
-"ui.settings.controls.conflictDuplicateInRow","Duplicate input in the same action",
-"ui.settings.graphics.advancedReflections","Reflections",
+"ui.inputBinding.navigateLeft","Navigate Left","التنقل لليسار"
+"ui.inputBinding.housingBuildFloorDown","Floor Down","الطابق الأدنى"
+"ui.settings.controls.conflictDuplicateInRow","Duplicate input in the same action","إدخال مكرر في الإجراء نفسه"
+"ui.settings.graphics.advancedReflections","Reflections","الانعكاسات"
 "ui.inputBinding.attack","Attack","هجوم"
 "ui.tutorials.systems.classScreen.description1","Your current Class is highlighted and selecting it will enter its Class Screen.
 
-The current amount of Insight for that class is also included under the Class Icon.",
-"ui.classScreen.classWeapons","{0} Weapons",
+The current amount of Insight for that class is also included under the Class Icon.","فئتك الحالية مميزة، واختيارها يدخلك إلى شاشة تلك الفئة.
+
+كما تظهر كمية البصيرة الحالية لتلك الفئة أسفل أيقونة الفئة."
+"ui.classScreen.classWeapons","{0} Weapons","أسلحة {0}"
 "ui.tutorials.items.quickItemToggling.description","You can swap the <color=#F2E6BD>selected</color> quick item.","يمكنك تبديل العنصر السريع <color=#F2E6BD>المحدد</color>."
-"ui.inputBinding.lockTarget","Lock Target",
-"ui.inputBinding.descriptions.selectFood","Open the food wheel to switch your active food item.",
+"ui.inputBinding.lockTarget","Lock Target","تثبيت الهدف"
+"ui.inputBinding.descriptions.selectFood","Open the food wheel to switch your active food item.","فتح عجلة الطعام لتبديل عنصر الطعام النشط."
 "ui.inputBinding.useQuickItem","Use Quick Item","استخدام عنصر سريع"
-"ui.inputBinding.descriptions.toggleSneaking","Toggle stealth movement to reduce noise and avoid detection.",
-"ui.hints.tutorial.shipTutorial.tutorialAlliesAndEnemies.title","Allies and Enemies",
-"ui.tutorials.systems.classScreen.description2","Traits are mechanical augments that allow you to customize your playstyle.",
-"ui.tutorials.bombAim.description","While holding a bomb, press and hold [attack] to show a precise travel trajectory and aim it. Release [attack] to throw.",
-"ui.inputBinding.descriptions.navigateRight","Move menu selection to the right.",
-"ui.tutorials.luring.description","Press [!sHighlight][action_sidle][/s] against a wall to sidle, then knock against the wall with [attack] to make a noise and lure enemies toward you.",
-"ui.settings.controls.conflictChordAsTerminator","Chord button conflicts with {0}",
-"ui.inputBinding.descriptions.housingBuildPan","Pan the camera while in Housing Build Mode.",
+"ui.inputBinding.descriptions.toggleSneaking","Toggle stealth movement to reduce noise and avoid detection.","تبديل الحركة المتخفية لتقليل الضجيج وتجنب الاكتشاف."
+"ui.hints.tutorial.shipTutorial.tutorialAlliesAndEnemies.title","Allies and Enemies","الحلفاء والأعداء"
+"ui.tutorials.systems.classScreen.description2","Traits are mechanical augments that allow you to customize your playstyle.","السمات تحسينات آلية تتيح لك تخصيص أسلوب لعبك."
+"ui.tutorials.bombAim.description","While holding a bomb, press and hold [attack] to show a precise travel trajectory and aim it. Release [attack] to throw.","أثناء حمل قنبلة، اضغط مع الاستمرار على [attack] لإظهار مسار طيرانها بدقة وتصويبها. أفلت [attack] للرمي."
+"ui.inputBinding.descriptions.navigateRight","Move menu selection to the right.","تحريك التحديد في القائمة إلى اليمين."
+"ui.tutorials.luring.description","Press [!sHighlight][action_sidle][/s] against a wall to sidle, then knock against the wall with [attack] to make a noise and lure enemies toward you.","اضغط على [!sHighlight][action_sidle][/s] مقابل جدار للمحاذاة، ثم اطرق الجدار بـ [attack] لإحداث صوت واستدراج الأعداء نحوك."
+"ui.settings.controls.conflictChordAsTerminator","Chord button conflicts with {0}","زر التركيب يتعارض مع {0}"
+"ui.inputBinding.descriptions.housingBuildPan","Pan the camera while in Housing Build Mode.","تحريك الكاميرا أفقياً في وضع بناء السكن."
 "ui.inputBinding.selectFood","Select Food","اختيار الطعام"
-"ui.settings.graphics.advancedTextures","Textures",
-"ui.inputBinding.descriptions.farmingHarvestOrCure","Harvest a grown crop or cure a blighted crop.",
+"ui.settings.graphics.advancedTextures","Textures","الخامات"
+"ui.inputBinding.descriptions.farmingHarvestOrCure","Harvest a grown crop or cure a blighted crop.","حصاد محصول ناضج أو علاج محصول مصاب بالآفة."
 "ui.tutorials.items.quickItemToggling.controls1.action","Open Selector","فتح قائمة الاختيار"
-"ui.inputBinding.descriptions.nextTab","Switch to the next sub-tab within a screen.",
+"ui.inputBinding.descriptions.nextTab","Switch to the next sub-tab within a screen.","الانتقال إلى التبويب الفرعي التالي داخل الشاشة."
 "ui.tutorials.shipTutorial.backstab.title","Backstab","الطعن من الخلف"
 "ui.inputBinding.selectQuickItem","Select Quick Item","اختيار عنصر سريع"
 "ui.tutorials.systems.classScreen.description4","Weapons come with Runes already equipped. Discover new runes by finding weapons that have them.
 
-Unlocking a Rune by spending Insight makes it available to equip on other compatible weapons.",
+Unlocking a Rune by spending Insight makes it available to equip on other compatible weapons.","تأتي الأسلحة مزودة برون مجهزة مسبقاً. اكتشف رون جديدة بالعثور على أسلحة تحملها.
+
+فتح الرون بإنفاق البصيرة يتيح تجهيزها على أسلحة أخرى متوافقة."
 "ui.common.default","Default","افتراضي"
-"ui.inputBinding.descriptions.nextMenu","Switch to the next main menu screen.",
-"ui.codex.tutorials.gameplay.movement.traversal.entry1title","Clambering",
-"ui.classes.traitRequiresQuest","Requires {0}",
+"ui.inputBinding.descriptions.nextMenu","Switch to the next main menu screen.","الانتقال إلى شاشة القائمة الرئيسية التالية."
+"ui.codex.tutorials.gameplay.movement.traversal.entry1title","Clambering","التسلق"
+"ui.classes.traitRequiresQuest","Requires {0}","يتطلب {0}"
 "ui.settings.graphics.frameGenerationDescription","Generate extra frames between rendered frames for smoother motion. With FSR upscaling, AMD FSR Frame Generation is used. Otherwise NVIDIA DLSS Frame Generation is used on supported GeForce RTX GPUs.
 
-Works best when the game already runs at 60 FPS or more.",
-"ui.inputBinding.descriptions.selectQuickItem","Open the quick-item wheel to switch your active item.",
-"ui.inputBinding.descriptions.run","Sprint faster at the cost of stamina.",
-"ui.common.runeArchetypeExploit","Exploit",
-"ui.inputBinding.descriptions.toggleSnapping","Toggle grid and surface snapping while placing housing items.",
-"ui.inputBinding.descriptions.openClassScreen","Open directly to the Class screen.",
-"ui.classScreen.maxed","Maxed",
-"ui.settings.controls.glyphModeDescription","Choose which input device button prompts are displayed.",
-"ui.inputBinding.navigateRight","Navigate Right",
-"ui.inputBinding.reelInFish","Reel in Fish",
-"ui.tutorials.items.foodToggling.controls3.binding","[assign_item_from_wheel]",
-"ui.inputBinding.descriptions.consumeFood","Eat your currently selected food item to restore health.",
-"ui.tutorials.items.foodToggling.controls1.binding","[heal] <color=#F2E6BD>(Hold)</color>",
-"ui.inputBinding.descriptions.uiAction4","Context-sensitive menu action shown in the footer guide.",
-"ui.statusEffects.emptyStatusDescription","No active effect in this slot.",
-"ui.statusEffects.historyDescription","Shows the last 30 applied effects.",
-"ui.tutorials.items.foodToggling.controls2.action","Flick to Use",
-"ui.inputBinding.openChat","Open Chat",
-"ui.common.runeArchetypeKnockdown","Knockdown",
-"ui.inputBinding.descriptions.confirm","Select or accept the highlighted menu option.",
-"ui.settings.display.uiScreenMargin","UI Screen Margin",
-"ui.common.runeArchetypeRanged","Ranged",
-"ui.inputBinding.housingBuildRemove","Remove Item",
-"ui.inputBinding.openActivities","Open Activities",
+Works best when the game already runs at 60 FPS or more.","يولّد إطارات إضافية بين الإطارات المعروضة لحركة أكثر سلاسة. مع تقنية FSR للتكبير، يُستخدم AMD FSR Frame Generation، وإلا فيُستخدم NVIDIA DLSS Frame Generation على وحدات GeForce RTX المدعومة.
+
+يعمل بأفضل شكل حين تعمل اللعبة أصلاً بمعدل 60 إطاراً في الثانية أو أكثر."
+"ui.inputBinding.descriptions.selectQuickItem","Open the quick-item wheel to switch your active item.","فتح عجلة العناصر السريعة لتبديل العنصر النشط."
+"ui.inputBinding.descriptions.run","Sprint faster at the cost of stamina.","الركض بسرعة أكبر على حساب التحمل."
+"ui.common.runeArchetypeExploit","Exploit","استغلال"
+"ui.inputBinding.descriptions.toggleSnapping","Toggle grid and surface snapping while placing housing items.","تبديل المحاذاة التلقائية للشبكة والأسطح أثناء وضع عناصر السكن."
+"ui.inputBinding.descriptions.openClassScreen","Open directly to the Class screen.","الانتقال مباشرة إلى شاشة الفئة."
+"ui.classScreen.maxed","Maxed","بلغ الحد الأقصى"
+"ui.settings.controls.glyphModeDescription","Choose which input device button prompts are displayed.","اختر الجهاز الذي تُعرض رموز أزراره في التلميحات."
+"ui.inputBinding.navigateRight","Navigate Right","التنقل لليمين"
+"ui.inputBinding.reelInFish","Reel in Fish","سحب السمكة"
+"ui.tutorials.items.foodToggling.controls3.binding","[assign_item_from_wheel]","[assign_item_from_wheel]"
+"ui.inputBinding.descriptions.consumeFood","Eat your currently selected food item to restore health.","أكل عنصر الطعام المحدد حالياً لاستعادة الصحة."
+"ui.tutorials.items.foodToggling.controls1.binding","[heal] <color=#F2E6BD>(Hold)</color>","[heal] <color=#F2E6BD>(استمرار)</color>"
+"ui.inputBinding.descriptions.uiAction4","Context-sensitive menu action shown in the footer guide.","إجراء قائمة حسب السياق يظهر في دليل التذييل."
+"ui.statusEffects.emptyStatusDescription","No active effect in this slot.","لا يوجد تأثير نشط في هذه الخانة."
+"ui.statusEffects.historyDescription","Shows the last 30 applied effects.","يعرض آخر 30 تأثيراً مطبقاً."
+"ui.tutorials.items.foodToggling.controls2.action","Flick to Use","حرّك للاستخدام"
+"ui.inputBinding.openChat","Open Chat","فتح الدردشة"
+"ui.common.runeArchetypeKnockdown","Knockdown","إسقاط"
+"ui.inputBinding.descriptions.confirm","Select or accept the highlighted menu option.","تحديد خيار القائمة المحدد أو قبوله."
+"ui.settings.display.uiScreenMargin","UI Screen Margin","هامش شاشة الواجهة"
+"ui.common.runeArchetypeRanged","Ranged","بعيد المدى"
+"ui.inputBinding.housingBuildRemove","Remove Item","إزالة العنصر"
+"ui.inputBinding.openActivities","Open Activities","فتح الأنشطة"
 "ui.inputBinding.parry","Parry","صد متقن"
-"ui.inputBinding.descriptions.openMenu","Open or close the full player menu.",
-"ui.settings.graphics.reflexBoost","Reflex Boost",
-"ui.settings.display.uiScreenMarginDescription","Adds a margin around the edges of the screen so the HUD stays clear of the display's borders.",
-"ui.inputBinding.moveRight","Move Right",
-"ui.inputBinding.uiAction3","UI Action 3",
-"ui.inputBinding.previousTab","Previous Tab",
-"ui.inputBinding.descriptions.farmingApplyFertilizer","Apply the selected fertilizer to a farm tile.",
+"ui.inputBinding.descriptions.openMenu","Open or close the full player menu.","فتح قائمة اللاعب الكاملة أو إغلاقها."
+"ui.settings.graphics.reflexBoost","Reflex Boost","Reflex Boost"
+"ui.settings.display.uiScreenMarginDescription","Adds a margin around the edges of the screen so the HUD stays clear of the display's borders.","يضيف هامشاً حول حواف الشاشة لإبقاء واجهة اللعب بعيدة عن أطراف الشاشة."
+"ui.inputBinding.moveRight","Move Right","التحرك لليمين"
+"ui.inputBinding.uiAction3","UI Action 3","إجراء الواجهة 3"
+"ui.inputBinding.previousTab","Previous Tab","التبويب السابق"
+"ui.inputBinding.descriptions.farmingApplyFertilizer","Apply the selected fertilizer to a farm tile.","وضع السماد المحدد على مربع زراعي."
 "ui.settings.controls.mixedInputModeAutomatic","Automatic","تلقائي"
-"ui.hints.sideNotifications.shipTutorial.sprintattack.title","Sprint Attack",
-"ui.inputBinding.descriptions.farmingPlantSeed","Plant the selected seed on a tilled farm tile.",
-"ui.inputBinding.descriptions.openQuickMenu","Open or close the quick menu.",
-"ui.common.runeArchetypeDebuff","Debuff",
-"ui.inputBinding.descriptions.dodge","Evade incoming attacks with a quick roll or dash.",
-"ui.inputBinding.nextTab","Next Tab",
-"ui.inputBinding.descriptions.farmingCycleToolWidth","Change the tile width affected by your farming tool.",
-"ui.settings.graphics.advancedSmallObjectDetail","Small Object Detail",
-"ui.inputBinding.descriptions.housingBuildSelect","Select a housing item or place the active item.",
-"ui.inputBinding.descriptions.offhandAction","Perform your offhand action, such as blocking with a shield.",
-"ui.statusEffects.emptyStatusTitle","Empty status slot",
+"ui.hints.sideNotifications.shipTutorial.sprintattack.title","Sprint Attack","هجوم الركض"
+"ui.inputBinding.descriptions.farmingPlantSeed","Plant the selected seed on a tilled farm tile.","زراعة البذرة المحددة في مربع زراعي محروث."
+"ui.inputBinding.descriptions.openQuickMenu","Open or close the quick menu.","فتح القائمة السريعة أو إغلاقها."
+"ui.common.runeArchetypeDebuff","Debuff","إضعاف"
+"ui.inputBinding.descriptions.dodge","Evade incoming attacks with a quick roll or dash.","تفادي الهجمات القادمة بتدحرج أو اندفاع سريع."
+"ui.inputBinding.nextTab","Next Tab","التبويب التالي"
+"ui.inputBinding.descriptions.farmingCycleToolWidth","Change the tile width affected by your farming tool.","تغيير عرض المربعات التي تؤثر فيها أداة الزراعة."
+"ui.settings.graphics.advancedSmallObjectDetail","Small Object Detail","تفاصيل الأجسام الصغيرة"
+"ui.inputBinding.descriptions.housingBuildSelect","Select a housing item or place the active item.","تحديد عنصر سكن أو وضع العنصر النشط."
+"ui.inputBinding.descriptions.offhandAction","Perform your offhand action, such as blocking with a shield.","تنفيذ إجراء اليد الثانوية، مثل الصد بالترس."
+"ui.statusEffects.emptyStatusTitle","Empty status slot","خانة حالة فارغة"
 "ui.inputBinding.categories.userInterface","User Interface","واجهة المستخدم"
-"ui.settings.graphics.frameGenerationMultiplier","Frame Generation Multiplier",
-"ui.tutorials.items.foodToggling.controls2.bindingalt","<color=#F2E6BD>Mouse</color>",
-"ui.inputBinding.rune4","Use Rune 4",
-"ui.inputBinding.descriptions.openMap","Open directly to the world Map.",
-"ui.common.runeArchetypeAura","Aura",
-"ui.tutorials.items.foodToggling.controls2.binding","<color=#F2E6BD>Right Stick</color>",
-"ui.tutorials.items.foodToggling.controls3.action","Set Default",
+"ui.settings.graphics.frameGenerationMultiplier","Frame Generation Multiplier","مضاعف توليد الإطارات"
+"ui.tutorials.items.foodToggling.controls2.bindingalt","<color=#F2E6BD>Mouse</color>","<color=#F2E6BD>الفأرة</color>"
+"ui.inputBinding.rune4","Use Rune 4","استخدام الرون 4"
+"ui.inputBinding.descriptions.openMap","Open directly to the world Map.","الانتقال مباشرة إلى خريطة العالم."
+"ui.common.runeArchetypeAura","Aura","هالة"
+"ui.tutorials.items.foodToggling.controls2.binding","<color=#F2E6BD>Right Stick</color>","<color=#F2E6BD>العصا اليمنى</color>"
+"ui.tutorials.items.foodToggling.controls3.action","Set Default","تعيين كافتراضي"
 "ui.tutorials.shipTutorial.backstab.controls1.action","Backstab Attack","طعنة من الخلف"
-"ui.inputBinding.categories.farming","Farming",
-"ui.inputBinding.openMap","Open Map",
-"ui.inputBinding.descriptions.navigateUp","Move menu selection upward.",
-"ui.statusEffects.emptyHistoryDescription","No recent effects.",
-"ui.inputBinding.descriptions.openStatusScreen","Open directly to your character Status screen.",
-"ui.inputBinding.farmingHarvestOrCure","Harvest / Cure Crop",
+"ui.inputBinding.categories.farming","Farming","الزراعة"
+"ui.inputBinding.openMap","Open Map","فتح الخريطة"
+"ui.inputBinding.descriptions.navigateUp","Move menu selection upward.","تحريك التحديد في القائمة إلى الأعلى."
+"ui.statusEffects.emptyHistoryDescription","No recent effects.","لا توجد تأثيرات حديثة."
+"ui.inputBinding.descriptions.openStatusScreen","Open directly to your character Status screen.","الانتقال مباشرة إلى شاشة حالة شخصيتك."
+"ui.inputBinding.farmingHarvestOrCure","Harvest / Cure Crop","حصاد / علاج المحصول"
 "ui.tutorials.shipTutorial.backstab.controls1.binding","[IconSkull] + [attack]","[IconSkull] + [attack]"
 "ui.tutorials.shipTutorial.food.controls1.binding","[heal]","[heal]"
-"ui.inputBinding.moveUp","Move Up",
-"ui.inputBinding.housingBuildPan","Pan Camera",
-"ui.classScreen.classArmors","{0} Armors",
-"ui.inputBinding.openCompendium","Open Compendium",
-"ui.settings.graphics.frameGeneration","Frame Generation",
-"ui.inputBinding.descriptions.housingBuildFloorUp","Move the Build Mode view up one floor.",
-"ui.inputBinding.nextMenu","Next Menu",
-"ui.inputBinding.moveToPointer","Move to pointer",
-"ui.inputBinding.openKnownScrolls","Open Known Scrolls",
-"ui.inputBinding.openMenu","Open Menu",
-"ui.inputBinding.parkour","Parkour",
-"ui.realmDiary.vendorUpgradeActivatedEvent","{0} upgraded by {1}",
-"ui.statusEffects.stacks","Stacks: {0}/{1}",
-"ui.common.runeArchetypeGapCloser","Gap Closer",
-"ui.inputBinding.descriptions.farmingRemoveOrUntill","Clear a crop or un-till the targeted farm tile.",
+"ui.inputBinding.moveUp","Move Up","التحرك للأعلى"
+"ui.inputBinding.housingBuildPan","Pan Camera","تحريك الكاميرا"
+"ui.classScreen.classArmors","{0} Armors","دروع {0}"
+"ui.inputBinding.openCompendium","Open Compendium","فتح الموسوعة"
+"ui.settings.graphics.frameGeneration","Frame Generation","توليد الإطارات"
+"ui.inputBinding.descriptions.housingBuildFloorUp","Move the Build Mode view up one floor.","رفع عرض وضع البناء طابقاً واحداً."
+"ui.inputBinding.nextMenu","Next Menu","القائمة التالية"
+"ui.inputBinding.moveToPointer","Move to pointer","التحرك نحو المؤشر"
+"ui.inputBinding.openKnownScrolls","Open Known Scrolls","فتح المخطوطات المعروفة"
+"ui.inputBinding.openMenu","Open Menu","فتح القائمة"
+"ui.inputBinding.parkour","Parkour","باركور"
+"ui.realmDiary.vendorUpgradeActivatedEvent","{0} upgraded by {1}","تمت ترقية {0} بواسطة {1}"
+"ui.statusEffects.stacks","Stacks: {0}/{1}","التكديسات: {0}/{1}"
+"ui.common.runeArchetypeGapCloser","Gap Closer","سد المسافة"
+"ui.inputBinding.descriptions.farmingRemoveOrUntill","Clear a crop or un-till the targeted farm tile.","إزالة محصول أو إلغاء حراثة المربع الزراعي المستهدف."
 "ui.inputBinding.run","Run","ركض"
-"ui.notifications.toasts.coreAvailable","Gained [!sAmberColor]{0}[/s] Cerim Core Point",
-"ui.deathScreen.timePlayedHoursMinutes","{0} hr {1} min",
-"ui.inputBinding.moveLeft","Move Left",
-"ui.inputBinding.descriptions.attack","Strike with your equipped mainhand weapon; hold for a charged attack.",
-"ui.settings.controls.onScreenKeyboardDescription","Behaviour of the on screen keyboard when inputting text.",
-"ui.inputBinding.uiAction4","UI Action 4",
-"ui.inputBinding.descriptions.farmingCycleCure","Switch to the next plague cure item.",
-"ui.tutorials.cores.title","Cerim Cores",
-"ui.tutorials.systems.classScreen.title3","Slotting the Trait",
-"ui.inputBinding.descriptions.rune4","Cast the Rune assigned to slot 4.",
-"ui.settings.graphics.advancedPostProcessing","Glow & Transparency",
-"ui.settings.graphics.advancedAmbientShading","Ambient Shading",
-"ui.classScreen.buyConfirmation","This unlock costs <color=#42A6D1>{0} Insight</color> <size=180%>[!iInsightIconBig]</size>. Continue?",
-"ui.settings.graphics.advancedEffects","Effects",
-"ui.settings.graphics.advancedWater","Water & Wet Surfaces",
-"ui.inputBinding.descriptions.housingBuildFloorDown","Move the Build Mode view down one floor.",
-"ui.common.runeArchetypeCombo","Combo",
-"ui.settings.graphics.advancedParticles","Particles",
-"ui.inputBinding.moveDown","Move Down",
-"ui.settings.graphics.advancedLightAndShadow","Light & Shadow",
-"ui.inputBinding.descriptions.lockHousingItemDirection","Lock the item's facing direction while moving it.",
+"ui.notifications.toasts.coreAvailable","Gained [!sAmberColor]{0}[/s] Cerim Core Point","اكتسبت [!sAmberColor]{0}[/s] نقطة نواة السيريم"
+"ui.deathScreen.timePlayedHoursMinutes","{0} hr {1} min","{0} ساعة {1} دقيقة"
+"ui.inputBinding.moveLeft","Move Left","التحرك لليسار"
+"ui.inputBinding.descriptions.attack","Strike with your equipped mainhand weapon; hold for a charged attack.","الضرب بسلاح اليد الرئيسية المجهز، واستمر بالضغط لهجوم مشحون."
+"ui.settings.controls.onScreenKeyboardDescription","Behaviour of the on screen keyboard when inputting text.","سلوك لوحة المفاتيح على الشاشة عند إدخال النص."
+"ui.inputBinding.uiAction4","UI Action 4","إجراء الواجهة 4"
+"ui.inputBinding.descriptions.farmingCycleCure","Switch to the next plague cure item.","التبديل إلى عنصر علاج الوباء التالي."
+"ui.tutorials.cores.title","Cerim Cores","نوى السيريم"
+"ui.tutorials.systems.classScreen.title3","Slotting the Trait","تركيب السمة"
+"ui.inputBinding.descriptions.rune4","Cast the Rune assigned to slot 4.","إلقاء الرون المعيّن في الخانة 4."
+"ui.settings.graphics.advancedPostProcessing","Glow & Transparency","التوهج والشفافية"
+"ui.settings.graphics.advancedAmbientShading","Ambient Shading","التظليل المحيطي"
+"ui.classScreen.buyConfirmation","This unlock costs <color=#42A6D1>{0} Insight</color> <size=180%>[!iInsightIconBig]</size>. Continue?","يكلّف هذا الفتح <color=#42A6D1>{0} من البصيرة</color> <size=180%>[!iInsightIconBig]</size>. المتابعة؟"
+"ui.settings.graphics.advancedEffects","Effects","المؤثرات"
+"ui.settings.graphics.advancedWater","Water & Wet Surfaces","الماء والأسطح المبللة"
+"ui.inputBinding.descriptions.housingBuildFloorDown","Move the Build Mode view down one floor.","خفض عرض وضع البناء طابقاً واحداً."
+"ui.common.runeArchetypeCombo","Combo","متتابع"
+"ui.settings.graphics.advancedParticles","Particles","الجسيمات"
+"ui.inputBinding.moveDown","Move Down","التحرك للأسفل"
+"ui.settings.graphics.advancedLightAndShadow","Light & Shadow","الضوء والظل"
+"ui.inputBinding.descriptions.lockHousingItemDirection","Lock the item's facing direction while moving it.","تثبيت اتجاه العنصر أثناء تحريكه."
 "ui.inputBinding.cancel","Cancel","إلغاء"
-"ui.inputBinding.consumeFood","Consume Food",
+"ui.inputBinding.consumeFood","Consume Food","تناول الطعام"
 "ui.tutorials.shipTutorial.backstab.controls2.action","Sneak","تسلل"
-"ui.inputBinding.rune3","Use Rune 3",
-"ui.inputBinding.navigateUp","Navigate Up",
-"ui.tutorials.bombAim.title","Bomb Aiming",
-"ui.common.runeArchetypeBlockBreaker","Block Breaker",
+"ui.inputBinding.rune3","Use Rune 3","استخدام الرون 3"
+"ui.inputBinding.navigateUp","Navigate Up","التنقل للأعلى"
+"ui.tutorials.bombAim.title","Bomb Aiming","تصويب القنابل"
+"ui.common.runeArchetypeBlockBreaker","Block Breaker","كاسر الصد"
 "ui.tutorials.classes.description","Every weapon you find or craft is tied to a <color=#F2E6BD>class</color>.
 
 Defeating enemies with your equipped weapon accumulates <color=#F2E6BD>Insight</color>, which can be spent to unlock available <color=#F2E6BD>Traits</color> and <color=#F2E6BD>Runes</color>.
 
-<color=#F2E6BD>Traits</color> are revealed as you level up and <color=#F2E6BD>Runes</color> are revealed as you discover weapons that contain them.",
-"ui.settings.controls.holdBindingDescription","Hold to perform action",
-"ui.inputBinding.descriptions.openInventory","Open directly to your Inventory screen.",
-"ui.settings.controls.mixedInputModeDisallow","Disallow",
+<color=#F2E6BD>Traits</color> are revealed as you level up and <color=#F2E6BD>Runes</color> are revealed as you discover weapons that contain them.","كل سلاح تعثر عليه أو تصنعه مرتبط بـ<color=#F2E6BD>فئة</color>.
+
+هزيمة الأعداء بسلاحك المجهز تجمع <color=#F2E6BD>البصيرة</color>، التي يمكن إنفاقها لفتح <color=#F2E6BD>السمات</color> و<color=#F2E6BD>الرون</color> المتاحة.
+
+تنكشف <color=#F2E6BD>السمات</color> كلما ارتقيت في المستوى، وتنكشف <color=#F2E6BD>الرون</color> كلما اكتشفت أسلحة تحملها."
+"ui.settings.controls.holdBindingDescription","Hold to perform action","استمر بالضغط لتنفيذ الإجراء"
+"ui.inputBinding.descriptions.openInventory","Open directly to your Inventory screen.","الانتقال مباشرة إلى شاشة المخزون."
+"ui.settings.controls.mixedInputModeDisallow","Disallow","عدم السماح"
 "ui.tutorials.items.foodToggling.title","Food Selection","تحديد الطعام"
-"ui.settings.graphics.frameGenerationMultiplierDescription","Choose how many frames are shown for each rendered frame. Higher values are offered only when your GPU supports them.",
-"ui.inputBinding.toggleSneaking","Toggle Sneaking",
-"ui.inputBinding.descriptions.openActivities","Open directly to your Quests and Activities screen.",
-"ui.languages.turkish","Türkçe (Turkish)",
-"ui.settings.controls.glyphModeSwitch","Nintendo Switch",
-"ui.settings.graphics.advancedSettings","Advanced Settings",
+"ui.settings.graphics.frameGenerationMultiplierDescription","Choose how many frames are shown for each rendered frame. Higher values are offered only when your GPU supports them.","اختر عدد الإطارات المعروضة لكل إطار مُعالَج. لا تُتاح القيم الأعلى إلا إذا كانت وحدة معالجة الرسومات لديك تدعمها."
+"ui.inputBinding.toggleSneaking","Toggle Sneaking","تبديل التسلل"
+"ui.inputBinding.descriptions.openActivities","Open directly to your Quests and Activities screen.","الانتقال مباشرة إلى شاشة المهام والأنشطة."
+"ui.languages.turkish","Türkçe (Turkish)","Türkçe (Turkish)"
+"ui.settings.controls.glyphModeSwitch","Nintendo Switch","Nintendo Switch"
+"ui.settings.graphics.advancedSettings","Advanced Settings","الإعدادات المتقدمة"
 "ui.inputBinding.categories.gameplay","Gameplay","أسلوب اللعب"
-"ui.settings.graphics.advancedSmokeAndFog","Smoke & Fog Effects",
-"ui.inputBinding.descriptions.rune1","Cast the Rune assigned to slot 1.",
+"ui.settings.graphics.advancedSmokeAndFog","Smoke & Fog Effects","مؤثرات الدخان والضباب"
+"ui.inputBinding.descriptions.rune1","Cast the Rune assigned to slot 1.","إلقاء الرون المعيّن في الخانة 1."
 "ui.inputBinding.dodge","Dodge","تفادٍ"
-"ui.common.runeArchetypeAreaDenial","Area Denial",
-"ui.inputBinding.toggleSnapping","Toggle Snapping",
-"ui.inputBinding.equipSelected","Equip Selected",
-"ui.common.runeArchetypeBuff","Buff",
-"ui.settings.controls.allowMoveToPointerDuringMovementKeysName","Allow Move to Pointer During Movement Keys",
-"ui.inputBinding.lockHousingItemDirection","Lock Housing Item direction",
+"ui.common.runeArchetypeAreaDenial","Area Denial","حظر المنطقة"
+"ui.inputBinding.toggleSnapping","Toggle Snapping","تبديل المحاذاة التلقائية"
+"ui.inputBinding.equipSelected","Equip Selected","تجهيز المحدد"
+"ui.common.runeArchetypeBuff","Buff","تعزيز"
+"ui.settings.controls.allowMoveToPointerDuringMovementKeysName","Allow Move to Pointer During Movement Keys","السماح بالتحرك نحو المؤشر أثناء استخدام مفاتيح الحركة"
+"ui.inputBinding.lockHousingItemDirection","Lock Housing Item direction","قفل اتجاه عنصر السكن"
 "ui.tutorials.stealth.description","Press [!sHighlight][action_sneak][/s] to <color=#F2E6BD>sneak</color> quietly. 
 
 While sneaking, an enemy's <color=#F2E6BD>field of view</color> becomes visible. 
 
-Your stealth will be broken if you run, make a noise, or get spotted by an enemy.",
-"ui.common.runeArchetypePowerStrike","Power Strike",
-"ui.inputBinding.descriptions.openSettings","Open directly to the Settings menu.",
-"ui.inputBinding.descriptions.useQuickItem","Use your currently selected quick-slot item.",
+Your stealth will be broken if you run, make a noise, or get spotted by an enemy.","اضغط على [!sHighlight][action_sneak][/s] <color=#F2E6BD>للتسلل</color> بهدوء. 
+
+أثناء التسلل، يصبح <color=#F2E6BD>مجال رؤية</color> العدو مرئياً. 
+
+سينكشف تخفيك إن ركضت أو أحدثت صوتاً أو رصدك أحد الأعداء."
+"ui.common.runeArchetypePowerStrike","Power Strike","ضربة قوية"
+"ui.inputBinding.descriptions.openSettings","Open directly to the Settings menu.","الانتقال مباشرة إلى قائمة الإعدادات."
+"ui.inputBinding.descriptions.useQuickItem","Use your currently selected quick-slot item.","استخدام عنصر الخانة السريعة المحدد حالياً."
 "ui.tutorials.classes.title","Classes","الفئات"
-"ui.inputBinding.descriptions.openKnownScrolls","Open directly to your Known Scrolls.",
-"ui.combo.milestone.15hits","15 HITS",
+"ui.inputBinding.descriptions.openKnownScrolls","Open directly to your Known Scrolls.","الانتقال مباشرة إلى المخطوطات المعروفة."
+"ui.combo.milestone.15hits","15 HITS","15 ضربة"
 "ui.tutorials.shipTutorial.food.description","You've obtained <color=#5B9968>Food</color>! Eating food typically restores [IconHealth], but some may provide <color=#F2E6BD>temporary buffs</color> instead.","لقد حصلت على <color=#5B9968>طعام</color>! تناول الطعام يستعيد عادةً [IconHealth]، ولكن بعض الأطعمة قد تمنح <color=#F2E6BD>تأثيرات إيجابية مؤقتة</color> بدلاً من ذلك."
-"ui.combo.proc.quad","QUAD PROC!",
-"ui.boardGames.chess.rematch","Rematch",
+"ui.combo.proc.quad","QUAD PROC!","تفعيل رباعي!"
+"ui.boardGames.chess.rematch","Rematch","مباراة جديدة"
 "ui.tutorials.cores.description","Every time you level up, gain a point. Spend points to obtain <color=#F2E6BD>Cerim Cores</color> to expand your strength.
 
-Cores can be assigned or swapped to any <color=#F2E6BD>Core slot</color>.",
-"ui.tutorials.notifications.systems.cannotChangeGearInCombat.description","You <color=#F2E6BD>cannot change gear</color> while in combat.",
-"ui.boardGames.chess.inCheckDetail","Your king is under attack.",
-"ui.boardGames.chess.opponentWantsRematch","{0} wants a rematch.",
-"ui.tutorials.horde.title","Horde Mode",
-"ui.boardGames.chess.acceptDraw","Accept the draw",
-"ui.boardGames.chess.promotionDetail","Choose a piece to promote to.",
-"ui.boardGames.chess.finishedDetail","Play again, or leave the table.",
-"ui.boardGames.chess.opponentToMove","{0} to move",
-"ui.boardGames.chess.computerThinking","The computer is thinking",
-"ui.boardGames.chess.confirmResign","Resign the game",
-"ui.combo.action.runeAttack","RUNE ATTACK",
-"ui.combo.rating.good","Good!",
-"ui.boardGames.chess.opponentLeft","{0} left the table",
-"ui.boardGames.chess.computer","Computer",
-"ui.boardGames.chess.waitingForRematch","Waiting for {0} to accept.",
+Cores can be assigned or swapped to any <color=#F2E6BD>Core slot</color>.","في كل مرة ترتقي فيها مستوى، تكتسب نقطة. أنفق النقاط للحصول على <color=#F2E6BD>نوى السيريم</color> لتوسيع قوتك.
+
+يمكن تعيين النوى أو تبديلها في أي <color=#F2E6BD>خانة نواة</color>."
+"ui.tutorials.notifications.systems.cannotChangeGearInCombat.description","You <color=#F2E6BD>cannot change gear</color> while in combat.","<color=#F2E6BD>لا يمكنك تغيير العتاد</color> أثناء القتال."
+"ui.boardGames.chess.inCheckDetail","Your king is under attack.","ملكك تحت الهجوم."
+"ui.boardGames.chess.opponentWantsRematch","{0} wants a rematch.","{0} يريد مباراة جديدة."
+"ui.tutorials.horde.title","Horde Mode","نمط الحشد"
+"ui.boardGames.chess.acceptDraw","Accept the draw","قبول التعادل"
+"ui.boardGames.chess.promotionDetail","Choose a piece to promote to.","اختر قطعة لترقية البيدق إليها."
+"ui.boardGames.chess.finishedDetail","Play again, or leave the table.","العب مجدداً، أو غادر الطاولة."
+"ui.boardGames.chess.opponentToMove","{0} to move","دور {0}"
+"ui.boardGames.chess.computerThinking","The computer is thinking","الحاسوب يفكر"
+"ui.boardGames.chess.confirmResign","Resign the game","الاستسلام في المباراة"
+"ui.combo.action.runeAttack","RUNE ATTACK","هجوم رون"
+"ui.combo.rating.good","Good!","جيد!"
+"ui.boardGames.chess.opponentLeft","{0} left the table","غادر {0} الطاولة"
+"ui.boardGames.chess.computer","Computer","الحاسوب"
+"ui.boardGames.chess.waitingForRematch","Waiting for {0} to accept.","بانتظار قبول {0}."
 "ui.tutorials.shipTutorial.food.controls1.action","Eat Food","تناول الطعام"
-"ui.notifications.toasts.coreSlotUnlocked","[!sAmberColor]Cerim Core[/s] Slot Unlocked",
-"ui.tutorials.notifications.systems.cannotChangeTraitInCombat.description","You <color=#F2E6BD>cannot change traits</color> while in combat.",
-"ui.boardGames.chess.stalemate","Stalemate",
-"ui.hints.interactives.farming.noTool","Equip a watering can or hoe to interact with the farm.",
-"ui.hints.interactives.destructibles.needsSavorBomb","This needs a <color=#F2E6BD>Savor Bomb</color> to destroy.",
-"ui.boardGames.chess.finishedVsHumanDetail","Ask for a rematch, or leave the table.",
-"ui.encounters.tornDarak.cleanseHint","[interact] to Cleanse Darak.",
-"ui.combo.action.interrupt","INTERRUPT",
-"ui.boardGames.mahjong.movesLabel","Moves available",
-"ui.combo.rating.transcendent","Wicked!",
-"ui.combo.milestone.50hits","50 HITS",
-"ui.boardGames.mahjong.unknownPlayer","Traveller",
-"ui.combo.action.rearAttack","REAR ATTACK",
+"ui.notifications.toasts.coreSlotUnlocked","[!sAmberColor]Cerim Core[/s] Slot Unlocked","فُتحت خانة [!sAmberColor]نواة السيريم[/s]"
+"ui.tutorials.notifications.systems.cannotChangeTraitInCombat.description","You <color=#F2E6BD>cannot change traits</color> while in combat.","<color=#F2E6BD>لا يمكنك تغيير السمات</color> أثناء القتال."
+"ui.boardGames.chess.stalemate","Stalemate","طريق مسدود"
+"ui.hints.interactives.farming.noTool","Equip a watering can or hoe to interact with the farm.","جهّز مرشة ماء أو معزقة للتفاعل مع المزرعة."
+"ui.hints.interactives.destructibles.needsSavorBomb","This needs a <color=#F2E6BD>Savor Bomb</color> to destroy.","يحتاج هذا إلى <color=#F2E6BD>قنبلة لذة</color> لتدميره."
+"ui.boardGames.chess.finishedVsHumanDetail","Ask for a rematch, or leave the table.","اطلب مباراة جديدة، أو غادر الطاولة."
+"ui.encounters.tornDarak.cleanseHint","[interact] to Cleanse Darak.","[interact] لتطهير داراك."
+"ui.combo.action.interrupt","INTERRUPT","مقاطعة"
+"ui.boardGames.mahjong.movesLabel","Moves available","النقلات المتاحة"
+"ui.combo.rating.transcendent","Wicked!","شرير!"
+"ui.combo.milestone.50hits","50 HITS","50 ضربة"
+"ui.boardGames.mahjong.unknownPlayer","Traveller","مسافر"
+"ui.combo.action.rearAttack","REAR ATTACK","هجوم من الخلف"
 "ui.tutorials.systems.CoresCapacity.description","Each core requires [!sHighlight]Core Capacity[/s].
 
 If your equipped Cores exceed your total capacity, each point over the limit causes you to take [!sHighlight]10% increased damage[/s].
 
-Every 5 levels, you unlock a [!sHighlight]Core Slot[/s] and/or [!sHighlight]Core Capacity[/s].",
-"ui.boardGames.chess.opponentOffersDraw","{0} offers a draw.",
-"ui.hints.systems.hintBuildModeIdle","<color=#F2E6BD>Build Mode:</color> {2} {5}   [HousingBuildRemove] Remove   {1} Rotate   [HousingToggleSnap] {0}   {6}{3} {4}",
-"ui.combo.action.criticalHit","CRITICAL",
-"ui.combo.rating.excellent","Excellent!",
-"ui.combo.label.superMeterReady","READY!",
-"ui.boardGames.mahjong.playingHeadline","Find matching pairs",
-"ui.combo.rating.mythic","Mythic!",
-"ui.boardGames.chess.drawOffered","Draw offered",
-"ui.boardGames.mahjong.shuffle","Shuffle",
-"ui.boardGames.mahjong.title","Shanghai",
-"ui.combo.statusEffect.creepInfection","CORRUPTED",
-"ui.boardGames.chess.keepPlaying","Keep playing",
-"ui.combo.action.plungeAttack","PLUNGE",
-"ui.boardGames.chess.thinking","thinking",
+Every 5 levels, you unlock a [!sHighlight]Core Slot[/s] and/or [!sHighlight]Core Capacity[/s].","تتطلب كل نواة [!sHighlight]سعة نوى[/s].
+
+إن تجاوزت النوى المجهزة سعتك الإجمالية، فكل نقطة فوق الحد تجعلك تتلقى [!sHighlight]ضرراً متزايداً بنسبة 10%[/s].
+
+كل 5 مستويات، تفتح [!sHighlight]خانة نواة[/s] و/أو [!sHighlight]سعة نوى[/s]."
+"ui.boardGames.chess.opponentOffersDraw","{0} offers a draw.","يعرض {0} التعادل."
+"ui.hints.systems.hintBuildModeIdle","<color=#F2E6BD>Build Mode:</color> {2} {5}   [HousingBuildRemove] Remove   {1} Rotate   [HousingToggleSnap] {0}   {6}{3} {4}","<color=#F2E6BD>وضع البناء:</color> {2} {5}   [HousingBuildRemove] إزالة   {1} تدوير   [HousingToggleSnap] {0}   {6}{3} {4}"
+"ui.combo.action.criticalHit","CRITICAL","ضربة حرجة"
+"ui.combo.rating.excellent","Excellent!","ممتاز!"
+"ui.combo.label.superMeterReady","READY!","جاهز!"
+"ui.boardGames.mahjong.playingHeadline","Find matching pairs","اعثر على الأزواج المتطابقة"
+"ui.combo.rating.mythic","Mythic!","أسطوري خرافي!"
+"ui.boardGames.chess.drawOffered","Draw offered","عُرض التعادل"
+"ui.boardGames.mahjong.shuffle","Shuffle","خلط"
+"ui.boardGames.mahjong.title","Shanghai","شنغهاي"
+"ui.combo.statusEffect.creepInfection","CORRUPTED","مُفسَد"
+"ui.boardGames.chess.keepPlaying","Keep playing","متابعة اللعب"
+"ui.combo.action.plungeAttack","PLUNGE","انقضاض"
+"ui.boardGames.chess.thinking","thinking","يفكر"
 "ui.tutorials.shipTutorial.offHandItem.title","Off Hand Items","عناصر اليد الثانوية"
-"ui.combo.rating.legendary","Legendary!",
-"ui.boardGames.chess.checkmate","Checkmate",
-"ui.boardGames.mahjong.pairsCount","Pairs: {0}",
-"ui.combo.milestone.30hits","30 HITS",
-"ui.boardGames.chess.yourMove","Your move",
-"ui.tutorials.systems.CoresCapacity.title","Cerim Cores Capacity",
-"ui.notifications.gestureUnlocked","Gesture Unlocked",
-"ui.boardGames.chess.drawAgreed","Draw agreed",
-"ui.boardGames.chess.playsBlack","Plays black",
-"ui.combo.statusEffect.shock","SHOCKED",
-"ui.boardGames.chess.title","Chess",
-"ui.boardGames.mahjong.clearedSubtitle","Every tile matched in {0}",
-"ui.encounters.tornDarak.infectHint","[interact] to Infect Darak.",
-"ui.combo.action.rampage","RAMPAGE",
-"ui.boardGames.chess.playAgain","Play the computer again",
-"ui.boardGames.mahjong.confirmNewGameDetail","Dealing a new layout abandons this game.",
-"ui.boardGames.chess.emptySeat","Empty seat",
-"ui.tutorials.mechanics.fishDifficulty.title","Fish Difficulty",
-"ui.hints.interactives.farming.noOwner","Purchase this farm's connected house to get access to it",
-"ui.boardGames.chess.confirmLeaveDetail","Leaving the table forfeits the game.",
+"ui.combo.rating.legendary","Legendary!","أسطوري!"
+"ui.boardGames.chess.checkmate","Checkmate","كش مات"
+"ui.boardGames.mahjong.pairsCount","Pairs: {0}","الأزواج: {0}"
+"ui.combo.milestone.30hits","30 HITS","30 ضربة"
+"ui.boardGames.chess.yourMove","Your move","دورك"
+"ui.tutorials.systems.CoresCapacity.title","Cerim Cores Capacity","سعة نوى السيريم"
+"ui.notifications.gestureUnlocked","Gesture Unlocked","فُتحت إيماءة"
+"ui.boardGames.chess.drawAgreed","Draw agreed","تم الاتفاق على التعادل"
+"ui.boardGames.chess.playsBlack","Plays black","يلعب بالأسود"
+"ui.combo.statusEffect.shock","SHOCKED","مصعوق"
+"ui.boardGames.chess.title","Chess","الشطرنج"
+"ui.boardGames.mahjong.clearedSubtitle","Every tile matched in {0}","تمت مطابقة كل البلاطات في {0}"
+"ui.encounters.tornDarak.infectHint","[interact] to Infect Darak.","[interact] لإصابة داراك بالعدوى."
+"ui.combo.action.rampage","RAMPAGE","هياج"
+"ui.boardGames.chess.playAgain","Play the computer again","اللعب ضد الحاسوب مجدداً"
+"ui.boardGames.mahjong.confirmNewGameDetail","Dealing a new layout abandons this game.","توزيع تشكيلة جديدة يعني التخلي عن هذه اللعبة."
+"ui.boardGames.chess.emptySeat","Empty seat","مقعد فارغ"
+"ui.tutorials.mechanics.fishDifficulty.title","Fish Difficulty","صعوبة الأسماك"
+"ui.hints.interactives.farming.noOwner","Purchase this farm's connected house to get access to it","اشترِ المنزل المرتبط بهذه المزرعة للوصول إليها"
+"ui.boardGames.chess.confirmLeaveDetail","Leaving the table forfeits the game.","مغادرة الطاولة تعني خسارة المباراة."
 "ui.tutorials.mechanics.fishDifficulty.description","If you are having difficulty catching a fish, try a better [!sHighlight]Fishing Rod[/s]!
 
-An [!sNegative]![/s] next to the progress bar indicates your rod is too weak for the fish you are attempting to catch.",
-"ui.combo.action.knockdown","KNOCKDOWN",
-"ui.tutorials.mechanics.lowToolDurability.title","Low Tool Durability",
-"ui.combo.rating.amazing","Amazing!",
-"ui.boardGames.chess.acceptRematch","Accept the rematch",
-"ui.boardGames.chess.gameOver","Game over",
-"ui.boardGames.chess.confirmResignDetail","Resigning ends the game as a loss.",
-"ui.combo.action.fullCombo","FULL COMBO",
-"ui.combo.action.fester","FESTER",
-"ui.boardGames.chess.youPlayWhite","You play white",
-"ui.combo.action.block","BLOCK",
-"ui.boardGames.chess.rematchRequested","Rematch requested",
-"ui.boardGames.chess.leave","Leave the table",
-"ui.boardGames.chess.waitingHeadline","Waiting for an opponent",
-"ui.tutorials.systems.fishing.title","Fishing",
+An [!sNegative]![/s] next to the progress bar indicates your rod is too weak for the fish you are attempting to catch.","إن واجهت صعوبة في صيد سمكة، فجرّب [!sHighlight]صنارة صيد[/s] أفضل!
+
+تشير علامة [!sNegative]![/s] بجانب شريط التقدم إلى أن صنارتك أضعف من السمكة التي تحاول صيدها."
+"ui.combo.action.knockdown","KNOCKDOWN","إسقاط"
+"ui.tutorials.mechanics.lowToolDurability.title","Low Tool Durability","متانة الأداة منخفضة"
+"ui.combo.rating.amazing","Amazing!","مذهل!"
+"ui.boardGames.chess.acceptRematch","Accept the rematch","قبول المباراة الجديدة"
+"ui.boardGames.chess.gameOver","Game over","انتهت اللعبة"
+"ui.boardGames.chess.confirmResignDetail","Resigning ends the game as a loss.","الاستسلام ينهي المباراة بالخسارة."
+"ui.combo.action.fullCombo","FULL COMBO","سلسلة كاملة"
+"ui.combo.action.fester","FESTER","تعفن"
+"ui.boardGames.chess.youPlayWhite","You play white","أنت تلعب بالأبيض"
+"ui.combo.action.block","BLOCK","صد"
+"ui.boardGames.chess.rematchRequested","Rematch requested","طُلبت مباراة جديدة"
+"ui.boardGames.chess.leave","Leave the table","مغادرة الطاولة"
+"ui.boardGames.chess.waitingHeadline","Waiting for an opponent","بانتظار خصم"
+"ui.tutorials.systems.fishing.title","Fishing","صيد السمك"
 "ui.tutorials.shipTutorial.food.title","Food","الطعام"
-"ui.combo.milestone.20hits","20 HITS",
-"ui.boardGames.chess.moveNumber","Move {0}",
-"ui.combo.statusEffect.infection","PLAGUED",
-"ui.boardGames.chess.waitingForPlayer","Waiting for someone to sit down",
+"ui.combo.milestone.20hits","20 HITS","20 ضربة"
+"ui.boardGames.chess.moveNumber","Move {0}","النقلة {0}"
+"ui.combo.statusEffect.infection","PLAGUED","موبوء"
+"ui.boardGames.chess.waitingForPlayer","Waiting for someone to sit down","بانتظار أن يجلس أحدهم"
 "ui.boardGames.chess.idleDetail","Another player can take the free seat,
-or you can play the computer.",
-"ui.boardGames.chess.youOfferedDraw","You offered a draw.",
-"ui.combo.rating.godlike","Godlike!",
+or you can play the computer.","يمكن للاعب آخر شغل المقعد الفارغ،
+أو يمكنك اللعب ضد الحاسوب."
+"ui.boardGames.chess.youOfferedDraw","You offered a draw.","عرضت التعادل."
+"ui.combo.rating.godlike","Godlike!","كالآلهة!"
 "ui.tutorials.systems.fishing.descriptionPC","Use [interact] to cast a line at a fishing spot and wait for a bite.
 
 Keep the reticle on the fish with the mouse and hold [fishing_reel] to reel in. Start reeling right away and [!sHighlight]keep holding[/s] until the reticle turns red, then let go for a moment before reeling again. <color=#F15E4B>Be careful!</color> Reeling while the reticle is red will break the line.
 
-A gold progress bar constitutes a [!sHighlight]perfect catch[/s], which will increase your chance for better rewards.",
-"ui.combo.milestone.10hits","10 HITS",
-"ui.combo.action.statusClimax","CLIMAX",
-"ui.combo.milestone.5hits","5 HITS",
-"ui.boardGames.chess.confirmLeave","Forfeit and leave",
-"ui.boardGames.mahjong.noMovesHeadline","No moves left",
-"ui.boardGames.mahjong.outOfMovesSubtitle","The remaining tiles can no longer be paired",
-"ui.combo.action.rangedHit","RANGED",
-"ui.combo.action.meleeHit","MELEE",
-"ui.combo.action.overload","OVERLOAD",
-"ui.combo.proc.procBonus","TRAIT BONUS",
-"ui.boardGames.chess.insufficientMaterial","Neither side can checkmate any more",
-"ui.combo.action.doubleKill","DOUBLE KILL",
-"ui.boardGames.mahjong.tilesLeftLabel","Tiles left",
+A gold progress bar constitutes a [!sHighlight]perfect catch[/s], which will increase your chance for better rewards.","استخدم [interact] لرمي الخيط في مكان صيد وانتظر حتى تعلق سمكة.
+
+أبقِ المؤشر على السمكة باستخدام الفأرة واستمر بالضغط على [fishing_reel] لسحب الخيط. ابدأ السحب فوراً و[!sHighlight]استمر بالضغط[/s] حتى يتحول المؤشر إلى الأحمر، ثم أفلت للحظة قبل أن تسحب مجدداً. <color=#F15E4B>احذر!</color> السحب والمؤشر أحمر سيقطع الخيط.
+
+شريط التقدم الذهبي يعني [!sHighlight]صيداً مثالياً[/s]، مما يزيد فرصتك في الحصول على مكافآت أفضل."
+"ui.combo.milestone.10hits","10 HITS","10 ضربات"
+"ui.combo.action.statusClimax","CLIMAX","ذروة"
+"ui.combo.milestone.5hits","5 HITS","5 ضربات"
+"ui.boardGames.chess.confirmLeave","Forfeit and leave","الانسحاب والمغادرة"
+"ui.boardGames.mahjong.noMovesHeadline","No moves left","لم تتبقَّ نقلات"
+"ui.boardGames.mahjong.outOfMovesSubtitle","The remaining tiles can no longer be paired","لم يعد بالإمكان مطابقة البلاطات المتبقية"
+"ui.combo.action.rangedHit","RANGED","بعيد المدى"
+"ui.combo.action.meleeHit","MELEE","التحام"
+"ui.combo.action.overload","OVERLOAD","حمل زائد"
+"ui.combo.proc.procBonus","TRAIT BONUS","مكافأة السمة"
+"ui.boardGames.chess.insufficientMaterial","Neither side can checkmate any more","لم يعد بإمكان أي طرف تحقيق كش مات"
+"ui.combo.action.doubleKill","DOUBLE KILL","قتل مزدوج"
+"ui.boardGames.mahjong.tilesLeftLabel","Tiles left","البلاطات المتبقية"
 "ui.common.interact","Interact","تفاعل"
-"ui.boardGames.chess.fiftyMoveRule","Fifty moves without a capture or pawn move",
-"ui.boardGames.chess.resign","Resign",
-"ui.boardGames.chess.drawTitle","Draw",
-"ui.combo.statusEffect.burn","BURNED",
-"ui.combo.action.blockBreaker","BLOCK BREAKER",
+"ui.boardGames.chess.fiftyMoveRule","Fifty moves without a capture or pawn move","خمسون نقلة دون أسر أو تحريك بيدق"
+"ui.boardGames.chess.resign","Resign","استسلام"
+"ui.boardGames.chess.drawTitle","Draw","تعادل"
+"ui.combo.statusEffect.burn","BURNED","محترق"
+"ui.combo.action.blockBreaker","BLOCK BREAKER","كاسر الصد"
 "ui.tutorials.systems.fishing.description","Use [interact] to cast a line at a fishing spot and wait for a bite.
 
 Keep the reticle on the fish with the left stick and hold [fishing_reel] to reel in. Start reeling right away and [!sHighlight]keep holding[/s] until the reticle turns red, then let go for a moment before reeling again. <color=#F15E4B>Be careful!</color> Reeling while the reticle is red will break the line.
 
-A gold progress bar constitutes a [!sHighlight]perfect catch[/s], which will increase your chance for better rewards.",
-"ui.combo.proc.single","PROC!",
-"ui.tutorials.items.discovery.tools.sideDescription","You've obtained a [!sHighlight]tool[/s]! Open your [!sHighlight]Inventory[/s] to learn more.",
+A gold progress bar constitutes a [!sHighlight]perfect catch[/s], which will increase your chance for better rewards.","استخدم [interact] لرمي الخيط في مكان صيد وانتظر حتى تعلق سمكة.
+
+أبقِ المؤشر على السمكة باستخدام العصا اليسرى واستمر بالضغط على [fishing_reel] لسحب الخيط. ابدأ السحب فوراً و[!sHighlight]استمر بالضغط[/s] حتى يتحول المؤشر إلى الأحمر، ثم أفلت للحظة قبل أن تسحب مجدداً. <color=#F15E4B>احذر!</color> السحب والمؤشر أحمر سيقطع الخيط.
+
+شريط التقدم الذهبي يعني [!sHighlight]صيداً مثالياً[/s]، مما يزيد فرصتك في الحصول على مكافآت أفضل."
+"ui.combo.proc.single","PROC!","تفعيل!"
+"ui.tutorials.items.discovery.tools.sideDescription","You've obtained a [!sHighlight]tool[/s]! Open your [!sHighlight]Inventory[/s] to learn more.","لقد حصلت على [!sHighlight]أداة[/s]! افتح [!sHighlight]المخزون[/s] لمعرفة المزيد."
 "ui.tutorials.mechanics.lowToolDurability.description","Your tool will [!sNegative]break[/s] soon!
 
-Either purchase a new one to switch to or upgrade Fillmore's Smithy to [!sHighlight]Mend[/s] at his [!sHighlight]Anvil[/s].",
-"ui.boardGames.mahjong.outOfMovesTitle","Out of moves",
-"ui.boardGames.mahjong.clearedTitle","Cleared!",
-"ui.combo.rating.great","Great!",
-"ui.boardGames.chess.playVsAi","Play the computer",
-"ui.hints.interactives.hintInteractFailedGeneric","Failed",
-"ui.combo.proc.triple","TRIPLE PROC!",
+Either purchase a new one to switch to or upgrade Fillmore's Smithy to [!sHighlight]Mend[/s] at his [!sHighlight]Anvil[/s].","أداتك [!sNegative]ستنكسر[/s] قريباً!
+
+إما أن تشتري أداة جديدة لتنتقل إليها، أو ترقّي ورشة فيلمور [!sHighlight]لإصلاحها[/s] على [!sHighlight]سندانه[/s]."
+"ui.boardGames.mahjong.outOfMovesTitle","Out of moves","نفدت النقلات"
+"ui.boardGames.mahjong.clearedTitle","Cleared!","اكتملت!"
+"ui.combo.rating.great","Great!","رائع!"
+"ui.boardGames.chess.playVsAi","Play the computer","اللعب ضد الحاسوب"
+"ui.hints.interactives.hintInteractFailedGeneric","Failed","فشل"
+"ui.combo.proc.triple","TRIPLE PROC!","تفعيل ثلاثي!"
 "ui.boardGames.mahjong.hint","Hint","تلميح"
-"ui.boardGames.chess.lossTitle","You lose",
-"ui.boardGames.mahjong.confirmNewGame","Deal a new layout",
-"ui.boardGames.chess.check","Check!",
-"ui.combo.action.specialAttack","RUNE COMBO",
-"ui.combo.fail.fail","BROKEN!",
-"ui.boardGames.chess.youPlayBlack","You play black",
+"ui.boardGames.chess.lossTitle","You lose","لقد خسرت"
+"ui.boardGames.mahjong.confirmNewGame","Deal a new layout","توزيع تشكيلة جديدة"
+"ui.boardGames.chess.check","Check!","كش!"
+"ui.combo.action.specialAttack","RUNE COMBO","سلسلة رون"
+"ui.combo.fail.fail","BROKEN!","انقطعت!"
+"ui.boardGames.chess.youPlayBlack","You play black","أنت تلعب بالأسود"
 "ui.tutorials.horde.description","The Horde mode is a <color=#F2E6BD>10 waves survival mode</color> where Cerim can undertake dozens of enemies to get a unique reward.
 
 You have a <color=#F2E6BD>limited amount of time to complete each wave</color> before your health begins to decay.
@@ -3323,535 +3364,582 @@ The <color=#F2E6BD>green pickups</color> are temporary powers and bonuses.
 
 Food healing is replaced by <color=#F2E6BD>Traces</color>.
 
-<color=#F2E6BD>Dying</color> in the Horde Mode will return you to the Atrium, and you must begin again from the start.",
-"ui.combo.action.sneakAttack","SNEAK ATTACK",
-"ui.combo.action.aimedAction","AIMED ACTION",
-"ui.combo.action.backstab","BACKSTAB",
-"ui.boardGames.chess.offerDraw","Offer a draw",
-"ui.boardGames.chess.playsWhite","Plays white",
+<color=#F2E6BD>Dying</color> in the Horde Mode will return you to the Atrium, and you must begin again from the start.","نمط الحشد هو <color=#F2E6BD>نمط نجاة من 10 موجات</color> يواجه فيه السيريم عشرات الأعداء للحصول على مكافأة فريدة.
+
+لديك <color=#F2E6BD>وقت محدود لإكمال كل موجة</color> قبل أن تبدأ صحتك بالتآكل.
+
+<color=#F2E6BD>العناصر الخضراء</color> قوى ومكافآت مؤقتة.
+
+يُستبدل العلاج بالطعام بـ<color=#F2E6BD>الآثار</color>.
+
+<color=#F2E6BD>الموت</color> في نمط الحشد سيعيدك إلى البهو، وعليك البدء من جديد من البداية."
+"ui.combo.action.sneakAttack","SNEAK ATTACK","هجوم خاطف"
+"ui.combo.action.aimedAction","AIMED ACTION","إجراء مُصوَّب"
+"ui.combo.action.backstab","BACKSTAB","طعنة خلفية"
+"ui.boardGames.chess.offerDraw","Offer a draw","عرض التعادل"
+"ui.boardGames.chess.playsWhite","Plays white","يلعب بالأبيض"
 "ui.tutorials.shipTutorial.offHandItem.description","You've obtained an <color=#5B9968>off hand</color> item!
 Equip it to your off-hand via the <color=#F2E6BD>Inventory</color>.","لقد حصلت على عنصر <color=#5B9968>يد ثانوية</color>!
 جهّزه في يدك الثانوية من خلال <color=#F2E6BD>المخزون</color>."
-"ui.boardGames.mahjong.leave","Leave the table",
-"ui.combo.action.stagger","STAGGER",
-"ui.boardGames.mahjong.playingDetail","Match two free tiles with the same face. A tile is free when nothing lies on it and its left or right side is open.",
-"ui.combo.action.perfectDodge","PERFECT DODGE",
-"ui.boardGames.mahjong.newGame","New layout",
-"ui.boardGames.mahjong.noMovesDetail","Shuffle the remaining tiles, or deal a new layout.",
-"ui.hints.systems.hintBuildMode","<color=#F2E6BD>Build Mode:</color> {2} {5}   {1} Rotate   [HousingToggleSnap] {0}   {6}{3} {4}",
-"ui.combo.statusEffect.frost","FROZEN",
-"ui.boardGames.chess.winTitle","You win!",
-"ui.boardGames.chess.opponentResigned","{0} resigned",
-"ui.combo.action.parry","PARRY",
-"ui.combo.action.tripleKill","TRIPLE KILL",
-"ui.boardGames.chess.youResigned","You resigned",
-"ui.hints.systems.hintStructureModeReplace","<color=#F2E6BD>Structure Mode:</color> [rotate_furniture] Rotate   [lockdirection] Lock direction   [interact] Place   [rstickpress] {0}   [cancel_furniture] Cancel   [block] Remove",
-"ui.combo.proc.double","DOUBLE PROC!",
-"ui.boardGames.mahjong.keepPlaying","Keep playing",
-"ui.tutorials.notifications.systems.cannotChangeRuneInCombat.description","You <color=#F2E6BD>cannot change runes</color> while in combat.",
-"ui.combo.action.searing","SEARING",
-"ui.boardGames.chess.unknownPlayer","Traveller",
-"ui.combo.proc.multi","MULTI PROC!",
-"ui.boardGames.mahjong.finishedHeadline","Game over",
-"ui.combo.action.chargedAttack","CHARGED",
-"ui.boardGames.mahjong.finishedDetail","Deal a new layout to play again.",
-"ui.crucible.horde.waveStartsIn","Wave {0} starts in",
-"ui.common.floor","Floor",
-"ui.hints.interactives.farming.noAccess","This farm is privately owned and you are not allowed to use it.",
-"ui.combo.action.fatality","FATALITY",
+"ui.boardGames.mahjong.leave","Leave the table","مغادرة الطاولة"
+"ui.combo.action.stagger","STAGGER","ترنح"
+"ui.boardGames.mahjong.playingDetail","Match two free tiles with the same face. A tile is free when nothing lies on it and its left or right side is open.","طابق بين بلاطتين حرتين تحملان الوجه نفسه. تكون البلاطة حرة إن لم يكن فوقها شيء وكان جانبها الأيمن أو الأيسر مفتوحاً."
+"ui.combo.action.perfectDodge","PERFECT DODGE","التفادي المثالي"
+"ui.boardGames.mahjong.newGame","New layout","تشكيلة جديدة"
+"ui.boardGames.mahjong.noMovesDetail","Shuffle the remaining tiles, or deal a new layout.","اخلط البلاطات المتبقية، أو وزّع تشكيلة جديدة."
+"ui.hints.systems.hintBuildMode","<color=#F2E6BD>Build Mode:</color> {2} {5}   {1} Rotate   [HousingToggleSnap] {0}   {6}{3} {4}","<color=#F2E6BD>وضع البناء:</color> {2} {5}   {1} تدوير   [HousingToggleSnap] {0}   {6}{3} {4}"
+"ui.combo.statusEffect.frost","FROZEN","متجمد"
+"ui.boardGames.chess.winTitle","You win!","لقد فزت!"
+"ui.boardGames.chess.opponentResigned","{0} resigned","استسلم {0}"
+"ui.combo.action.parry","PARRY","الصد المتقن"
+"ui.combo.action.tripleKill","TRIPLE KILL","قتل ثلاثي"
+"ui.boardGames.chess.youResigned","You resigned","لقد استسلمت"
+"ui.hints.systems.hintStructureModeReplace","<color=#F2E6BD>Structure Mode:</color> [rotate_furniture] Rotate   [lockdirection] Lock direction   [interact] Place   [rstickpress] {0}   [cancel_furniture] Cancel   [block] Remove","<color=#F2E6BD>وضع الهيكل:</color> [rotate_furniture] تدوير   [lockdirection] قفل الاتجاه   [interact] وضع   [rstickpress] {0}   [cancel_furniture] إلغاء   [block] إزالة"
+"ui.combo.proc.double","DOUBLE PROC!","تفعيل مزدوج!"
+"ui.boardGames.mahjong.keepPlaying","Keep playing","متابعة اللعب"
+"ui.tutorials.notifications.systems.cannotChangeRuneInCombat.description","You <color=#F2E6BD>cannot change runes</color> while in combat.","<color=#F2E6BD>لا يمكنك تغيير الرون</color> أثناء القتال."
+"ui.combo.action.searing","SEARING","حرق شديد"
+"ui.boardGames.chess.unknownPlayer","Traveller","مسافر"
+"ui.combo.proc.multi","MULTI PROC!","تفعيل متعدد!"
+"ui.boardGames.mahjong.finishedHeadline","Game over","انتهت اللعبة"
+"ui.combo.action.chargedAttack","CHARGED","مشحون"
+"ui.boardGames.mahjong.finishedDetail","Deal a new layout to play again.","وزّع تشكيلة جديدة لتلعب مجدداً."
+"ui.crucible.horde.waveStartsIn","Wave {0} starts in","تبدأ الموجة {0} خلال"
+"ui.common.floor","Floor","الطابق"
+"ui.hints.interactives.farming.noAccess","This farm is privately owned and you are not allowed to use it.","هذه المزرعة ملكية خاصة ولا يُسمح لك باستخدامها."
+"ui.combo.action.fatality","FATALITY","ضربة قاضية"
 "ui.boardGames.mahjong.timeLabel","Time","الوقت"
-"ui.combo.action.shatter","SHATTER",
-"ui.combo.statusEffect.bleed","BLEEDING",
-"ui.combo.action.kill","KILL",
-"ui.notifications.toasts.coreCapacity","[!sAmberColor]Core Capacity[/s] Increased",
-"ui.plagueBurn.rewards.commonQuarryPlagueSystemReward","Stone, Coal",
-"ui.plagueBurn.rewards.plaguedOfferingsPlagueSystemReward","Plagued Offerings (Rare, Common)",
-"ui.hints.inLineHints.shortEmberBloomnteractionHint","Place Ember Bloom",
-"ui.plagueBurn.rewards.rareRefinedMaterialsPlagueSystemReward","Ingot, Planks",
-"ui.plagueBurn.rewards.rareEnchantedMeshArmorPlagueSystemReward","Enchanted Mesh Armor",
-"ui.plagueBurn.rewards.rareTailoringPlagueSystemReward","Leather, Garment",
-"ui.plagueBurn.rewards.rareEnchantedClothArmorPlagueSystemReward","Enchanted Cloth Armor",
-"ui.plagueBurn.rewards.uniqueTemperedPlaguedPairPlagueSystemReward","Higher-Level Plagued Gear",
+"ui.combo.action.shatter","SHATTER","تحطيم"
+"ui.combo.statusEffect.bleed","BLEEDING","ينزف"
+"ui.combo.action.kill","KILL","قتل"
+"ui.notifications.toasts.coreCapacity","[!sAmberColor]Core Capacity[/s] Increased","زادت [!sAmberColor]سعة النوى[/s]"
+"ui.plagueBurn.rewards.commonQuarryPlagueSystemReward","Stone, Coal","حجر، فحم"
+"ui.plagueBurn.rewards.plaguedOfferingsPlagueSystemReward","Plagued Offerings (Rare, Common)","قرابين موبوءة (نادرة، شائعة)"
+"ui.hints.inLineHints.shortEmberBloomnteractionHint","Place Ember Bloom","وضع زهرة الجمر"
+"ui.plagueBurn.rewards.rareRefinedMaterialsPlagueSystemReward","Ingot, Planks","سبيكة، ألواح خشبية"
+"ui.plagueBurn.rewards.rareEnchantedMeshArmorPlagueSystemReward","Enchanted Mesh Armor","درع سلاسل معدنية مسحور"
+"ui.plagueBurn.rewards.rareTailoringPlagueSystemReward","Leather, Garment","جلد، رداء"
+"ui.plagueBurn.rewards.rareEnchantedClothArmorPlagueSystemReward","Enchanted Cloth Armor","درع قماش مسحور"
+"ui.plagueBurn.rewards.uniqueTemperedPlaguedPairPlagueSystemReward","Higher-Level Plagued Gear","عتاد موبوء أعلى مستوى"
 "ui.plagueBurn.rewards.uniqueTornEffigyPlagueSystemReward","Torn Effigy","تمثال المسوخ"
-"ui.plagueBurn.rewards.uniquePlaguedArmorSetPlagueSystemReward","Plagued Armor Set",
-"ui.plagueBurn.rewards.plaguedHeavyArmorPlagueSystemReward","Plagued Mesh or Plate Armor",
+"ui.plagueBurn.rewards.uniquePlaguedArmorSetPlagueSystemReward","Plagued Armor Set","طقم دروع موبوء"
+"ui.plagueBurn.rewards.plaguedHeavyArmorPlagueSystemReward","Plagued Mesh or Plate Armor","درع سلاسل أو صفائح موبوء"
 "ui.plagueBurn.rewards.plaguedRadiantEmberPlagueSystemReward","Radiant Ember","جمرة متألقة"
-"ui.plagueBurn.rewards.uniqueOfferingPlagueSystemReward","Plagued Offerings (Unique, Plagued, Rare)",
+"ui.plagueBurn.rewards.uniqueOfferingPlagueSystemReward","Plagued Offerings (Unique, Plagued, Rare)","قرابين موبوءة (فريدة، موبوءة، نادرة)"
 "ui.plagueBurn.rewards.commonBlankArmorPlagueSystemReward","Armor","الدرع"
-"ui.plagueBurn.rewards.commonOilsPlagueSystemReward","Weapon Oil, Small Repair Powder",
+"ui.plagueBurn.rewards.commonOilsPlagueSystemReward","Weapon Oil, Small Repair Powder","زيت سلاح، مسحوق إصلاح صغير"
 "ui.plagueBurn.rewards.commonHotMealPlagueSystemReward","Elegant Platter","طبق فاخر"
-"ui.plagueBurn.rewards.rareVitalityGemPlagueSystemReward","Marble, Blood Stone, Jade or Emerald",
-"ui.plagueBurn.rewards.plaguedBodyArmorPlagueSystemReward","Plagued Body Armor",
-"ui.hints.inLineHints.shortMarkOfTheRose","Place Mark of the Rose",
-"ui.plagueBurn.rewards.plaguedPantsPlagueSystemReward","Plagued Pants",
+"ui.plagueBurn.rewards.rareVitalityGemPlagueSystemReward","Marble, Blood Stone, Jade or Emerald","رخام، حجر دم، يشم أو زمرد"
+"ui.plagueBurn.rewards.plaguedBodyArmorPlagueSystemReward","Plagued Body Armor","درع جسد موبوء"
+"ui.hints.inLineHints.shortMarkOfTheRose","Place Mark of the Rose","وضع علامة الوردة"
+"ui.plagueBurn.rewards.plaguedPantsPlagueSystemReward","Plagued Pants","سروال موبوء"
 "ui.plagueBurn.rewards.commonBlankWeaponPlagueSystemReward","Weapon","السلاح"
-"ui.plagueBurn.rewards.plaguedTwoHanderPlagueSystemReward","Plagued Two-Handed Weapon",
-"ui.plagueBurn.rewards.rareEnchantedTwoHanderPlagueSystemReward","Enchanted Two-Handed Weapon",
-"ui.hints.inLineHints.shorthintScrubStatue","Scrub Statue",
-"ui.plagueBurn.rewards.plaguedRingPlagueSystemReward","Random Ring",
-"ui.plagueBurn.rewards.commonShardsPlagueSystemReward","Armor Shard, Weapon Shard",
-"ui.plagueBurn.rewards.commonTimberPlagueSystemReward","Wood",
-"ui.plagueBurn.rewards.plaguedOneHanderPlagueSystemReward","Plagued One-Handed Weapon",
-"ui.hints.inLineHints.WateringCanToolHint","Refill",
-"ui.plagueBurn.rewards.rareElementalGemPlagueSystemReward","Ruby, Sapphire, Quartz or Amethyst",
-"ui.plagueBurn.rewards.plaguedGlovesPlagueSystemReward","Plagued Gloves",
+"ui.plagueBurn.rewards.plaguedTwoHanderPlagueSystemReward","Plagued Two-Handed Weapon","سلاح موبوء بكلتا اليدين"
+"ui.plagueBurn.rewards.rareEnchantedTwoHanderPlagueSystemReward","Enchanted Two-Handed Weapon","سلاح مسحور بكلتا اليدين"
+"ui.hints.inLineHints.shorthintScrubStatue","Scrub Statue","فرك التمثال"
+"ui.plagueBurn.rewards.plaguedRingPlagueSystemReward","Random Ring","خاتم عشوائي"
+"ui.plagueBurn.rewards.commonShardsPlagueSystemReward","Armor Shard, Weapon Shard","شظية درع، شظية سلاح"
+"ui.plagueBurn.rewards.commonTimberPlagueSystemReward","Wood","خشب"
+"ui.plagueBurn.rewards.plaguedOneHanderPlagueSystemReward","Plagued One-Handed Weapon","سلاح موبوء بيد واحدة"
+"ui.hints.inLineHints.WateringCanToolHint","Refill","إعادة الملء"
+"ui.plagueBurn.rewards.rareElementalGemPlagueSystemReward","Ruby, Sapphire, Quartz or Amethyst","ياقوت أحمر، ياقوت أزرق، كوارتز أو جمشت"
+"ui.plagueBurn.rewards.plaguedGlovesPlagueSystemReward","Plagued Gloves","قفازات موبوءة"
 "ui.plagueBurn.rewards.commonExperiencePotionPlagueSystemReward","Small Experience Potion","جرعة خبرة صغيرة"
 "ui.plagueBurn.rewards.plaguedEssenceEmberPlagueSystemReward","Essence Ember","جمرة الجوهر"
 "ui.plagueBurn.rewards.commonVialsPlagueSystemReward","Potion","جرعة"
 "ui.plagueBurn.rewards.plaguedTornEffigyPlagueSystemReward","Torn Effigy","تمثال المسوخ"
-"ui.plagueBurn.rewards.commonHidesPlagueSystemReward","Hide",
-"ui.plagueBurn.rewards.rareEnchantedBodyArmorPlagueSystemReward","Enchanted Body Armor",
-"ui.common.stageWithFertilizer","{0} · {1}",
-"ui.plagueBurn.rewards.rareBodyAndLegsPlagueSystemReward","Enchanted Body Armor, Enchanted Pants",
-"ui.plagueBurn.rewards.commonFarmSuppliesPlagueSystemReward","Seeds, Fertilizer",
-"ui.plagueBurn.rewards.uniqueRingPlagueSystemReward","Unique Ring",
-"ui.plagueBurn.rewards.uniqueTornHusksPlagueSystemReward","Torn Husk, Torn Marrow",
-"ui.hints.inLineHints.shortSerothsKeyInteractionHint","Place Seroth's Key",
-"ui.plagueBurn.rewards.rareEnchantedHelmPlagueSystemReward","Enchanted Helm",
-"ui.plagueBurn.rewards.rareFallenEmberPlagueSystemReward","Fallen Ember, Awakening Ember",
-"ui.plagueBurn.rewards.uniqueOneHandedWeaponPlagueSystemReward","Unique One-Handed Weapon",
-"ui.hints.inLineHints.shortScatterMincedWymer","Scatter Minced Wymer",
-"ui.plagueBurn.rewards.plaguedTemperedPiecePlagueSystemReward","Higher-Level Enchanted Gear",
-"ui.plagueBurn.rewards.commonHuntingPlagueSystemReward","Meat, Hide",
+"ui.plagueBurn.rewards.commonHidesPlagueSystemReward","Hide","جلد خام"
+"ui.plagueBurn.rewards.rareEnchantedBodyArmorPlagueSystemReward","Enchanted Body Armor","درع جسد مسحور"
+"ui.common.stageWithFertilizer","{0} · {1}","{0} · {1}"
+"ui.plagueBurn.rewards.rareBodyAndLegsPlagueSystemReward","Enchanted Body Armor, Enchanted Pants","درع جسد مسحور، سروال مسحور"
+"ui.plagueBurn.rewards.commonFarmSuppliesPlagueSystemReward","Seeds, Fertilizer","بذور، سماد"
+"ui.plagueBurn.rewards.uniqueRingPlagueSystemReward","Unique Ring","خاتم فريد"
+"ui.plagueBurn.rewards.uniqueTornHusksPlagueSystemReward","Torn Husk, Torn Marrow","قشرة المسوخ، نخاع المسوخ"
+"ui.hints.inLineHints.shortSerothsKeyInteractionHint","Place Seroth's Key","وضع مفتاح سيروث"
+"ui.plagueBurn.rewards.rareEnchantedHelmPlagueSystemReward","Enchanted Helm","خوذة مسحورة"
+"ui.plagueBurn.rewards.rareFallenEmberPlagueSystemReward","Fallen Ember, Awakening Ember","جمرة الساقطين، جمرة الإيقاظ"
+"ui.plagueBurn.rewards.uniqueOneHandedWeaponPlagueSystemReward","Unique One-Handed Weapon","سلاح فريد بيد واحدة"
+"ui.hints.inLineHints.shortScatterMincedWymer","Scatter Minced Wymer","نثر الوايمر المفروم"
+"ui.plagueBurn.rewards.plaguedTemperedPiecePlagueSystemReward","Higher-Level Enchanted Gear","عتاد مسحور أعلى مستوى"
+"ui.plagueBurn.rewards.commonHuntingPlagueSystemReward","Meat, Hide","لحم، جلد خام"
 "ui.plagueBurn.rewards.rareTwoEnchantedPiecesPlagueSystemReward","Enchanted Gear","عتاد مسحور"
-"ui.plagueBurn.rewards.rarePairOfGemsPlagueSystemReward","Random Gem",
+"ui.plagueBurn.rewards.rarePairOfGemsPlagueSystemReward","Random Gem","جوهرة عشوائية"
 "ui.plagueBurn.rewards.commonBombsPlagueSystemReward","Bomb","قنبلة"
 "ui.plagueBurn.rewards.rareTornEffigyPlagueSystemReward","Torn Effigy","تمثال المسوخ"
-"ui.plagueBurn.rewards.commonOreHaulPlagueSystemReward","Ore",
-"ui.plagueBurn.rewards.plaguedArmorPlagueSystemReward","Plagued Armor, Ember",
-"ui.plagueBurn.rewards.rareWeaponPlagueSystemReward","Enchanted Weapon, Gem",
+"ui.plagueBurn.rewards.commonOreHaulPlagueSystemReward","Ore","خام"
+"ui.plagueBurn.rewards.plaguedArmorPlagueSystemReward","Plagued Armor, Ember","درع موبوء، جمرة"
+"ui.plagueBurn.rewards.rareWeaponPlagueSystemReward","Enchanted Weapon, Gem","سلاح مسحور، جوهرة"
 "ui.plagueBurn.rewards.commonResearchPapersPlagueSystemReward","Research Paper","ورق أبحاث"
-"ui.plagueBurn.rewards.rareRingPlagueSystemReward","Random Ring",
-"ui.plagueBurn.rewards.uniqueWeaponPlagueSystemReward","Plagued Weapons",
-"ui.plagueBurn.rewards.commonToolPlagueSystemReward","Tool",
-"ui.hints.inLineHints.shortPlaceLute","Place Lute",
+"ui.plagueBurn.rewards.rareRingPlagueSystemReward","Random Ring","خاتم عشوائي"
+"ui.plagueBurn.rewards.uniqueWeaponPlagueSystemReward","Plagued Weapons","أسلحة موبوءة"
+"ui.plagueBurn.rewards.commonToolPlagueSystemReward","Tool","أداة"
+"ui.hints.inLineHints.shortPlaceLute","Place Lute","وضع العود"
 "ui.plagueBurn.rewards.uniqueSublimeEmberPlagueSystemReward","Sublime Ember","جمرة سامية"
-"ui.hints.inLineHints.shortCure","Cure",
-"ui.plagueBurn.rewards.plaguedOwnOfferingsPlagueSystemReward","Plagued Offering (Plagued)",
-"ui.plagueBurn.rewards.rareShieldPlagueSystemReward","Enchanted Shield, Ingot",
-"ui.plagueBurn.rewards.uniqueOwnOfferingsPlagueSystemReward","Plagued Offering (Unique)",
-"ui.plagueBurn.rewards.commonLarderPlagueSystemReward","Meat, Fish",
+"ui.hints.inLineHints.shortCure","Cure","علاج"
+"ui.plagueBurn.rewards.plaguedOwnOfferingsPlagueSystemReward","Plagued Offering (Plagued)","قربان موبوء (موبوء)"
+"ui.plagueBurn.rewards.rareShieldPlagueSystemReward","Enchanted Shield, Ingot","ترس مسحور، سبيكة"
+"ui.plagueBurn.rewards.uniqueOwnOfferingsPlagueSystemReward","Plagued Offering (Unique)","قربان موبوء (فريد)"
+"ui.plagueBurn.rewards.commonLarderPlagueSystemReward","Meat, Fish","لحم، سمك"
 "ui.plagueBurn.rewards.commonTwoBlanksPlagueSystemReward","Gear","العتاد"
-"ui.plagueBurn.rewards.rareArmorPlagueSystemReward","Enchanted Armor, Leather",
-"ui.hints.interactives.farming.scythe","Press [FarmingUseTool] to harvest ripe crops in a row. [FarmingCycleTool] to swap tool.",
-"ui.plagueBurn.rewards.plaguedEmberPouchPlagueSystemReward","Random Ember",
-"ui.hints.systems.hintDropBomb","[interact] Place bomb | [attack] Throw bomb",
-"ui.plagueBurn.rewards.plaguedTradeoffGemPlagueSystemReward","Black Pearl, Meteorite or Skull Gem",
-"ui.gesturesScreen.emoteSeveredHand","Severed Hand Sign",
-"ui.plagueBurn.rewards.uniqueThreePlaguedPiecesPlagueSystemReward","Plagued Gear",
-"ui.plagueBurn.rewards.uniqueEmberHoardPlagueSystemReward","Fallen Ember, Radiant Ember",
-"ui.plagueBurn.rewards.plaguedBlueprintsPlagueSystemReward","Blueprint, Ingot",
-"ui.plagueBurn.rewards.commonRawMaterialsPlagueSystemReward","Ore, Wood",
-"ui.plagueBurn.rewards.rareEnchantedGlovesPlagueSystemReward","Enchanted Gloves",
-"ui.hints.inLineHints.shortDropRemains","Drop Dismembered Remains",
-"ui.plagueBurn.rewards.plaguedWeaponPlagueSystemReward","Plagued Weapon, Gem",
+"ui.plagueBurn.rewards.rareArmorPlagueSystemReward","Enchanted Armor, Leather","درع مسحور، جلد"
+"ui.hints.interactives.farming.scythe","Press [FarmingUseTool] to harvest ripe crops in a row. [FarmingCycleTool] to swap tool.","اضغط على [FarmingUseTool] لحصاد المحاصيل الناضجة في صف. [FarmingCycleTool] لتبديل الأداة."
+"ui.plagueBurn.rewards.plaguedEmberPouchPlagueSystemReward","Random Ember","جمرة عشوائية"
+"ui.hints.systems.hintDropBomb","[interact] Place bomb | [attack] Throw bomb","[interact] وضع القنبلة | [attack] رمي القنبلة"
+"ui.plagueBurn.rewards.plaguedTradeoffGemPlagueSystemReward","Black Pearl, Meteorite or Skull Gem","لؤلؤة سوداء، نيزك أو جوهرة الجمجمة"
+"ui.gesturesScreen.emoteSeveredHand","Severed Hand Sign","إشارة اليد المبتورة"
+"ui.plagueBurn.rewards.uniqueThreePlaguedPiecesPlagueSystemReward","Plagued Gear","عتاد موبوء"
+"ui.plagueBurn.rewards.uniqueEmberHoardPlagueSystemReward","Fallen Ember, Radiant Ember","جمرة الساقطين، جمرة متألقة"
+"ui.plagueBurn.rewards.plaguedBlueprintsPlagueSystemReward","Blueprint, Ingot","مخطط، سبيكة"
+"ui.plagueBurn.rewards.commonRawMaterialsPlagueSystemReward","Ore, Wood","خام، خشب"
+"ui.plagueBurn.rewards.rareEnchantedGlovesPlagueSystemReward","Enchanted Gloves","قفازات مسحورة"
+"ui.hints.inLineHints.shortDropRemains","Drop Dismembered Remains","إلقاء الأشلاء المقطعة"
+"ui.plagueBurn.rewards.plaguedWeaponPlagueSystemReward","Plagued Weapon, Gem","سلاح موبوء، جوهرة"
 "ui.plagueBurn.rewards.commonAwakeningEmberPlagueSystemReward","Awakening Ember","جمرة الإيقاظ"
-"ui.plagueBurn.rewards.rareEnchantedCatalystPlagueSystemReward","Enchanted Catalyst",
-"ui.plagueBurn.rewards.commonEmberChancePlagueSystemReward","Fallen Ember, Armor Shard",
-"ui.plagueBurn.rewards.plaguedTornHuskPlagueSystemReward","Torn Husk, Torn Marrow",
+"ui.plagueBurn.rewards.rareEnchantedCatalystPlagueSystemReward","Enchanted Catalyst","محفّز سحري مسحور"
+"ui.plagueBurn.rewards.commonEmberChancePlagueSystemReward","Fallen Ember, Armor Shard","جمرة الساقطين، شظية درع"
+"ui.plagueBurn.rewards.plaguedTornHuskPlagueSystemReward","Torn Husk, Torn Marrow","قشرة المسوخ، نخاع المسوخ"
 "ui.plagueBurn.rewards.rareMediumExperiencePotionsPlagueSystemReward","Medium Experience Potion","جرعة خبرة متوسطة"
-"ui.plagueBurn.rewards.rareArsenalPlagueSystemReward","Bomb, Weapon Oil",
-"ui.plagueBurn.rewards.plaguedGemSetPlagueSystemReward","Random Gem",
-"ui.plagueBurn.rewards.rareBlueprintPlagueSystemReward","Blueprint",
+"ui.plagueBurn.rewards.rareArsenalPlagueSystemReward","Bomb, Weapon Oil","قنبلة، زيت سلاح"
+"ui.plagueBurn.rewards.plaguedGemSetPlagueSystemReward","Random Gem","جوهرة عشوائية"
+"ui.plagueBurn.rewards.rareBlueprintPlagueSystemReward","Blueprint","مخطط"
 "ui.plagueBurn.rewards.plaguedCorruptingEmberPlagueSystemReward","Corrupting Ember","جمرة الإفساد"
-"ui.plagueBurn.rewards.plaguedDualWieldPlagueSystemReward","Plagued Dual-Wield Weapon",
+"ui.plagueBurn.rewards.plaguedDualWieldPlagueSystemReward","Plagued Dual-Wield Weapon","سلاح موبوء للاستخدام المزدوج"
 "ui.plagueBurn.rewards.rareAwakeningEmbersPlagueSystemReward","Awakening Ember","جمرة الإيقاظ"
-"ui.plagueBurn.rewards.uniqueClearGemPairPlagueSystemReward","Clear Gem",
-"ui.common.fertilizerRemaining","{0} ({1}/{2} remaining)",
-"ui.plagueBurn.rewards.commonHerbsAndRootsPlagueSystemReward","Root",
-"ui.plagueBurn.rewards.commonLooseGemPlagueSystemReward","Random Gem",
-"ui.plagueBurn.rewards.commonThreadPlagueSystemReward","Thread",
-"ui.plagueBurn.rewards.commonTinkeringPlagueSystemReward","Monster Parts, Thread",
-"ui.plagueBurn.rewards.plaguedTwoPiecesPlagueSystemReward","Plagued Gear",
-"ui.plagueBurn.rewards.rareEnchantedPantsPlagueSystemReward","Enchanted Pants",
-"ui.plagueBurn.rewards.plaguedOffHandPlagueSystemReward","Plagued Off-Hand",
-"ui.plagueBurn.rewards.rareEnchantedDualWieldPlagueSystemReward","Enchanted Dual-Wield Weapon",
-"ui.plagueBurn.rewards.commonOwnOfferingsPlagueSystemReward","Plagued Offering (Common)",
-"ui.plagueBurn.rewards.rareShardCachePlagueSystemReward","Armor Shard, Weapon Shard",
-"ui.plagueBurn.rewards.rareOwnOfferingsPlagueSystemReward","Plagued Offering (Rare)",
-"ui.plagueBurn.rewards.rareEnchantedPlateArmorPlagueSystemReward","Enchanted Plate Armor",
+"ui.plagueBurn.rewards.uniqueClearGemPairPlagueSystemReward","Clear Gem","جوهرة نقية"
+"ui.common.fertilizerRemaining","{0} ({1}/{2} remaining)","{0} (المتبقي {1}/{2})"
+"ui.plagueBurn.rewards.commonHerbsAndRootsPlagueSystemReward","Root","جذر"
+"ui.plagueBurn.rewards.commonLooseGemPlagueSystemReward","Random Gem","جوهرة عشوائية"
+"ui.plagueBurn.rewards.commonThreadPlagueSystemReward","Thread","خيط"
+"ui.plagueBurn.rewards.commonTinkeringPlagueSystemReward","Monster Parts, Thread","أجزاء وحوش، خيط"
+"ui.plagueBurn.rewards.plaguedTwoPiecesPlagueSystemReward","Plagued Gear","عتاد موبوء"
+"ui.plagueBurn.rewards.rareEnchantedPantsPlagueSystemReward","Enchanted Pants","سروال مسحور"
+"ui.plagueBurn.rewards.plaguedOffHandPlagueSystemReward","Plagued Off-Hand","عتاد يد ثانوية موبوء"
+"ui.plagueBurn.rewards.rareEnchantedDualWieldPlagueSystemReward","Enchanted Dual-Wield Weapon","سلاح مسحور للاستخدام المزدوج"
+"ui.plagueBurn.rewards.commonOwnOfferingsPlagueSystemReward","Plagued Offering (Common)","قربان موبوء (شائع)"
+"ui.plagueBurn.rewards.rareShardCachePlagueSystemReward","Armor Shard, Weapon Shard","شظية درع، شظية سلاح"
+"ui.plagueBurn.rewards.rareOwnOfferingsPlagueSystemReward","Plagued Offering (Rare)","قربان موبوء (نادر)"
+"ui.plagueBurn.rewards.rareEnchantedPlateArmorPlagueSystemReward","Enchanted Plate Armor","درع صفائح مسحور"
 "ui.plagueBurn.rewards.uniqueRadiantPairPlagueSystemReward","Radiant Ember","جمرة متألقة"
-"ui.plagueBurn.rewards.commonForagingPlagueSystemReward","Stone, Plants",
-"ui.plagueBurn.rewards.plaguedVoidAndFallenPlagueSystemReward","Void Ember, Fallen Ember",
-"ui.plagueBurn.rewards.plaguedHelmPlagueSystemReward","Plagued Helm",
-"ui.hints.inLineHints.shortCureCrop","Cure {0}",
+"ui.plagueBurn.rewards.commonForagingPlagueSystemReward","Stone, Plants","حجر، نباتات"
+"ui.plagueBurn.rewards.plaguedVoidAndFallenPlagueSystemReward","Void Ember, Fallen Ember","جمرة الفراغ، جمرة الساقطين"
+"ui.plagueBurn.rewards.plaguedHelmPlagueSystemReward","Plagued Helm","خوذة موبوءة"
+"ui.hints.inLineHints.shortCureCrop","Cure {0}","علاج {0}"
 "ui.plagueBurn.rewards.uniqueSublimePairPlagueSystemReward","Sublime Ember","جمرة سامية"
 "ui.plagueBurn.rewards.rareFeastPlagueSystemReward","Succulent Feast","وليمة شهية"
-"ui.hints.inLineHints.shortHarvestCrop","Harvest {0}",
-"ui.plagueBurn.rewards.plaguedAndEnchantedPlagueSystemReward","Plagued Gear, Enchanted Gear",
-"ui.plagueBurn.rewards.rareEnchantedOffHandPlagueSystemReward","Enchanted Off-Hand",
+"ui.hints.inLineHints.shortHarvestCrop","Harvest {0}","حصاد {0}"
+"ui.plagueBurn.rewards.plaguedAndEnchantedPlagueSystemReward","Plagued Gear, Enchanted Gear","عتاد موبوء، عتاد مسحور"
+"ui.plagueBurn.rewards.rareEnchantedOffHandPlagueSystemReward","Enchanted Off-Hand","عتاد يد ثانوية مسحور"
 "ui.plagueBurn.rewards.plaguedObsidianPlagueSystemReward","Ingot","سبيكة"
-"ui.hints.interactives.farming.wateringCan","Press [FarmingUseTool] to water soil. [FarmingCycleTool] to swap tool.",
+"ui.hints.interactives.farming.wateringCan","Press [FarmingUseTool] to water soil. [FarmingCycleTool] to swap tool.","اضغط على [FarmingUseTool] لسقي التربة. [FarmingCycleTool] لتبديل الأداة."
 "ui.plagueBurn.rewards.commonTornSinewPlagueSystemReward","Torn Sinew","عصب المسوخ"
-"ui.plagueBurn.rewards.uniqueClearGemPlagueSystemReward","Clear Gem",
-"ui.plagueBurn.rewards.rareCommonOfferingPlagueSystemReward","Plagued Offering (Common)",
-"ui.hints.interactives.farming.hoe","Press [FarmingUseTool] to till soil. Press [FarmingRemoveOrUntill] to un-till it. [FarmingCycleTool] to swap tool.",
-"ui.plagueBurn.rewards.rareEnchantedOneHanderPlagueSystemReward","Enchanted One-Handed Weapon",
-"ui.plagueBurn.rewards.commonProvisionsPlagueSystemReward","Food, Potion",
-"ui.plagueBurn.rewards.plaguedLightArmorPlagueSystemReward","Plagued Cloth or Leather Armor",
-"ui.plagueBurn.rewards.rareTornMarrowPlagueSystemReward","Torn Marrow, Torn Sinew",
-"ui.plagueBurn.rewards.plaguedGearPlagueSystemReward","Plagued Gear, Ember",
-"ui.plagueBurn.rewards.uniqueTwoHandedWeaponPlagueSystemReward","Unique Two-Handed Weapon",
-"ui.plagueBurn.rewards.rareEnchantedLeatherArmorPlagueSystemReward","Enchanted Leather Armor",
-"ui.plagueBurn.rewards.uniqueOffHandPlagueSystemReward","Unique Off-Hand",
-"ui.loadingScreenHints.insight","As you explore, you gain Insight, which can be spent on Traits and Runes to progress your class.",
-"ui.classes.gainClassTrait","Gain {0}",
-"ui.classes.traitTierUnlockedClassListAnd","{0} and {1}",
-"ui.hints.housing.cycleSelection","{0} Cycle",
-"ui.settings.controls.bindingsSaveFailed","Save Failed",
-"ui.common.runeArchetypeAimed","Aimed",
-"ui.classes.traitTierUnlockedCta","Check the Class screen",
-"ui.classes.traitTierUnlockedTitle","{0} Tier {1}",
-"ui.mainMenu.openExternalUrl","Are you sure you want to open the following URL?\n{0}",
-"ui.classes.traitTierUnlockedSubtitle","New Traits Available",
-"ui.loadingScreenHints.farming","Use Willem's Farm or a farm house to grow your own crops and build a farm!",
-"ui.loadingScreenHints.compendium","If you miss a hint or tutorial, you can revisit it at any time via the Compendium in the main menu.",
-"ui.classes.traitTierUnlockedDescription","{1} can now purchase Tier {0} traits.",
-"ui.settings.controls.bindingsSavedSuccessfully","Bindings Saved Successfully",
-"ui.loadingScreenHints.classWeapons","Every time you equip a weapon, it changes what class you are.",
-"ui.loadingScreenHints.questLog","You can keep track of all the different quests, bounties, and challenges you have undertaken by checking your quest log in the Activities menu.",
-"ui.common.PS5ReconnectGamepad","Please reconnect DualSense™ wireless controller",
-"ui.loadingScreenHints.questsOnMap","New quests are constantly emerging all over Isola Sacra. You can discover new quests by checking your map at any time.",
-"ui.inventory.classBindingText","Class Binding",
-"ui.inventory.requiredCraftingStation","Required crafting station:",
-"ui.bagScreen.bagsUpgraded","Your bags are fully upgraded.",
-"ui.scribe.disassembleFeedbackLowTierTable","{0} needed to transcribe this item.",
+"ui.plagueBurn.rewards.uniqueClearGemPlagueSystemReward","Clear Gem","جوهرة نقية"
+"ui.plagueBurn.rewards.rareCommonOfferingPlagueSystemReward","Plagued Offering (Common)","قربان موبوء (شائع)"
+"ui.hints.interactives.farming.hoe","Press [FarmingUseTool] to till soil. Press [FarmingRemoveOrUntill] to un-till it. [FarmingCycleTool] to swap tool.","اضغط على [FarmingUseTool] لحرث التربة. اضغط على [FarmingRemoveOrUntill] لإلغاء حراثتها. [FarmingCycleTool] لتبديل الأداة."
+"ui.plagueBurn.rewards.rareEnchantedOneHanderPlagueSystemReward","Enchanted One-Handed Weapon","سلاح مسحور بيد واحدة"
+"ui.plagueBurn.rewards.commonProvisionsPlagueSystemReward","Food, Potion","طعام، جرعة"
+"ui.plagueBurn.rewards.plaguedLightArmorPlagueSystemReward","Plagued Cloth or Leather Armor","درع قماش أو جلد موبوء"
+"ui.plagueBurn.rewards.rareTornMarrowPlagueSystemReward","Torn Marrow, Torn Sinew","نخاع المسوخ، عصب المسوخ"
+"ui.plagueBurn.rewards.plaguedGearPlagueSystemReward","Plagued Gear, Ember","عتاد موبوء، جمرة"
+"ui.plagueBurn.rewards.uniqueTwoHandedWeaponPlagueSystemReward","Unique Two-Handed Weapon","سلاح فريد بكلتا اليدين"
+"ui.plagueBurn.rewards.rareEnchantedLeatherArmorPlagueSystemReward","Enchanted Leather Armor","درع جلدي مسحور"
+"ui.plagueBurn.rewards.uniqueOffHandPlagueSystemReward","Unique Off-Hand","عتاد يد ثانوية فريد"
+"ui.loadingScreenHints.insight","As you explore, you gain Insight, which can be spent on Traits and Runes to progress your class.","كلما استكشفت، اكتسبت البصيرة، التي يمكن إنفاقها على السمات والرون للتقدم في فئتك."
+"ui.classes.gainClassTrait","Gain {0}","اكتساب {0}"
+"ui.classes.traitTierUnlockedClassListAnd","{0} and {1}","{0} و{1}"
+"ui.hints.housing.cycleSelection","{0} Cycle","{0} تبديل"
+"ui.settings.controls.bindingsSaveFailed","Save Failed","فشل الحفظ"
+"ui.common.runeArchetypeAimed","Aimed","مُصوَّب"
+"ui.classes.traitTierUnlockedCta","Check the Class screen","تفقّد شاشة الفئة"
+"ui.classes.traitTierUnlockedTitle","{0} Tier {1}","{0} المستوى {1}"
+"ui.mainMenu.openExternalUrl","Are you sure you want to open the following URL?\n{0}","هل أنت متأكد من أنك تريد فتح الرابط التالي؟\n{0}"
+"ui.classes.traitTierUnlockedSubtitle","New Traits Available","سمات جديدة متاحة"
+"ui.loadingScreenHints.farming","Use Willem's Farm or a farm house to grow your own crops and build a farm!","استخدم مزرعة ويليم أو بيت مزرعة لزراعة محاصيلك الخاصة وبناء مزرعة!"
+"ui.loadingScreenHints.compendium","If you miss a hint or tutorial, you can revisit it at any time via the Compendium in the main menu.","إن فاتك تلميح أو درس تعليمي، يمكنك العودة إليه في أي وقت عبر الموسوعة في القائمة الرئيسية."
+"ui.classes.traitTierUnlockedDescription","{1} can now purchase Tier {0} traits.","يمكن لـ{1} الآن شراء سمات المستوى {0}."
+"ui.settings.controls.bindingsSavedSuccessfully","Bindings Saved Successfully","تم حفظ التعيينات بنجاح"
+"ui.loadingScreenHints.classWeapons","Every time you equip a weapon, it changes what class you are.","في كل مرة تجهّز فيها سلاحاً، تتغير فئتك."
+"ui.loadingScreenHints.questLog","You can keep track of all the different quests, bounties, and challenges you have undertaken by checking your quest log in the Activities menu.","يمكنك تتبع جميع المهام ومهمات التعقب والتحديات التي خضتها عبر سجل المهام في قائمة الأنشطة."
+"ui.common.PS5ReconnectGamepad","Please reconnect DualSense™ wireless controller","يرجى إعادة توصيل وحدة التحكم اللاسلكية DualSense™"
+"ui.loadingScreenHints.questsOnMap","New quests are constantly emerging all over Isola Sacra. You can discover new quests by checking your map at any time.","تظهر مهام جديدة باستمرار في جميع أنحاء إيسولا ساكرا. يمكنك اكتشاف مهام جديدة بتفقد خريطتك في أي وقت."
+"ui.inventory.classBindingText","Class Binding","مرتبط بالفئة"
+"ui.inventory.requiredCraftingStation","Required crafting station:","محطة الصناعة المطلوبة:"
+"ui.bagScreen.bagsUpgraded","Your bags are fully upgraded.","حقائبك مرقّاة بالكامل."
+"ui.scribe.disassembleFeedbackLowTierTable","{0} needed to transcribe this item.","يلزم {0} لنسخ هذا العنصر."
 "ui.playerMenu.plagueIchor.journal.rivenTwinsPlagueIchor.ResearchNotes","Weeks have passed and my crows bring only grave tidings, or none at all. If the Cerim are out there, they do not reply. 
 
 The Watcher of Harthe claims most of the afflicted simply perish. Only a wretched few are twisted into monstrosities – what we now call the Torn. Is it random, or does the plague preserve only the worst among us? 
 
-What comfort can I take from that when my very dreams are haunted by the plague? Dreams that twist and break into my waking hours, as though Torn themselves...",
-"ui.vendors.buyback","Buyback",
-"ui.playerMenu.plagueIchor.researchIchor","Research Ichor",
+What comfort can I take from that when my very dreams are haunted by the plague? Dreams that twist and break into my waking hours, as though Torn themselves...","مرت أسابيع ولا تحمل غرباني إلا أخباراً قاتمة، أو لا تحمل شيئاً على الإطلاق. إن كان السيريم في مكان ما هناك، فهم لا يجيبون. 
+
+يزعم مراقب هارث أن معظم المصابين يهلكون ببساطة. ولا يتحول إلى مسوخ سوى قلة تعيسة، ما نسميه الآن المسوخ. أهو أمر عشوائي، أم أن الوباء لا يُبقي إلا على أسوأنا؟ 
+
+وأي عزاء أجده في ذلك وأحلامي ذاتها يطاردها الوباء؟ أحلام تلتوي وتتسلل إلى ساعات يقظتي، كأنها هي نفسها من المسوخ..."
+"ui.vendors.buyback","Buyback","إعادة الشراء"
+"ui.playerMenu.plagueIchor.researchIchor","Research Ichor","بحث الإيكور"
 "ui.playerMenu.plagueIchor.journal.caretakerPlagueIchor.ResearchNotes","The Cerim's return is like an ammoniac. I feel as though I've woken from a deep slumber. If desperate messages sent by crow can find their mark on distant shores... then perhaps hope is not lost. But how does the Pestilence travel? 
 
 By blood, by touch, by taste? In the case of the Dasha Caretaker, the plague was not felt, but heard. The way it called to those people through the forest – it reminds me of the Whispers of the Cerim, their Untold. 
 
-If the plague’s spread is not bound to flesh alone, then what is the risk to the realm? Could it cross the ocean merely on a breath of wind?",
-"ui.tavernGames.turnScore","Turn score: {0}",
-"ui.tavernGames.leaveStay","Stay",
-"ui.stats.lightningResistanceBonus","Lightning Resistance Bonus",
-"ui.stats.rangedDamageBonus","Ranged Bonus",
-"ui.classScreen.noOffhandEquipped","No Offhand Equipped",
-"ui.plagueBurn.tornEffigyOfferingRequired","A Torn Effigy can be offered to summon the Pestilence",
-"ui.tavernGames.playerName","You",
-"ui.tavernGames.headlineRound","Round {0}",
-"ui.tavernGames.roll","Roll",
-"ui.tavernGames.scoreCaptionPoints","Points",
-"ui.compendium.encounters.easyDifficulty","Easy",
-"ui.stats.FireDamageBonus","Fire Bonus",
-"ui.stats.IceDamageBonus","Ice Bonus",
-"ui.plagueBurn.tornEffigySummonsOutbreak","Torn Effigy can be offered to summon the Pestilence in a random location",
-"ui.stats.physicalDamageBonus","Physical Bonus",
-"ui.classScreen.offhandWeaponRunes","Offhand Weapon Runes",
-"ui.tavernGames.statusHostTurn","{0}'s turn",
-"ui.stats.innateFocus","Innate Focus",
+If the plague’s spread is not bound to flesh alone, then what is the risk to the realm? Could it cross the ocean merely on a breath of wind?","عودة السيريم كالنشادر في الأنف. أشعر كأنني استيقظت من سبات عميق. إن استطاعت الرسائل اليائسة المرسلة مع الغربان أن تبلغ وجهتها على شواطئ بعيدة... فلعل الأمل لم يضع بعد. لكن كيف ينتقل الوباء؟ 
+
+بالدم، أم باللمس، أم بالتذوق؟ في حالة راعي الداشا، لم يُحَسّ الوباء بل سُمع. الطريقة التي نادى بها أولئك الناس عبر الغابة تذكّرني بهمسات السيريم، بـ«المسكوت عنه» لديهم. 
+
+إن لم يكن انتشار الوباء مقيداً باللحم وحده، فما الخطر على المملكة؟ أيمكنه عبور المحيط على مجرد نسمة ريح؟"
+"ui.tavernGames.turnScore","Turn score: {0}","نقاط الدور: {0}"
+"ui.tavernGames.leaveStay","Stay","البقاء"
+"ui.stats.lightningResistanceBonus","Lightning Resistance Bonus","مكافأة مقاومة الصواعق"
+"ui.stats.rangedDamageBonus","Ranged Bonus","مكافأة الضرر بعيد المدى"
+"ui.classScreen.noOffhandEquipped","No Offhand Equipped","لا يوجد عتاد يد ثانوية مجهز"
+"ui.plagueBurn.tornEffigyOfferingRequired","A Torn Effigy can be offered to summon the Pestilence","يمكن تقديم تمثال المسوخ لاستدعاء الوباء"
+"ui.tavernGames.playerName","You","أنت"
+"ui.tavernGames.headlineRound","Round {0}","الجولة {0}"
+"ui.tavernGames.roll","Roll","رمي"
+"ui.tavernGames.scoreCaptionPoints","Points","النقاط"
+"ui.compendium.encounters.easyDifficulty","Easy","سهل"
+"ui.stats.FireDamageBonus","Fire Bonus","مكافأة النار"
+"ui.stats.IceDamageBonus","Ice Bonus","مكافأة الجليد"
+"ui.plagueBurn.tornEffigySummonsOutbreak","Torn Effigy can be offered to summon the Pestilence in a random location","يمكن تقديم تمثال المسوخ لاستدعاء الوباء في موقع عشوائي"
+"ui.stats.physicalDamageBonus","Physical Bonus","المكافأة الجسدية"
+"ui.classScreen.offhandWeaponRunes","Offhand Weapon Runes","رون سلاح اليد الثانوية"
+"ui.tavernGames.statusHostTurn","{0}'s turn","دور {0}"
+"ui.stats.innateFocus","Innate Focus","التركيز الفطري"
 "ui.compendium.encounters.normalDifficulty","Normal","عادي"
-"ui.stats.backstabDamage","Backstab Damage",
-"ui.coresScreen.unlockConfirmation","Do you want to unlock {0}?",
-"ui.stats.PlagueDamageBonus","Plague Bonus",
-"ui.crucible.statueContributionMenu.offeringConfirmation","Offer {0} to open the pool to this trial?",
-"ui.tavernGames.opponentFallback","Opponent",
-"ui.tavernGames.headlineTurn","Turn {0} of {1}",
-"ui.crucible.statueContributionMenu.selectOffering","Select an Offering",
+"ui.stats.backstabDamage","Backstab Damage","ضرر الطعنة الخلفية"
+"ui.coresScreen.unlockConfirmation","Do you want to unlock {0}?","هل تريد فتح {0}؟"
+"ui.stats.PlagueDamageBonus","Plague Bonus","مكافأة الوباء"
+"ui.crucible.statueContributionMenu.offeringConfirmation","Offer {0} to open the pool to this trial?","تقديم {0} لفتح المجموعة لهذه المحنة؟"
+"ui.tavernGames.opponentFallback","Opponent","الخصم"
+"ui.tavernGames.headlineTurn","Turn {0} of {1}","الدور {0} من {1}"
+"ui.crucible.statueContributionMenu.selectOffering","Select an Offering","اختر قرباناً"
 "ui.playerMenu.plagueIchor.journal.darakPlagueIchor.ResearchNotes","The clerics of Blackhewn once said of all living entities: “Greater Beings behold the Past and Future. Lesser Beings only what their Eyes may perceive.” 
 
 But what do the Torn perceive? Is their mind truly lost, or just adrift in a storm of memories? Are they tormented by pain, or by their past? 
 
-Perhaps no less than my own. The Cerim… I sought them, didn't I? Or was that just another trick of the mind? Did I dream them too?",
-"ui.stats.dodgeWindowBonus","Dodge Window Bonus",
-"ui.tavernGames.statusRolling","Rolling",
-"ui.stats.staggerDamage","Stagger Damage",
-"ui.repairScreen.notEnoughMoneyRepairEquipped","Not enough money to repair equipped for {0}{1}{2}.",
-"ui.stats.plagueResistanceBonus","Plague Resistance Bonus",
-"ui.plagueBurn.tornEffigyAbortsEscalation","Offer a Torn Effigy to abort the current Escalation and start a new one",
-"ui.tavernGames.resultWon","You won the pot",
+Perhaps no less than my own. The Cerim… I sought them, didn't I? Or was that just another trick of the mind? Did I dream them too?","قال كهنة بلاك-هيون ذات يوم عن جميع الكائنات الحية: «الكائنات العليا تبصر الماضي والمستقبل، والكائنات الدنيا لا تبصر إلا ما تدركه أعينها.» 
+
+لكن ماذا يبصر المسوخ؟ أعقولهم ضائعة حقاً، أم أنها تائهة فحسب في عاصفة من الذكريات؟ أيعذبهم الألم، أم ماضيهم؟ 
+
+ربما لا يقل عذابهم عن عذابي. السيريم... بحثت عنهم، أليس كذلك؟ أم كانت تلك خدعة أخرى من خدع العقل؟ أتراني حلمت بهم أيضاً؟"
+"ui.stats.dodgeWindowBonus","Dodge Window Bonus","مكافأة نافذة التفادي"
+"ui.tavernGames.statusRolling","Rolling","جارٍ الرمي"
+"ui.stats.staggerDamage","Stagger Damage","ضرر الترنح"
+"ui.repairScreen.notEnoughMoneyRepairEquipped","Not enough money to repair equipped for {0}{1}{2}.","لا يوجد مال كافٍ لإصلاح المجهز مقابل {0}{1}{2}."
+"ui.stats.plagueResistanceBonus","Plague Resistance Bonus","مكافأة مقاومة الوباء"
+"ui.plagueBurn.tornEffigyAbortsEscalation","Offer a Torn Effigy to abort the current Escalation and start a new one","قدّم تمثال المسوخ لإيقاف التصاعد الحالي وبدء تصاعد جديد"
+"ui.tavernGames.resultWon","You won the pot","فزت بالرهان"
 "ui.scribe.research","Research","بحث"
-"ui.plagueBurn.noOutbreakCanStart","The pestilence can't currently be summoned in any other location",
-"ui.stats.staggerResistance","Stagger Resistance",
-"ui.classScreen.slotted","Slotted",
-"ui.stats.blockPoise","Block Poise",
-"ui.builderProjects.Constructing","Constructing…",
-"ui.scribe.disassemble","Transcribe",
-"ui.activityScreen.bountyOutbreakOutprioritized","This Bounty is not available because there is currently a Pestilence Outbreak active in the same area: {0}",
-"ui.stats.staminaCostParry","Parry Cost",
-"ui.stats.offenseHeader","Offense",
-"ui.tavernGames.detailPlayerShuts","You shut, {0} opens",
-"ui.tavernGames.rollDice","Roll {0} dice",
+"ui.plagueBurn.noOutbreakCanStart","The pestilence can't currently be summoned in any other location","لا يمكن استدعاء الوباء حالياً في أي موقع آخر"
+"ui.stats.staggerResistance","Stagger Resistance","مقاومة الترنح"
+"ui.classScreen.slotted","Slotted","مركّب"
+"ui.stats.blockPoise","Block Poise","ثبات الصد"
+"ui.builderProjects.Constructing","Constructing…","قيد البناء…"
+"ui.scribe.disassemble","Transcribe","نسخ"
+"ui.activityScreen.bountyOutbreakOutprioritized","This Bounty is not available because there is currently a Pestilence Outbreak active in the same area: {0}","مهمة التعقب هذه غير متاحة لوجود تفشٍّ للوباء نشط حالياً في المنطقة نفسها: {0}"
+"ui.stats.staminaCostParry","Parry Cost","تكلفة الصد المتقن"
+"ui.stats.offenseHeader","Offense","الهجوم"
+"ui.tavernGames.detailPlayerShuts","You shut, {0} opens","أنت تغلق، و{0} يفتح"
+"ui.tavernGames.rollDice","Roll {0} dice","رمي {0} نرد"
 "ui.common.armors","Armors","الدروع"
-"ui.fasttravelscreen.currentCategoryWhispers","{0} Whispers",
-"ui.tavernGames.resultHostWon","{0} won",
-"ui.tavernGames.bank","Bank {0}",
-"ui.tavernGames.headlineFirstTo","First to {0}",
+"ui.fasttravelscreen.currentCategoryWhispers","{0} Whispers","همسات {0}"
+"ui.tavernGames.resultHostWon","{0} won","فاز {0}"
+"ui.tavernGames.bank","Bank {0}","حفظ {0}"
+"ui.tavernGames.headlineFirstTo","First to {0}","الأول إلى {0}"
 "ui.playerMenu.plagueIchor.journal.plagueBearPlagueIchor.ResearchNotes","Too long have I neglected this journal. If the Cerim can find their way to Sacra, then I must find my own with pen and parchment.   
 
 An ancient text from below the rookery - perhaps a Watcher in the time of the Embrace - writes that the Pestilence ""spoyles each Vessel after its own Kynde."" Man into monstrous man, beast into monstrous beast. But here, woman and beast were not spoiled apart. They were made one.
 
 Could that be the plague's true work... Not to destroy us, but to gather us in? 
 
-And if it can do this with two creatures, why not a hundred? A thousand? ",
-"ui.bagScreen.bagUpgradeaAcquired","Acquired Upgrades {0}",
-"ui.playerMenu.plagueIchor.claimCore","Claim Core",
-"ui.tavernGames.shutTiles","Shut {0}",
+And if it can do this with two creatures, why not a hundred? A thousand? ","أهملت هذه اليوميات زمناً طويلاً. إن استطاع السيريم أن يجدوا طريقهم إلى ساكرا، فعليّ أن أجد طريقي بالقلم والرق.   
+
+نص قديم من أسفل برج الغربان، ربما كتبه مراقب في زمن عناق الإله، يقول إن الوباء «يُفسِد كلَّ وعاءٍ على شاكلةِ جنسه». الإنسان إلى إنسان مسخ، والوحش إلى وحش مسخ. لكن هنا، لم تُفسَد المرأة والوحش كلٌّ على حدة. بل صُيِّرا واحداً.
+
+أيمكن أن يكون هذا عمل الوباء الحقيقي... لا أن يدمرنا، بل أن يجمعنا في كيان واحد؟ 
+
+وإن كان قادراً على فعل ذلك بمخلوقين، فلِمَ لا بمئة؟ بألف؟ "
+"ui.bagScreen.bagUpgradeaAcquired","Acquired Upgrades {0}","الترقيات المكتسبة {0}"
+"ui.playerMenu.plagueIchor.claimCore","Claim Core","المطالبة بالنواة"
+"ui.tavernGames.shutTiles","Shut {0}","إغلاق {0}"
 "ui.playerMenu.plagueIchor.journal.warrickPlagueIchor.ResearchNotes","The Pestilence... No longer can they deny its return. 
 
 If the Pestilence is left unchecked, will the afflicted ever cease growing? In the Torn, we see monsters. But perhaps to the plague, they are only children.
 
 I have seen them with my own eyes atop the walls. But I cannot remember now... The words slip through my fingers...
 
-I will send crows far and wide seeking the salvation spoken of in parchments. The Cerim. If one legend can be true, then so too can another...",
-"ui.map.track","Track",
+I will send crows far and wide seeking the salvation spoken of in parchments. The Cerim. If one legend can be true, then so too can another...","الوباء... لم يعد بإمكانهم إنكار عودته. 
+
+إن تُرك الوباء دون رادع، أيتوقف المصابون يوماً عن النمو؟ نرى في المسوخ وحوشاً. لكن ربما هم في نظر الوباء مجرد أطفال.
+
+رأيتهم بعينيّ فوق الأسوار. لكنني لا أستطيع التذكر الآن... الكلمات تتسرب من بين أصابعي...
+
+سأرسل الغربان في كل اتجاه بحثاً عن الخلاص الذي تتحدث عنه المخطوطات. السيريم. إن صحّت أسطورة، فقد تصح أخرى أيضاً..."
+"ui.map.track","Track","تتبّع"
 "ui.common.selectQuestion","Select","اختر"
-"ui.tavernGames.scoreCaptionTiles","Tiles",
-"ui.tavernGames.leaveConfirm","Leave the table? You will forfeit your wager.",
+"ui.tavernGames.scoreCaptionTiles","Tiles","البلاطات"
+"ui.tavernGames.leaveConfirm","Leave the table? You will forfeit your wager.","مغادرة الطاولة؟ ستخسر رهانك."
 "ui.common.unknownRecipe","???","؟؟؟"
-"ui.tavernGames.statusSeating","Taking your seat",
-"ui.tavernGames.keepDice","Keep {0} for {1}",
-"ui.stats.spellDamageBonus","Rune Spell Bonus",
-"ui.stats.iceResistanceBonus","Ice Resistance Bonus",
-"ui.stats.armorPenetration","Armor Penetration",
-"ui.common.discoverRecipes","Learn Recipes",
-"ui.compendium.encounters.subHeader","Challenge unlocked bosses by offering the plague materials.",
-"ui.tavernGames.statusCoinFlip","Flipping for the first turn",
-"ui.vendors.stock","Stock",
-"ui.bagScreen.bagUpgrade","Bag Upgrade",
-"ui.scribe.disassembleItem","Transcribe",
-"ui.researchRecipes.plusIngredients","+ Ingredients",
-"ui.crucible.roguelike.name","Roguelike",
-"ui.builderProjects.Unlocks","Unlocks",
-"ui.common.tradeTheseIngredients","Trade ingredients to learn recipe?",
-"ui.stats.staminaAttackCost","Attack Cost",
-"ui.activityscreen.bountyNuggetOutrprioritized","This Bounty is not available because there is currently a quest active in the same area: {0}",
-"ui.mending.mendItem","Mend",
-"ui.classScreen.traitUtilityAugment","[!sClassUtility]utility[/s] / [!sClassAugment]ascension[/s]",
+"ui.tavernGames.statusSeating","Taking your seat","جارٍ الجلوس"
+"ui.tavernGames.keepDice","Keep {0} for {1}","الاحتفاظ بـ{0} مقابل {1}"
+"ui.stats.spellDamageBonus","Rune Spell Bonus","مكافأة تعاويذ الرون"
+"ui.stats.iceResistanceBonus","Ice Resistance Bonus","مكافأة مقاومة الجليد"
+"ui.stats.armorPenetration","Armor Penetration","اختراق الدروع"
+"ui.common.discoverRecipes","Learn Recipes","تعلّم الوصفات"
+"ui.compendium.encounters.subHeader","Challenge unlocked bosses by offering the plague materials.","تحدَّ الزعماء المفتوحين بتقديم مواد الوباء قرباناً."
+"ui.tavernGames.statusCoinFlip","Flipping for the first turn","رمي العملة لتحديد الدور الأول"
+"ui.vendors.stock","Stock","المخزون"
+"ui.bagScreen.bagUpgrade","Bag Upgrade","ترقية الحقيبة"
+"ui.scribe.disassembleItem","Transcribe","نسخ"
+"ui.researchRecipes.plusIngredients","+ Ingredients","+ المكونات"
+"ui.crucible.roguelike.name","Roguelike","روغ لايك"
+"ui.builderProjects.Unlocks","Unlocks","يفتح"
+"ui.common.tradeTheseIngredients","Trade ingredients to learn recipe?","مقايضة المكونات لتعلّم الوصفة؟"
+"ui.stats.staminaAttackCost","Attack Cost","تكلفة الهجوم"
+"ui.activityscreen.bountyNuggetOutrprioritized","This Bounty is not available because there is currently a quest active in the same area: {0}","مهمة التعقب هذه غير متاحة لوجود مهمة نشطة حالياً في المنطقة نفسها: {0}"
+"ui.mending.mendItem","Mend","إصلاح"
+"ui.classScreen.traitUtilityAugment","[!sClassUtility]utility[/s] / [!sClassAugment]ascension[/s]","[!sClassUtility]مساعدة[/s] / [!sClassAugment]ارتقاء[/s]"
 "ui.playerMenu.plagueIchor.journal.wingedBroodPlagueIchor.ResearchNotes","Wings enough to cross any sea... and yet the Brood never leave.
 
 The Mountain Gate holds back the plague, this much we know – an ancient edifice of the Cerim, its construction wholly unfathomable.
 
 But was it the physical gate that bound them within? Or some arcane protection it summoned? 
 
-Now with the Gate fallen, is there something else... Something deep beneath Caylen, that still calls them home...",
+Now with the Gate fallen, is there something else... Something deep beneath Caylen, that still calls them home...","أجنحة تكفي لعبور أي بحر... ومع ذلك لا ترحل السلالة أبداً.
+
+بوابة الجبل تحبس الوباء، هذا ما نعرفه، صرح قديم من صنع السيريم، بناؤه عصيّ على الفهم تماماً.
+
+لكن أكانت البوابة المادية هي ما حبسها في الداخل؟ أم حماية سحرية غامضة استدعتها؟ 
+
+والآن وقد سقطت البوابة، أهناك شيء آخر... شيء في أعماق كايلن، ما زال يناديها إلى موطنها..."
 "ui.runeScreen.utilityName","Utility","المساعدة"
-"ui.compendium.encounters.possibleRewards","Possible rewards",
-"ui.repairScreen.notEnoughMoneyRepairAll","Not enough money to repair all for {0}{1}{2}.",
-"ui.common.discover","Learn",
-"ui.common.ownedTriat","Owned",
-"ui.tavernGames.leaveTable","Leave table",
-"ui.repairScreen.helperToolMessageAfterAnvil","Mend damaged tools at an [!sHighlight]Anvil[/s] before they [!sHighlight]break[/s].",
-"ui.tavernGames.openTiles","Open {0}",
-"ui.stats.LightingDamageBonus","Lighting Bonus",
-"ui.tavernGames.scoreCaptionLeftOpen","Left open",
-"ui.plagueBurn.noInfectionCanStart","No infection can be started at this time",
-"ui.crucible.statueContributionMenu.playlistSwapWarning","Making an offering for this trial will overwrite the offering made to any other trial, are you sure?",
-"ui.tavernGames.statusPlayerTurn","Your turn",
-"ui.plagueBurn.offerTornEffigy","Offer",
-"ui.activityScreen.questNuggetOutprioritized","This quest is not available because there is currently another quest active in the same area: {0}",
-"ui.crucible.roguelite.name","Roguelite",
-"ui.tavernGames.detailHostShuts","{0} shuts, you open",
-"ui.compendium.encounters.participants","Participants:",
-"ui.coresScreen.overloadWarning","Overloaded: Damage taken increased by {0}",
-"ui.stats.vitalsHeader","Vitals",
-"ui.plagueBurn.abortEscalationConfirmation","Are you sure you want to abort the current escalation? Doing so will end any current progress and allow you to start a new escalation in its place",
-"ui.compendium.encounters.hardDifficulty","Hard",
-"ui.coresScreen.nextUnlockCapacity","Next unlock: Capacity Increase",
-"ui.stats.meleeDamageBonus","Melee Bonus",
-"ui.tavernGames.leaveForfeit","Forfeit",
-"ui.repairScreen.confirmSpendRepairEquipped","Are you sure you'd like to repair equipped for {0}{1}{2}?",
-"ui.tavernGames.rollOneDie","Roll one die",
+"ui.compendium.encounters.possibleRewards","Possible rewards","المكافآت المحتملة"
+"ui.repairScreen.notEnoughMoneyRepairAll","Not enough money to repair all for {0}{1}{2}.","لا يوجد مال كافٍ لإصلاح الكل مقابل {0}{1}{2}."
+"ui.common.discover","Learn","تعلّم"
+"ui.common.ownedTriat","Owned","مملوك"
+"ui.tavernGames.leaveTable","Leave table","مغادرة الطاولة"
+"ui.repairScreen.helperToolMessageAfterAnvil","Mend damaged tools at an [!sHighlight]Anvil[/s] before they [!sHighlight]break[/s].","أصلح الأدوات التالفة على [!sHighlight]سندان[/s] قبل أن [!sHighlight]تنكسر[/s]."
+"ui.tavernGames.openTiles","Open {0}","فتح {0}"
+"ui.stats.LightingDamageBonus","Lighting Bonus","مكافأة الصواعق"
+"ui.tavernGames.scoreCaptionLeftOpen","Left open","المتروك مفتوحاً"
+"ui.plagueBurn.noInfectionCanStart","No infection can be started at this time","لا يمكن بدء أي عدوى في هذا الوقت"
+"ui.crucible.statueContributionMenu.playlistSwapWarning","Making an offering for this trial will overwrite the offering made to any other trial, are you sure?","تقديم قربان لهذه المحنة سيستبدل القربان المقدم لأي محنة أخرى، هل أنت متأكد؟"
+"ui.tavernGames.statusPlayerTurn","Your turn","دورك"
+"ui.plagueBurn.offerTornEffigy","Offer","تقديم"
+"ui.activityScreen.questNuggetOutprioritized","This quest is not available because there is currently another quest active in the same area: {0}","هذه المهمة غير متاحة لوجود مهمة أخرى نشطة حالياً في المنطقة نفسها: {0}"
+"ui.crucible.roguelite.name","Roguelite","روغ لايت"
+"ui.tavernGames.detailHostShuts","{0} shuts, you open","{0} يغلق، وأنت تفتح"
+"ui.compendium.encounters.participants","Participants:","المشاركون:"
+"ui.coresScreen.overloadWarning","Overloaded: Damage taken increased by {0}","مثقل: زيادة الضرر المتلقى بمقدار {0}"
+"ui.stats.vitalsHeader","Vitals","الحيوية"
+"ui.plagueBurn.abortEscalationConfirmation","Are you sure you want to abort the current escalation? Doing so will end any current progress and allow you to start a new escalation in its place","هل أنت متأكد من أنك تريد إيقاف التصاعد الحالي؟ سيؤدي ذلك إلى إنهاء أي تقدم حالي ويتيح لك بدء تصاعد جديد مكانه"
+"ui.compendium.encounters.hardDifficulty","Hard","صعب"
+"ui.coresScreen.nextUnlockCapacity","Next unlock: Capacity Increase","الفتح التالي: زيادة السعة"
+"ui.stats.meleeDamageBonus","Melee Bonus","مكافأة الالتحام"
+"ui.tavernGames.leaveForfeit","Forfeit","الانسحاب"
+"ui.repairScreen.confirmSpendRepairEquipped","Are you sure you'd like to repair equipped for {0}{1}{2}?","هل أنت متأكد من أنك تريد إصلاح المجهز مقابل {0}{1}{2}؟"
+"ui.tavernGames.rollOneDie","Roll one die","رمي نرد واحد"
 "ui.common.duel","Duel","مبارزة"
-"ui.crucible.horde.name","Horde",
-"ui.compendium.encounters","Encounters",
-"ui.repairScreen.helperToolMessageBeforeAnvil","Tools [!sHighlight]break[/s] at <color=#ff8c83>0</color> durability.\nUnlock the [!sHighlight]Anvil[/s] through Danos’ projects to mend them.",
-"ui.common.mend","Mend",
-"ui.stats.retribution","Retribution",
-"ui.stats.skillDamageBonus","Rune Skill Bonus",
-"ui.stats.healingEfficiency","Healing Efficiency",
-"ui.compendium.encounters.extremeDifficulty","Extreme",
-"ui.crucible.boss.name","Boss",
-"ui.tavernGames.resultDraw","Draw, your wager is returned",
-"ui.stats.power","Power",
+"ui.crucible.horde.name","Horde","الحشد"
+"ui.compendium.encounters","Encounters","المواجهات"
+"ui.repairScreen.helperToolMessageBeforeAnvil","Tools [!sHighlight]break[/s] at <color=#ff8c83>0</color> durability.\nUnlock the [!sHighlight]Anvil[/s] through Danos’ projects to mend them.","[!sHighlight]تنكسر[/s] الأدوات عندما تصل المتانة إلى <color=#ff8c83>0</color>.\nافتح [!sHighlight]السندان[/s] عبر مشاريع دانوس لإصلاحها."
+"ui.common.mend","Mend","إصلاح"
+"ui.stats.retribution","Retribution","القصاص"
+"ui.stats.skillDamageBonus","Rune Skill Bonus","مكافأة مهارات الرون"
+"ui.stats.healingEfficiency","Healing Efficiency","كفاءة العلاج"
+"ui.compendium.encounters.extremeDifficulty","Extreme","قاسٍ"
+"ui.crucible.boss.name","Boss","الزعيم"
+"ui.tavernGames.resultDraw","Draw, your wager is returned","تعادل، أُعيد إليك رهانك"
+"ui.stats.power","Power","القوة الضاربة"
 "ui.compendium.rewatch","Rewatch","إعادة المشاهدة"
-"ui.stats.barrierGain","Barrier Gain",
-"ui.scribe.disassembleConfirm","Transcribe [!sHighlight]{0}[/s] to learn its recipe?\nThis will destroy the item.",
-"ui.stats.focusGainAttack","Focus Gain on Attack",
-"ui.stats.focusGainParry","Focus Gain on Parry",
-"ui.stats.runes","Runes {0}",
-"ui.repairScreen.confirmSpendRepairAll","Are you sure you'd like to repair all for {0}{1}{2}?",
-"ui.coresScreen.nextUnlockCapacityAndSlot","Next unlock: Capacity Increase & Core Slot Unlock",
-"ui.stats.fireResistanceBonus","Fire Resistance Bonus",
-"ui.builderProjects.contributionConfirmation","Contribute All of Your Required Resources?",
-"ui.stats.experienceGainDescription","Percentage added to experience you gain. ",
-"ui.tavernGames.challenge","Challenge",
-"ui.tavernGames.diceGameC.rules","One of you shuts tiles, the other opens them again. Shut or open the whole box to win. Doubles earn another turn. After {0} turns, whoever holds more tiles wins.",
-"ui.tavernGames.purseUnnamed","Opponent's purse",
-"ui.stats.staminaAttackCostDescription","How much Stamina your weapon attacks consume. ",
-"ui.stats.movementSpeedDescription","Your movement speed. 100% is normal.",
-"ui.repairScreen.freeRepair","Free Repair",
-"ui.common.restock","Restock",
-"ui.tavernGames.yourGold","Your gold",
-"ui.stats.staminaParryCostDescription","How much Stamina your parries consume.",
-"ui.stats.focusRegenDescription","Focus Regen restores Focus over time. It does not include Focus gained from hitting enemies, blocking, or parrying.",
-"ui.stats.attackDamageDescription","The final damage your weapon attacks deal. Combines your weapon, Power, and other attack bonuses into one number.",
-"ui.tavernGames.maximum","Maximum",
-"ui.stats.blockStrenghtDescription","When you block, this is the percentage of the hit's damage your shield absorbs.",
-"ui.stats.hungerLimitDescription","The maximum number of meals you can consume during combat. Resets after leaving combat.",
-"ui.common.bags","Bags",
-"ui.tavernGames.minimum","Minimum",
-"ui.soupKitchen.alreadyReceived","You have already had today's soup. Come back tomorrow.",
-"ui.tavernGames.diceGameC.name","Battle Box",
-"ui.common.summonThePestilence","Summon the Pestilence",
-"ui.stats.focusOnBlockDescription","Focus restored when you block an attack.",
-"ui.tavernGames.purse","{0}'s purse",
-"ui.stats.plungeDamageDescription","How much damage your plunge attacks deal. Plunge attacks are aerial slams performed from height.",
-"ui.stats.staggerResistancesDescription","Reduces stagger buildup you take from attacks. Higher values make it harder to stagger you.",
-"ui.tavernGames.play","Play",
-"ui.stats.bleedResistanceDescription","Reduces damage you take from Bleed attacks. Works alongside your physical armor. Higher values mean less damage gets through.",
-"ui.stats.attackSpeedDescription","How quickly your weapon attacks execute. 100% is baseline — higher values attack faster.",
-"ui.tavernGames.wager","Wager",
-"ui.stats.physicalResistanceDescription","Reduces damage you take from Physical attacks. Higher values mean less damage gets through.",
-"ui.stats.parryWindowDescription","Percentage added to your parry timing window. ",
-"ui.tavernGames.diceGameB.name","Farkle",
-"ui.stats.powerDescription","How strongly your character scales weapon attack damage. Shown as a value where 100 is normal; higher values increase the damage your weapon deals.",
-"ui.stats.staminaDodgeCostDescription","How much Stamina your dodges consume.",
-"ui.stats.poiseDamageDescription","How much Poise damage your weapon attacks deal. Higher Poise damage makes it easier to Stagger and Interrupt enemies.",
-"ui.tavernGames.playerPurseTooLow","You cannot cover the minimum wager.",
-"ui.stats.focusOnAttackDescription","Focus restored when your weapon attacks hit enemies.",
-"ui.stats.spellBonusDamageDescription","Percentage added on top to the damage you deal with Spell Rune attacks.",
-"ui.tavernGames.change","Change",
-"ui.stats.runDamageDescription","How much damage your run attacks deal. These are attacks you perform while sprinting — separate from your standing attacks, charged attacks, and rune attacks.",
-"ui.stats.backstabDamageDescription","Percentage of your attack damage dealt on backstabs. Elite and Giant enemies must be staggered before you can backstab them.",
-"ui.stats.healthRegenDescription","Health Regen passively restores Health over time. Only actie while out of combat.",
-"ui.stats.healingDescription","Increases  efficiency of all incoming healing. Applies to potions and food, healing skills, passive health regen, lifesteal, and health rally. Only affects health you receive — not heals you give to allies.",
-"ui.stats.bonusDamageDescription","Percentage of your hit damage added on top. Higher values hit harder.",
-"ui.stats.criticalDamageDescription","Percentage of your attack damage additionally dealt on critical hits.",
-"ui.stats.focusOnParryDescription","Focus restored when you parry an attack.",
-"ui.tavernGames.tableInUse","The table is in use.",
-"ui.stats.lifestealDescription","Restores Health based on the amount of damage you deal. Also boosted by your Healing stat.",
-"ui.tavernGames.diceGameA.name","Shut the Box",
-"ui.stats.skillBonusDamageDescription","Percentage added on top to the damage you deal with Skill Rune attacks.",
-"ui.builderProjects.SacramentInfrastucure","Sacrament Infrastucure",
-"ui.stats.retributionDescription","Increases the damage of retaliation attacks, including Thorns. Higher values make that damage hit harder.",
-"ui.stats.criticalChanceDescription","Your chance to critically hit with weapon attacks. Critical hits deal extra damage based on your Critical Damage.",
-"ui.soupKitchen.soupOfTheDay","Soup of the Day",
-"ui.stats.PoiseDescription","Your resistance to Poise damage. Reduces both Stagger and Interrupt buildups.",
-"ui.stats.armorPenetrationDescription","Reduces how much enemy armor protects against your attacks. Higher values let more damage through.",
-"ui.tavernGames.diceGameB.rules","Roll the dice and keep the ones that score. Bank your points, or roll again and risk losing the turn. First to {0} points takes the pot.",
-"ui.stats.dodgeWindowDescription","Percentage added to your dodge timing window. ",
-"ui.stats.staggerDamageDescription","How much Stagger damage your weapon attacks deal. This builds an enemy's stagger bar over multiple hits — when the bar fills, they stagger. Stagger does not automatically increase the health damage of your normal attacks, but it can open follow-ups like backstabs and finishers while the enemy is vulnerable. Your poise damage on the same hit also helps fill the stagger bar.",
-"ui.tavernGames.hostPurseTooLow","Their purse cannot cover the minimum wager.",
-"ui.tavernGames.diceGameA.rules","Shut tiles that add up to your roll. The lowest total left open wins the round, and shutting the whole box wins it at once. First to {0} rounds takes the pot.",
+"ui.stats.barrierGain","Barrier Gain","اكتساب الحاجز"
+"ui.scribe.disassembleConfirm","Transcribe [!sHighlight]{0}[/s] to learn its recipe?\nThis will destroy the item.","نسخ [!sHighlight]{0}[/s] لتعلّم وصفته؟\nسيؤدي هذا إلى تدمير العنصر."
+"ui.stats.focusGainAttack","Focus Gain on Attack","اكتساب التركيز عند الهجوم"
+"ui.stats.focusGainParry","Focus Gain on Parry","اكتساب التركيز عند الصد المتقن"
+"ui.stats.runes","Runes {0}","الرون {0}"
+"ui.repairScreen.confirmSpendRepairAll","Are you sure you'd like to repair all for {0}{1}{2}?","هل أنت متأكد من أنك تريد إصلاح الكل مقابل {0}{1}{2}؟"
+"ui.coresScreen.nextUnlockCapacityAndSlot","Next unlock: Capacity Increase & Core Slot Unlock","الفتح التالي: زيادة السعة وفتح خانة نواة"
+"ui.stats.fireResistanceBonus","Fire Resistance Bonus","مكافأة مقاومة النار"
+"ui.builderProjects.contributionConfirmation","Contribute All of Your Required Resources?","المساهمة بكل الموارد المطلوبة التي تملكها؟"
+"ui.stats.experienceGainDescription","Percentage added to experience you gain. ","النسبة المضافة إلى الخبرة التي تكتسبها. "
+"ui.tavernGames.challenge","Challenge","تحدٍّ"
+"ui.tavernGames.diceGameC.rules","One of you shuts tiles, the other opens them again. Shut or open the whole box to win. Doubles earn another turn. After {0} turns, whoever holds more tiles wins.","أحدكما يغلق البلاطات، والآخر يفتحها من جديد. أغلق الصندوق كله أو افتحه كله لتفوز. الرميات المزدوجة تمنحك دوراً إضافياً. بعد {0} أدوار، يفوز من يملك بلاطات أكثر."
+"ui.tavernGames.purseUnnamed","Opponent's purse","صرة الخصم"
+"ui.stats.staminaAttackCostDescription","How much Stamina your weapon attacks consume. ","مقدار التحمل الذي تستهلكه هجمات سلاحك. "
+"ui.stats.movementSpeedDescription","Your movement speed. 100% is normal.","سرعة حركتك. 100% هي السرعة العادية."
+"ui.repairScreen.freeRepair","Free Repair","إصلاح مجاني"
+"ui.common.restock","Restock","إعادة التزويد"
+"ui.tavernGames.yourGold","Your gold","ذهبك"
+"ui.stats.staminaParryCostDescription","How much Stamina your parries consume.","مقدار التحمل الذي يستهلكه الصد المتقن."
+"ui.stats.focusRegenDescription","Focus Regen restores Focus over time. It does not include Focus gained from hitting enemies, blocking, or parrying.","يستعيد تجديد التركيز التركيزَ بمرور الوقت. ولا يشمل التركيز المكتسب من إصابة الأعداء أو الصد أو الصد المتقن."
+"ui.stats.attackDamageDescription","The final damage your weapon attacks deal. Combines your weapon, Power, and other attack bonuses into one number.","الضرر النهائي الذي تلحقه هجمات سلاحك. يجمع سلاحك والقوة الضاربة ومكافآت الهجوم الأخرى في رقم واحد."
+"ui.tavernGames.maximum","Maximum","الحد الأقصى"
+"ui.stats.blockStrenghtDescription","When you block, this is the percentage of the hit's damage your shield absorbs.","عند الصد، هذه هي نسبة ضرر الضربة التي يمتصها ترسك."
+"ui.stats.hungerLimitDescription","The maximum number of meals you can consume during combat. Resets after leaving combat.","الحد الأقصى لعدد الوجبات التي يمكنك تناولها أثناء القتال. يُعاد تعيينه بعد الخروج من القتال."
+"ui.common.bags","Bags","الحقائب"
+"ui.tavernGames.minimum","Minimum","الحد الأدنى"
+"ui.soupKitchen.alreadyReceived","You have already had today's soup. Come back tomorrow.","لقد تناولت حساء اليوم بالفعل. عد غداً."
+"ui.tavernGames.diceGameC.name","Battle Box","صندوق المعركة"
+"ui.common.summonThePestilence","Summon the Pestilence","استدعاء الوباء"
+"ui.stats.focusOnBlockDescription","Focus restored when you block an attack.","التركيز المستعاد عند صد هجوم."
+"ui.tavernGames.purse","{0}'s purse","صرة {0}"
+"ui.stats.plungeDamageDescription","How much damage your plunge attacks deal. Plunge attacks are aerial slams performed from height.","مقدار الضرر الذي تلحقه هجمات الانقضاض. هجمات الانقضاض ضربات هوائية تُنفَّذ من مكان مرتفع."
+"ui.stats.staggerResistancesDescription","Reduces stagger buildup you take from attacks. Higher values make it harder to stagger you.","يقلل تراكم الترنح الذي تتلقاه من الهجمات. كلما ارتفعت القيمة صعب جعلك تترنح."
+"ui.tavernGames.play","Play","لعب"
+"ui.stats.bleedResistanceDescription","Reduces damage you take from Bleed attacks. Works alongside your physical armor. Higher values mean less damage gets through.","يقلل الضرر الذي تتلقاه من هجمات النزيف. يعمل إلى جانب درعك الجسدي. كلما ارتفعت القيمة قلّ الضرر النافذ."
+"ui.stats.attackSpeedDescription","How quickly your weapon attacks execute. 100% is baseline — higher values attack faster.","مدى سرعة تنفيذ هجمات سلاحك. 100% هي القيمة الأساسية، والقيم الأعلى تهاجم أسرع."
+"ui.tavernGames.wager","Wager","الرهان"
+"ui.stats.physicalResistanceDescription","Reduces damage you take from Physical attacks. Higher values mean less damage gets through.","يقلل الضرر الذي تتلقاه من الهجمات الجسدية. كلما ارتفعت القيمة قلّ الضرر النافذ."
+"ui.stats.parryWindowDescription","Percentage added to your parry timing window. ","النسبة المضافة إلى نافذة توقيت الصد المتقن. "
+"ui.tavernGames.diceGameB.name","Farkle","فاركل"
+"ui.stats.powerDescription","How strongly your character scales weapon attack damage. Shown as a value where 100 is normal; higher values increase the damage your weapon deals.","مدى قوة تأثير شخصيتك على ضرر هجمات السلاح. تُعرض كقيمة حيث 100 هي القيمة العادية، والقيم الأعلى تزيد الضرر الذي يلحقه سلاحك."
+"ui.stats.staminaDodgeCostDescription","How much Stamina your dodges consume.","مقدار التحمل الذي يستهلكه التفادي."
+"ui.stats.poiseDamageDescription","How much Poise damage your weapon attacks deal. Higher Poise damage makes it easier to Stagger and Interrupt enemies.","مقدار ضرر الثبات الذي تلحقه هجمات سلاحك. ضرر الثبات الأعلى يسهّل إصابة الأعداء بالترنح ومقاطعتهم."
+"ui.tavernGames.playerPurseTooLow","You cannot cover the minimum wager.","لا تملك ما يغطي الحد الأدنى للرهان."
+"ui.stats.focusOnAttackDescription","Focus restored when your weapon attacks hit enemies.","التركيز المستعاد عند إصابة هجمات سلاحك للأعداء."
+"ui.stats.spellBonusDamageDescription","Percentage added on top to the damage you deal with Spell Rune attacks.","النسبة المضافة إلى الضرر الذي تلحقه بهجمات رون التعاويذ."
+"ui.tavernGames.change","Change","تغيير"
+"ui.stats.runDamageDescription","How much damage your run attacks deal. These are attacks you perform while sprinting — separate from your standing attacks, charged attacks, and rune attacks.","مقدار الضرر الذي تلحقه هجمات الركض. وهي الهجمات التي تنفذها أثناء الركض، وتختلف عن هجماتك وقوفاً والهجمات المشحونة وهجمات الرون."
+"ui.stats.backstabDamageDescription","Percentage of your attack damage dealt on backstabs. Elite and Giant enemies must be staggered before you can backstab them.","نسبة ضرر هجومك التي تُلحق عند الطعنات الخلفية. يجب جعل الأعداء النخبة والعمالقة يترنحون قبل أن تتمكن من طعنهم من الخلف."
+"ui.stats.healthRegenDescription","Health Regen passively restores Health over time. Only actie while out of combat.","يستعيد تجديد الصحة الصحةَ تلقائياً بمرور الوقت. لا يعمل إلا خارج القتال."
+"ui.stats.healingDescription","Increases  efficiency of all incoming healing. Applies to potions and food, healing skills, passive health regen, lifesteal, and health rally. Only affects health you receive — not heals you give to allies.","يزيد كفاءة كل العلاج الوارد. ينطبق على الجرعات والطعام ومهارات العلاج وتجديد الصحة التلقائي وسرقة الحياة واستعادة الصحة. لا يؤثر إلا في الصحة التي تتلقاها، لا في العلاج الذي تمنحه للحلفاء."
+"ui.stats.bonusDamageDescription","Percentage of your hit damage added on top. Higher values hit harder.","النسبة المضافة إلى ضرر ضربتك. كلما ارتفعت القيمة اشتدت الضربة."
+"ui.stats.criticalDamageDescription","Percentage of your attack damage additionally dealt on critical hits.","نسبة ضرر هجومك المضافة عند الضربات الحرجة."
+"ui.stats.focusOnParryDescription","Focus restored when you parry an attack.","التركيز المستعاد عند الصد المتقن لهجوم."
+"ui.tavernGames.tableInUse","The table is in use.","الطاولة مشغولة."
+"ui.stats.lifestealDescription","Restores Health based on the amount of damage you deal. Also boosted by your Healing stat.","يستعيد الصحة بناءً على مقدار الضرر الذي تلحقه. يتعزز أيضاً بإحصائية العلاج لديك."
+"ui.tavernGames.diceGameA.name","Shut the Box","أغلق الصندوق"
+"ui.stats.skillBonusDamageDescription","Percentage added on top to the damage you deal with Skill Rune attacks.","النسبة المضافة إلى الضرر الذي تلحقه بهجمات رون المهارات."
+"ui.builderProjects.SacramentInfrastucure","Sacrament Infrastucure","البنية التحتية لساكرامنت"
+"ui.stats.retributionDescription","Increases the damage of retaliation attacks, including Thorns. Higher values make that damage hit harder.","يزيد ضرر هجمات الانتقام، بما فيها الأشواك. كلما ارتفعت القيمة اشتد ذلك الضرر."
+"ui.stats.criticalChanceDescription","Your chance to critically hit with weapon attacks. Critical hits deal extra damage based on your Critical Damage.","فرصتك في توجيه ضربة حرجة بهجمات السلاح. تلحق الضربات الحرجة ضرراً إضافياً يعتمد على ضرر الضربة الحرجة لديك."
+"ui.soupKitchen.soupOfTheDay","Soup of the Day","حساء اليوم"
+"ui.stats.PoiseDescription","Your resistance to Poise damage. Reduces both Stagger and Interrupt buildups.","مقاومتك لضرر الثبات. يقلل تراكم الترنح والمقاطعة معاً."
+"ui.stats.armorPenetrationDescription","Reduces how much enemy armor protects against your attacks. Higher values let more damage through.","يقلل مقدار حماية دروع الأعداء من هجماتك. كلما ارتفعت القيمة نفذ مزيد من الضرر."
+"ui.tavernGames.diceGameB.rules","Roll the dice and keep the ones that score. Bank your points, or roll again and risk losing the turn. First to {0} points takes the pot.","ارمِ النرد واحتفظ بما يحقق النقاط. احفظ نقاطك، أو ارمِ مجدداً وخاطر بخسارة الدور. أول من يبلغ {0} نقطة يفوز بالرهان."
+"ui.stats.dodgeWindowDescription","Percentage added to your dodge timing window. ","النسبة المضافة إلى نافذة توقيت التفادي. "
+"ui.stats.staggerDamageDescription","How much Stagger damage your weapon attacks deal. This builds an enemy's stagger bar over multiple hits — when the bar fills, they stagger. Stagger does not automatically increase the health damage of your normal attacks, but it can open follow-ups like backstabs and finishers while the enemy is vulnerable. Your poise damage on the same hit also helps fill the stagger bar.","مقدار ضرر الترنح الذي تلحقه هجمات سلاحك. يملأ هذا شريط ترنح العدو على مدى عدة ضربات، وحين يمتلئ الشريط يترنح العدو. لا يزيد الترنح تلقائياً ضرر الصحة لهجماتك العادية، لكنه قد يفتح المجال لهجمات متابعة كالطعنات الخلفية والضربات القاضية ما دام العدو مكشوفاً. ويساعد ضرر الثبات في الضربة نفسها أيضاً على ملء شريط الترنح."
+"ui.tavernGames.hostPurseTooLow","Their purse cannot cover the minimum wager.","صرتهم لا تغطي الحد الأدنى للرهان."
+"ui.tavernGames.diceGameA.rules","Shut tiles that add up to your roll. The lowest total left open wins the round, and shutting the whole box wins it at once. First to {0} rounds takes the pot.","أغلق البلاطات التي يساوي مجموعها رميتك. يفوز بالجولة صاحب أقل مجموع متروك مفتوحاً، وإغلاق الصندوق كله يحسمها فوراً. أول من يفوز بـ{0} جولات يفوز بالرهان."
 "ui.tavernGames.back","Back","رجوع"
-"ui.stats.blockPoiseDescription","Poise damage you deal when you block an attack. Higher values are more likely to Interrupt or Stagger enemies.",
-"ui.stats.innateFocusDescription","Innate Focus is the share of your maximum Focus that regenerates on its own while out of combat.",
-"ui.stats.barrierGainDescription","A percentage bonus to the amount of Barrier you gain.",
-"ui.stats.afflictionResistanceDescription","Reduces buildup toward afflictions. Higher values make it harder to become Burned, Frozen, Shocked, Infected, or Bleeding.",
-"ui.tavernGames.title","Tavern Games",
-"ui.common.locked","Locked",
+"ui.stats.blockPoiseDescription","Poise damage you deal when you block an attack. Higher values are more likely to Interrupt or Stagger enemies.","ضرر الثبات الذي تلحقه عند صد هجوم. كلما ارتفعت القيمة زادت احتمالية مقاطعة الأعداء أو جعلهم يترنحون."
+"ui.stats.innateFocusDescription","Innate Focus is the share of your maximum Focus that regenerates on its own while out of combat.","التركيز الفطري هو الجزء من الحد الأقصى لتركيزك الذي يتجدد تلقائياً خارج القتال."
+"ui.stats.barrierGainDescription","A percentage bonus to the amount of Barrier you gain.","مكافأة نسبية على مقدار الحاجز الذي تكتسبه."
+"ui.stats.afflictionResistanceDescription","Reduces buildup toward afflictions. Higher values make it harder to become Burned, Frozen, Shocked, Infected, or Bleeding.","يقلل التراكم نحو العلل. كلما ارتفعت القيمة صعب أن تُصاب بالاحتراق أو التجمد أو الصعق أو العدوى أو النزيف."
+"ui.tavernGames.title","Tavern Games","ألعاب الحانة"
+"ui.common.locked","Locked","مقفل"
 "ui.inventory.weightClassTier2","Light","خفيف"
-"ui.classScreen.applicable","Applicable:",
-"ui.stats.baseStaminaCost","Base Stamina Cost",
-"ui.classScreen.classManageLoadout","Manage Loadout",
-"ui.stats.staminaCostDodge","Dodge Cost",
-"ui.inventory.emptyFusionLink","Fusion Link",
-"ui.classScreen.factionNameUnspoken","Unspoken",
+"ui.classScreen.applicable","Applicable:","قابل للتطبيق:"
+"ui.stats.baseStaminaCost","Base Stamina Cost","تكلفة التحمل الأساسية"
+"ui.classScreen.classManageLoadout","Manage Loadout","إدارة العتاد"
+"ui.stats.staminaCostDodge","Dodge Cost","تكلفة التفادي"
+"ui.inventory.emptyFusionLink","Fusion Link","رابط الدمج"
+"ui.classScreen.factionNameUnspoken","Unspoken","الصامتون"
 "ui.inventory.weightClassTier5","Encumbered","مُثقل"
-"ui.classScreen.traitTier2","Tier 2",
+"ui.classScreen.traitTier2","Tier 2","المستوى 2"
 "ui.inventory.weightClassTier4","Heavy","ثقيل"
-"ui.classScreen.factionNameSeveredHand","The Severed Hand",
-"ui.classScreen.factionNameBornGod","House of the Born God",
-"ui.classScreen.traitDefenisve","defensive",
-"ui.classScreen.factionNameHunters","The Hunter's Guild",
-"ui.classScreen.twoHandedWeaponRunes","Two-Handed Weapon Rune",
+"ui.classScreen.factionNameSeveredHand","The Severed Hand","اليد المبتورة"
+"ui.classScreen.factionNameBornGod","House of the Born God","بيت الإله المولود"
+"ui.classScreen.traitDefenisve","defensive","دفاعية"
+"ui.classScreen.factionNameHunters","The Hunter's Guild","نقابة الصيادين"
+"ui.classScreen.twoHandedWeaponRunes","Two-Handed Weapon Rune","رون سلاح بكلتا اليدين"
 "ui.classScreen.noRunesMessage","You haven’t unlocked any runes yet.
-Runes are unlocked by leveling up a class and earning Insight [!iInsightIcon].",
-"ui.stats.attackDamage","Attack Damage",
+Runes are unlocked by leveling up a class and earning Insight [!iInsightIcon].","لم تفتح أي رون بعد.
+تُفتح الرون برفع مستوى الفئة واكتساب البصيرة [!iInsightIcon]."
+"ui.stats.attackDamage","Attack Damage","ضرر الهجوم"
 "ui.compendium.categoryTitleEquipment","Equipment","العتاد"
-"ui.compendium.encounters.returnToRealm","Return to Realm",
-"ui.stats.baseFocusGain","Base Focus Gain",
-"ui.classScreen.mainhandWeaponRunes","Mainhand Weapon Runes",
-"ui.classScreen.notOwned","Not owned. Cannot be swapped.",
-"ui.classScreen.cerimRunes","Cerim Runes",
-"ui.classScreen.traitOffesnive","offensive",
-"ui.classScreen.traitTier4","Tier 4",
-"ui.classScreen.traitAugment","ascension",
-"ui.settings.controls.pressAnyKey","Press any key",
-"ui.notifications.toasts.power"," Power",
-"ui.classScreen.oneHandedWeaponRunes","One-Handed Weapon Rune",
+"ui.compendium.encounters.returnToRealm","Return to Realm","العودة إلى العالم"
+"ui.stats.baseFocusGain","Base Focus Gain","اكتساب التركيز الأساسي"
+"ui.classScreen.mainhandWeaponRunes","Mainhand Weapon Runes","رون سلاح اليد الرئيسية"
+"ui.classScreen.notOwned","Not owned. Cannot be swapped.","غير مملوك. لا يمكن تبديله."
+"ui.classScreen.cerimRunes","Cerim Runes","رون السيريم"
+"ui.classScreen.traitOffesnive","offensive","هجومية"
+"ui.classScreen.traitTier4","Tier 4","المستوى 4"
+"ui.classScreen.traitAugment","ascension","ارتقاء"
+"ui.settings.controls.pressAnyKey","Press any key","اضغط أي مفتاح"
+"ui.notifications.toasts.power"," Power"," القوة"
+"ui.classScreen.oneHandedWeaponRunes","One-Handed Weapon Rune","رون سلاح بيد واحدة"
 "ui.classScreen.ftueToast","Discovery","الاستكشاف"
 "ui.classScreen.classLockedTooltip","Weapon not discovered
-Find a compatible weapon to unlock this class.",
-"ui.notifications.plagueEscalationCleared","Plague Escalation Cleared",
-"ui.perfectGather.fishingFailed","Failed",
-"ui.notifications.plagueEscalation","Plague Escalation",
-"ui.classScreen.traitTier3","Tier 3",
-"ui.hints.systems.fishingReelHint","Hold [fishing_reel] to reel",
-"ui.mannequin.swap","Swap",
-"ui.classScreen.dualWeaponRunes","Dual Weapon Rune",
-"ui.notifications.toasts.health"," Health",
-"ui.classScreen.ftueHeader","Class Unlocks Available",
+Find a compatible weapon to unlock this class.","لم يُكتشف السلاح
+اعثر على سلاح متوافق لفتح هذه الفئة."
+"ui.notifications.plagueEscalationCleared","Plague Escalation Cleared","تم القضاء على تصاعد الوباء"
+"ui.perfectGather.fishingFailed","Failed","فشل"
+"ui.notifications.plagueEscalation","Plague Escalation","تصاعد الوباء"
+"ui.classScreen.traitTier3","Tier 3","المستوى 3"
+"ui.hints.systems.fishingReelHint","Hold [fishing_reel] to reel","استمر بالضغط على [fishing_reel] لسحب الخيط"
+"ui.mannequin.swap","Swap","تبديل"
+"ui.classScreen.dualWeaponRunes","Dual Weapon Rune","رون السلاحين المزدوجين"
+"ui.notifications.toasts.health"," Health"," الصحة"
+"ui.classScreen.ftueHeader","Class Unlocks Available","عمليات فتح الفئة متاحة"
 "ui.classScreen.otherTraits","Other","أخرى"
-"ui.inventory.weightClassTier3","Medium",
-"ui.control.configs.equip","Equip",
-"ui.classScreen.compatibility","Compatibility:",
-"ui.classScreen.factionNameSacrament","The Sacrament Guard",
-"ui.classScreen.noOffhand","No Offhand",
-"ui.mainMenu.earlyAccessTitle","First Born",
-"ui.codex.tutorials.gameplay.attacks.poisedamage.title","Poise Damage",
-"ui.crucible.horde.decay","You start to decay",
-"ui.classScreen.activeTraits","Active Traits:",
-"ui.common.runeArchetype","Archetype:",
-"ui.stats.parryWindowBonus","Parry Window Bonus",
-"ui.classScreen.weaponBindings","Weapons Bindings",
-"ui.encounters.general.overtime","Overtime",
-"ui.hud.plagueEscalationLives","Lives",
-"ui.stats.focusGainBlock","Focus Gain on Block",
-"ui.classScreen.factionNameScutters","Scuttlers",
-"ui.stats.blockStrength","Block Strength",
-"ui.classScreen.magicWeaponRunes","Magical Weapon Rune",
-"ui.settings.controls.unbind","Unbind",
-"ui.common.cancelCompare","Cancel compare",
-"ui.classScreen.ftueMessage","You've earned enough Insight [!iInsightIcon] to unlock new options for this class.",
-"ui.inventory.weightClassTier6","Overloaded",
-"ui.classScreen.traitTier1","Tier 1",
+"ui.inventory.weightClassTier3","Medium","متوسط"
+"ui.control.configs.equip","Equip","تجهيز"
+"ui.classScreen.compatibility","Compatibility:","التوافق:"
+"ui.classScreen.factionNameSacrament","The Sacrament Guard","حرس ساكرامنت"
+"ui.classScreen.noOffhand","No Offhand","لا يد ثانوية"
+"ui.mainMenu.earlyAccessTitle","First Born","البكر"
+"ui.codex.tutorials.gameplay.attacks.poisedamage.title","Poise Damage","ضرر الثبات"
+"ui.crucible.horde.decay","You start to decay","بدأت تتآكل"
+"ui.classScreen.activeTraits","Active Traits:","السمات النشطة:"
+"ui.common.runeArchetype","Archetype:","النمط:"
+"ui.stats.parryWindowBonus","Parry Window Bonus","مكافأة نافذة الصد المتقن"
+"ui.classScreen.weaponBindings","Weapons Bindings","ارتباطات الأسلحة"
+"ui.encounters.general.overtime","Overtime","الوقت الإضافي"
+"ui.hud.plagueEscalationLives","Lives","الأرواح"
+"ui.stats.focusGainBlock","Focus Gain on Block","اكتساب التركيز عند الصد"
+"ui.classScreen.factionNameScutters","Scuttlers","المتسللون البحريون"
+"ui.stats.blockStrength","Block Strength","قوة الصد"
+"ui.classScreen.magicWeaponRunes","Magical Weapon Rune","رون السلاح السحري"
+"ui.settings.controls.unbind","Unbind","إلغاء التعيين"
+"ui.common.cancelCompare","Cancel compare","إلغاء المقارنة"
+"ui.classScreen.ftueMessage","You've earned enough Insight [!iInsightIcon] to unlock new options for this class.","لقد اكتسبت ما يكفي من البصيرة [!iInsightIcon] لفتح خيارات جديدة لهذه الفئة."
+"ui.inventory.weightClassTier6","Overloaded","مثقل"
+"ui.classScreen.traitTier1","Tier 1","المستوى 1"
 "ui.crucible.horde.wave","Wave","الموجة"
-"ui.classScreen.undiscovered","Undiscovered",
+"ui.classScreen.undiscovered","Undiscovered","غير مكتشف"
 "ui.controlRemapping.runes","Runes","الرون"
-"ui.classScreen.traitUtility","utility",
-"ui.inventory.weightClassTier1","Featherweight",
-"ui.realmsScreen.NoPremiumWarning","You need a PlayStation®Plus subscription to play on shared realms.",
-"ui.menu.offlineBetaWarning","This beta branch build is forced to offline only, saves on this build are isolated and will not carry over to live versions of the game or future beta branch builds.",
+"ui.classScreen.traitUtility","utility","مساعدة"
+"ui.inventory.weightClassTier1","Featherweight","خفيف كالريشة"
+"ui.realmsScreen.NoPremiumWarning","You need a PlayStation®Plus subscription to play on shared realms.","تحتاج إلى اشتراك PlayStation®Plus للعب في العوالم المشتركة."
+"ui.menu.offlineBetaWarning","This beta branch build is forced to offline only, saves on this build are isolated and will not carry over to live versions of the game or future beta branch builds.","هذا الإصدار من الفرع التجريبي مقيد باللعب دون اتصال فقط، وملفات الحفظ فيه معزولة ولن تُنقل إلى الإصدارات الرسمية من اللعبة أو إصدارات الفرع التجريبي المستقبلية."
 "ui.characterCreation.headTattoos","Head Tattoos
-",
-"ui.characterCreation.noseBridge","Nose Bridge",
+","وشوم الرأس
+"
+"ui.characterCreation.noseBridge","Nose Bridge","قصبة الأنف"
 "ui.characterCreation.body","Body","الجسم"
-"ui.characterCreation.bodyAbdomen","Abdomen",
-"ui.characterCreation.bodyArms","Arms",
-"ui.characterCreation.eyesSquint","Eye Squint",
+"ui.characterCreation.bodyAbdomen","Abdomen","البطن"
+"ui.characterCreation.bodyArms","Arms","الذراعان"
+"ui.characterCreation.eyesSquint","Eye Squint","تضييق العينين"
 "ui.mainMenu.gpuDriverWarning","We detected that your GPU drivers are not meeting the minimum requirements.
 
 {0}
 Detected version: {1}
 Minimum version: {2}
 
-Quit the game and update your drivers.",
-"ui.characterCreation.bodyHead","Head",
-"ui.characterCreation.skinTones","Skin Tone",
-"ui.characterCreation.eyesRotate","Eye Rotation",
-"ui.characterCreation.chinBackwards","Chin Depth",
-"ui.characterCreation.bodyLegs","Legs",
-"ui.characterCreation.confirmCharacter","Are you ready to continue with your character?",
-"ui.characterCreation.noseForward","Nose Protrusion",
-"ui.characterCreation.mouthCorners","Mouth Corners",
-"ui.characterCreation.stubble","Stubble",
-"ui.characterCreation.randomizeMessage","Are you sure you want to randomize your character’s appearance? All current appearance settings will be overwritten.",
-"ui.characterCreation.bodyTattoos","Body Tattoos",
-"ui.mainMenu.gpuDriverWarningTitle","Outdated drivers detected",
-"ui.characterCreation.eyebrows","Eyebrows",
-"ui.characterCreation.bodyChest","Chest",
-"ui.characterCreation.hairline","Hairline",
-"ui.mainMenu.joinDiscord","Join Discord",
-"ui.characterCreation.eyebrowsFrown","Brow Frown",
-"ui.characterCreation.nostrils","Nostrils",
-"ui.characterCreation.checkBones","Cheekbones",
-"ui.characterCreation.randomizeButton","Randomize",
-"ui.hints.worlds.sacrament.pvpArenaEntrance","Press [interact] to <color=#F2E6BD>enter the Arena</color>.",
+Quit the game and update your drivers.","اكتشفنا أن برامج تشغيل وحدة معالجة الرسومات لديك لا تستوفي الحد الأدنى من المتطلبات.
+
+{0}
+الإصدار المكتشف: {1}
+الحد الأدنى للإصدار: {2}
+
+أغلق اللعبة وحدّث برامج التشغيل."
+"ui.characterCreation.bodyHead","Head","الرأس"
+"ui.characterCreation.skinTones","Skin Tone","لون البشرة"
+"ui.characterCreation.eyesRotate","Eye Rotation","دوران العينين"
+"ui.characterCreation.chinBackwards","Chin Depth","عمق الذقن"
+"ui.characterCreation.bodyLegs","Legs","الساقان"
+"ui.characterCreation.confirmCharacter","Are you ready to continue with your character?","هل أنت مستعد للمتابعة بهذه الشخصية؟"
+"ui.characterCreation.noseForward","Nose Protrusion","بروز الأنف"
+"ui.characterCreation.mouthCorners","Mouth Corners","زوايا الفم"
+"ui.characterCreation.stubble","Stubble","شعر اللحية الخفيف"
+"ui.characterCreation.randomizeMessage","Are you sure you want to randomize your character’s appearance? All current appearance settings will be overwritten.","هل أنت متأكد من أنك تريد جعل مظهر شخصيتك عشوائياً؟ ستُستبدل جميع إعدادات المظهر الحالية."
+"ui.characterCreation.bodyTattoos","Body Tattoos","وشوم الجسد"
+"ui.mainMenu.gpuDriverWarningTitle","Outdated drivers detected","تم اكتشاف برامج تشغيل قديمة"
+"ui.characterCreation.eyebrows","Eyebrows","الحاجبان"
+"ui.characterCreation.bodyChest","Chest","الصدر"
+"ui.characterCreation.hairline","Hairline","خط الشعر"
+"ui.mainMenu.joinDiscord","Join Discord","انضم إلى Discord"
+"ui.characterCreation.eyebrowsFrown","Brow Frown","تقطيب الحاجبين"
+"ui.characterCreation.nostrils","Nostrils","فتحتا الأنف"
+"ui.characterCreation.checkBones","Cheekbones","عظام الوجنتين"
+"ui.characterCreation.randomizeButton","Randomize","عشوائي"
+"ui.hints.worlds.sacrament.pvpArenaEntrance","Press [interact] to <color=#F2E6BD>enter the Arena</color>.","اضغط على [interact] <color=#F2E6BD>لدخول الحلبة</color>."
