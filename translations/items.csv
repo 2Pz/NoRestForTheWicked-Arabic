@@ -1566,7 +1566,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.shields.lightShields.woodenShield.Description","Only the most desperate of times should pit weathered wood against steel weapons.","فقط الأزمنة الأكثر يأسًا قد تدفع محاربًا لدخول معركة بهذا اللوح الخشبي البسيط، لكنه يفي بالغرض."
 "items.gear.offHands.shields.lightShields.woodenShield.Name","Wooden Shield","ترس خشبي"
 "items.gear.offHands.shields.mediumShields.arcaneSentinelShield.Description","In a land of giants and monsters, some armorers consider it poor form to paint a beast of imagination, lest it might spring to life.","في أرض العمالقة والوحوش، يعتمد البعض على الفولاذ، بينما يفضل آخرون دروعًا مشحونة بالسحر الواقي."
-"items.gear.offHands.shields.mediumShields.arcaneSentinelShield.Name","Arcane Sentinel Shield","ترس الحارس السحري"
+"items.gear.offHands.shields.mediumShields.arcaneSentinelShield.Name","Arcane Sentinel Shield","ترس الخفير السحري"
 "items.gear.offHands.shields.mediumShields.azurePhoenixShield.Description","For her soldiers, House Bolein and the Empire are one and the same. Arrogant perhaps, but not inaccurate.  ","لجنودها، صاغت أسرة بولين هذا الترس بشعار العنقاء ليرمز إلى النهوض المتجدد بعد كل نكسة."
 "items.gear.offHands.shields.mediumShields.azurePhoenixShield.Name","Azure Phoenix Shield","ترس العنقاء الأزوردية"
 "items.gear.offHands.shields.mediumShields.barredEntry.Description","""A good shield is like a doorway to the heart. It must never be opened.""  -Lorig the Blacksmith","""الترس الجيد مثل باب الحصن المغلق في وجه عاصفة شتوية هوجاء."""
@@ -2496,7 +2496,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","مقعد منحوت ب�
 Must be placed inside a <color=#F2E6BD>house</color>. ","مقعد متين بمسند ظهر مقوس وعالٍ؛ من المؤكد أنه سيترك انطباعًا قويًا في أي مساحة معيشة.
 
 يجب وضعه داخل <color=#F2E6BD>منزل</color>."
-"items.houseItems.furniture.chairs.pinewoodChairStumpC.pinewoodChairStumpC.Name","Carved Sentinel Stool","مقعد الحارس المنحوت"
+"items.houseItems.furniture.chairs.pinewoodChairStumpC.pinewoodChairStumpC.Name","Carved Sentinel Stool","مقعد الخفير المنحوت"
 "items.houseItems.furniture.chairs.plainWoodenChair.Description","A simple wooden chair of sturdy make, built for everyday use around tables, desks, or workspaces.","كرسي خشبي بسيط ومتين الصنع، صُمم للاستخدام اليومي بتصميم خالد ومتواضع."
 "items.houseItems.furniture.chairs.plainWoodenChair.Name","Plain Wooden Chair","كرسي خشبي عادي"
 "items.houseItems.furniture.chairs.sculptedEleganceChair.Description","A sculpted chair, featuring an intricate backrest design that marries form with function. 
@@ -5056,9 +5056,9 @@ This item can only be crafted at a <color=#F2E6BD>Workbench</color>.","تعلي�
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة العمل</color>."
 "items.scrolls.blueprintsAndPatterns.housing.furniture.pedestals.carvedLecternStandBlueprint.Name","Carved Lectern Stand Blueprint","مخطط منصة قراءة منحوتة"
 "items.scrolls.blueprintsAndPatterns.housing.furniture.stools.carvedSentinelStoolBlueprint.Description","Detailed Instructions for how to craft a <color=#F2E6BD>Carved Sentinel Stool</color>.
-This item can only be crafted at a <color=#F2E6BD>Workbench</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>مقعد الحارس المنحوت</color>.
+This item can only be crafted at a <color=#F2E6BD>Workbench</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>مقعد الخفير المنحوت</color>.
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة العمل</color>."
-"items.scrolls.blueprintsAndPatterns.housing.furniture.stools.carvedSentinelStoolBlueprint.Name","Carved Sentinel Stool Blueprint","مخطط مقعد الحارس المنحوت"
+"items.scrolls.blueprintsAndPatterns.housing.furniture.stools.carvedSentinelStoolBlueprint.Name","Carved Sentinel Stool Blueprint","مخطط مقعد الخفير المنحوت"
 "items.scrolls.blueprintsAndPatterns.housing.furniture.stools.carvedThroneStoolBlueprint.Description","Detailed Instructions for how to craft a <color=#F2E6BD>Carved Throne Stool</color>.
 This item can only be crafted at a <color=#F2E6BD>Workbench</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>مقعد العرش المنحوت</color>.
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة العمل</color>."
