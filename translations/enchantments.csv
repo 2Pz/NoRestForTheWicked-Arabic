@@ -153,7 +153,7 @@
 "enchantments.healingIncreasedAtLowFocus.Description","[StatHealing] <b>Healing</b> increased by {0} at Low Focus","[StatHealing] زيادة <b>الشفاء</b> بمقدار {0} عند انخفاض التركيز"
 "enchantments.healingScalesWithDurability.Description","[StatHealing] <b>Healing</b> increased by {0} of <b>Current Durability</b>","[StatHealing] زيادة <b>الشفاء</b> بمقدار {0} من <b>المتانة الحالية</b>"
 "enchantments.healthDrainIncreasedInCombat.Description","[StatHealthRegen] <b>Drain Health</b> in Combat","[StatHealthRegen] <b>استنزاف الصحة</b> أثناء القتال"
-"enchantments.healthRallyIncreased.Description","Gain {0} [StatHealthRally] <b>Regainable Health</b>","اكتساب {0} [StatHealthRally] <b>صحة قابلة للاستعادة</b>"
+"enchantments.healthRallyIncreased.Description","Gain {0} [StatHealthRally] <b>Regainable Health</b>","اكتساب {0} [StatHealthRally] <b>من الصحة المستردة</b>"
 "enchantments.healthRegenIncreased.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b>","اكتساب {0} [StatHealthRegen] <b>تجدد الصحة</b>"
 "enchantments.healthRegenIncreasedInCombat.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b> in Combat","اكتساب {0} [StatHealthRegen] <b>تجدد الصحة</b> أثناء القتال"
 "enchantments.healthRegenIncreasedWhileBlocking.Description","Gain {0} [StatHealthRegen] <b>Health Regeneration</b> while Blocking","اكتساب {0} [StatHealthRegen] <b>تجدد الصحة</b> أثناء الصد"

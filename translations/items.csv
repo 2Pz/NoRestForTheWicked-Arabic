@@ -74,7 +74,7 @@
 "items.categories.trap","Traps","الفخاخ"
 "items.categories.trinkets","Trinkets","حلي وزينة"
 "items.categories.twoHandedWeapon","Two-Handed Weapons","أسلحة اليدين"
-"items.categories.wand","Wand","عصا سحرية قصيرة"
+"items.categories.wand","Wand","عصا سحرية"
 "items.categories.wateringCan","Watering Can","مرشة ماء"
 "items.categories.weaponOil","Weapon Oils","زيوت الأسلحة"
 "items.consumables.beverages.herbalBrews.bilgewaterCure.Description","Sailors swear by it. Everyone else just swears.","يقسم به البحارة، بينما يلعن الجميع سواه."
@@ -633,14 +633,14 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier1.beggar.tatteredJuteTrousers.Name","Tattered Jute Trousers","سروال خيش ممزق"
 "items.gear.armor.tier1.beggar.tatteredJuteTunic.Description","The pitiful rags of one who has given up hope.","الأسمال البائسة لشخص قطع حبال الأمل."
 "items.gear.armor.tier1.beggar.tatteredJuteTunic.Name","Tattered Jute Tunic","سترة خيش ممزقة"
-"items.gear.armor.tier1.cleric.heroClericBodyArmor.Description","The stark white robes of a Cleric from the north.","أردية بيضاء ناصعة لرجل دين قادم من الشمال."
-"items.gear.armor.tier1.cleric.heroClericBodyArmor.Name","Cleric Vestments","أردية رجل الدين"
+"items.gear.armor.tier1.cleric.heroClericBodyArmor.Description","The stark white robes of a Cleric from the north.","أردية بيضاء ناصعة لكاهن قادم من الشمال."
+"items.gear.armor.tier1.cleric.heroClericBodyArmor.Name","Cleric Vestments","أردية الكاهن"
 "items.gear.armor.tier1.cleric.heroClericGloves.Description","These red leather gloves are a hallmark of the feared Clerics of Coventon.","هذه القفازات الجلدية الحمراء هي العلامة الفارقة لرجال دين كوفنتون المرهوبين."
-"items.gear.armor.tier1.cleric.heroClericGloves.Name","Cleric Gloves","قفازات رجل الدين"
+"items.gear.armor.tier1.cleric.heroClericGloves.Name","Cleric Gloves","قفازات الكاهن"
 "items.gear.armor.tier1.cleric.heroClericHelmet.Description","This prestigious red bonnet is said to protect the Clerics of Coventon from impure thoughts.","يُقال إن هذه القلنسوة الحمراء الرفيعة تحمي رجال دين كوفنتون من الأفكار الدنسة."
-"items.gear.armor.tier1.cleric.heroClericHelmet.Name","Cleric Bonnet","قلنسوة رجل الدين"
+"items.gear.armor.tier1.cleric.heroClericHelmet.Name","Cleric Bonnet","قلنسوة الكاهن"
 "items.gear.armor.tier1.cleric.heroClericPants.Description","These crimson leather trousers weren't woven by mystics; but when you feel them you'll think they were.","لم ينسج المتصوفة هذا السروال الجلدي القرمزي؛ لكن حين تلمسه ستظن أنهم فعلوا."
-"items.gear.armor.tier1.cleric.heroClericPants.Name","Cleric Leggings","لفافات ساقي رجل الدين"
+"items.gear.armor.tier1.cleric.heroClericPants.Name","Cleric Leggings","لفافات ساقي الكاهن"
 "items.gear.armor.tier1.duelist.heroDuelistBodyArmor.Description","A tarnished robe, ideal for quick movement and treachery.","رداء باهت، مثالي للحركة السريعة والغدر بالخصوم."
 "items.gear.armor.tier1.duelist.heroDuelistBodyArmor.Name","Duelist Tunic","سترة المبارز"
 "items.gear.armor.tier1.duelist.heroDuelistGloves.Description","Leather gloves lined with metal studs, for light protection.","قفازات جلدية مبطنة بمسامير معدنية، لتوفير حماية خفيفة."
@@ -913,7 +913,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier2.orlandA.heroOrlandAHelmet.Name","Tanth Harvester Helmet","خوذة حاصد تانث"
 "items.gear.armor.tier2.orlandA.heroOrlandAPants.Description","It's said that the Knights of Tanth wear crimson so they always have somewhere to wipe their blades.","يقال إن فرسان تانث يرتدون القرمزي ليكون لديهم دائمًا موضع يمسحون به نصالهم."
 "items.gear.armor.tier2.orlandA.heroOrlandAPants.Name","Tanth Harvester Greaves","دروع ساقي حاصد تانث"
-"items.gear.armor.tier2.orlandC.heroOrlandCBodyArmor.Description","An impeccable garment from Tanth, possibly woven from the rich fur of a Kylesh seal.","رداء لا تشوبه شائبة من تانث، يُرجح أنه نُسج من فراء فقمة كايلش الفاخر."
+"items.gear.armor.tier2.orlandC.heroOrlandCBodyArmor.Description","An impeccable garment from Tanth, possibly woven from the rich fur of a Kylesh seal.","رداء لا تشوبه شائبة من تانث، يُرجح أنه نُسج من فراء فقمة كايليش الفاخر."
 "items.gear.armor.tier2.orlandC.heroOrlandCBodyArmor.Name","Tanth Scout Armor","درع كشاف تانث"
 "items.gear.armor.tier2.orlandC.heroOrlandCGloves.Description","Sleek leather gloves worn by a Tanth marauder, for those who like to murder in style.","قفازات جلدية أنيقة يرتديها مغيرو تانث، لأولئك الذين يفضلون القتل بأسلوب رفيع."
 "items.gear.armor.tier2.orlandC.heroOrlandCGloves.Name","Tanth Scout Fingers","أصابع كشاف تانث"
@@ -954,13 +954,13 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier2.risenVagabond.heroRisenVagabondPants.Description","When the bloodshed and battle lulls, one must find other ways to entertain.","عندما تخبو نيران سفك الدماء وتهدأ وطأة المعارك، لا بد للمرء أن يجد سبلاً أخرى للترفيه."
 "items.gear.armor.tier2.risenVagabond.heroRisenVagabondPants.Name","Vagabond Leg Guards","واقيات ساقي المتشرد"
 "items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierBodyArmor.Description","Sacrament endures.","ساكرامنت تصمد."
-"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierBodyArmor.Name","Sacrament Guardian Armor","درع حامي ساكرامنت"
+"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierBodyArmor.Name","Sacrament Guardian Armor","درع حارس ساكرامنت"
 "items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierGloves.Description","Sacrament endures.","ساكرامنت تصمد."
-"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierGloves.Name","Sacrament Guardian Gloves","قفازات حامي ساكرامنت"
+"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierGloves.Name","Sacrament Guardian Gloves","قفازات حارس ساكرامنت"
 "items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierHelmet.Description","Sacrament endures.","ساكرامنت تصمد."
-"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierHelmet.Name","Sacrament Guardian Helm","خوذة حامي ساكرامنت"
+"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierHelmet.Name","Sacrament Guardian Helm","خوذة حارس ساكرامنت"
 "items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierPants.Description","Sacrament endures.","ساكرامنت تصمد."
-"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierPants.Name","Sacrament Guardian Pants","سروال حامي ساكرامنت"
+"items.gear.armor.tier2.sacramentSoldier.heroSacramentSoldierPants.Name","Sacrament Guardian Pants","سروال حارس ساكرامنت"
 "items.gear.armor.tier2.spearman.heroSpearmanBodyArmor.Description","Sturdy, robust armor hammered in the forges of Eversol's greatest smiths.","درع متين وصلب طُرق في كور أعتى حدادي إيفرسول."
 "items.gear.armor.tier2.spearman.heroSpearmanBodyArmor.Name","Spearman's Brace","دعامة حامل الرمح"
 "items.gear.armor.tier2.spearman.heroSpearmanGloves.Description","A pair of thick iron gloves, good for preventing injury and callouses.","زوج من القفازات الحديدية السميكة، ممتاز لمنع الإصابات وتصلب راحة اليد."
@@ -1003,7 +1003,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier2.tanth.tanthCaptainArmor.Name","Tanth Captain Armor","درع قائد تانث"
 "items.gear.armor.tier2.tanth.tanthCaptainCask.Description","The helm of an elite marauder from Tanth, a madman from a mad land.","خوذة مغير نخبوي من تانث، مجنون قادم من بلاد الجنون."
 "items.gear.armor.tier2.tanth.tanthCaptainCask.Name","Tanth Captain Cask","خوذة قائد تانث"
-"items.gear.armor.tier2.tanth.tanthCaptainGloves.Description","A pair of vivid gloves dyed with crushed madder root, probably plundered from the coasts of Waithe.","زوج من القفازات الزاهية المصبوغة بجذور الفوة المسحوقة، نُهبت على الأرجح من سواحل ويث."
+"items.gear.armor.tier2.tanth.tanthCaptainGloves.Description","A pair of vivid gloves dyed with crushed madder root, probably plundered from the coasts of Waithe.","زوج من القفازات الزاهية المصبوغة بجذور الفوة المسحوقة، نُهبت على الأرجح من سواحل وايث."
 "items.gear.armor.tier2.tanth.tanthCaptainGloves.Name","Tanth Captain Gloves","قفازات قائد تانث"
 "items.gear.armor.tier2.tanth.tanthCaptainStalkers.Description","Crimson for walking, crimson for stalking, crimson for killing.","قرمزية للمسير، قرمزية للمطاردة، قرمزية للقتل وسفك الدماء."
 "items.gear.armor.tier2.tanth.tanthCaptainStalkers.Name","Tanth Captain Stalkers","مترصدو قائد تانث"
@@ -1045,7 +1045,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier3.birdWarriorA.madBramblersLegs.Name","Mad Brambler's Legs","ساقا العليق المجنون"
 "items.gear.armor.tier3.birdWarriorA.madBramblersTuft.Description","Where once was the head of a man, now shall be only plumage.","حيث كان رأس امرئ ذات يوم، لن يكون الآن سوى الريش."
 "items.gear.armor.tier3.birdWarriorA.madBramblersTuft.Name","Mad Brambler's Tuft","خصلة العليق المجنون"
-"items.gear.armor.tier3.birdWarriorB.stalkingJaysCoat.Description","The feathers of this cloak are said to come from the Kestrels of Waithe - exceedingly rare on Sacra.","يقال إن ريش هذه العباءة مأخوذ من عواسق ويث - وهي نادرة للغاية في ساكرا."
+"items.gear.armor.tier3.birdWarriorB.stalkingJaysCoat.Description","The feathers of this cloak are said to come from the Kestrels of Waithe - exceedingly rare on Sacra.","يقال إن ريش هذه العباءة مأخوذ من عواسق وايث - وهي نادرة للغاية في ساكرا."
 "items.gear.armor.tier3.birdWarriorB.stalkingJaysCoat.Name","Stalking Jay's Coat","معطف القيق المترصد"
 "items.gear.armor.tier3.birdWarriorB.stalkingJaysCrest.Description","The crown is rumored to be dyed red from the Great Beak herself placing a bloody hand upon the Jay's head during its rite of initiation.","يُشاع أن التاج صُبغ بالأحمر إثر وضع المنقار العظيم يدها الملطخة بالدماء على رأس القيق أثناء طقس بدئه."
 "items.gear.armor.tier3.birdWarriorB.stalkingJaysCrest.Name","Stalking Jay's Crest","عرف القيق المترصد"
@@ -1148,13 +1148,13 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier3.ellsworth.heroEllsworthPants.Description","Leather breeches that were hand-made in Marin Village, though not many people know this.","سروال جلدي خيط يدويًا في قرية مارين، مع أن القليل من الناس يعلمون ذلك."
 "items.gear.armor.tier3.ellsworth.heroEllsworthPants.Name","Noble Leather Breeches","سروال النبيل الجلدي"
 "items.gear.armor.tier3.falseGuardian.falseGuardianBodyArmor.Description","Those foolish or greedy enough to steal ancient Cerim armor find themselves trapped within their own tomb.","أولئك الذين غلبهم الطمع أو الغباء لسرقة دروع السيريم القديمة يجدون أنفسهم محبوسين داخل قبورهم الخاصة."
-"items.gear.armor.tier3.falseGuardian.falseGuardianBodyArmor.Name","False Guardian's Robe","رداء الحامي الزائف"
+"items.gear.armor.tier3.falseGuardian.falseGuardianBodyArmor.Name","False Guardian's Robe","رداء الحارس الزائف"
 "items.gear.armor.tier3.falseGuardian.falseGuardianGloves.Description","Gauntlets such as these litter Sacra - relics of an ancient war - daring only the most desperate to slip them on.","تنتشر مثل هذه القفازات في أنحاء ساكرا - بقايا حرب قديمة - تتحدى أكثر البائسين يأسًا لارتدائها."
-"items.gear.armor.tier3.falseGuardian.falseGuardianGloves.Name","False Guardian's Palms","كفوف الحامي الزائف"
+"items.gear.armor.tier3.falseGuardian.falseGuardianGloves.Name","False Guardian's Palms","كفوف الحارس الزائف"
 "items.gear.armor.tier3.falseGuardian.falseGuardianHelmet.Description","It's unknown if the poor souls trapped beneath the ancient helm are still alive, dead, or some horror in between.","لا أحد يدري ما إذا كانت الأرواح البائسة المحبوسة تحت هذه الخوذة العتيقة لا تزال حية، أم ميتة، أم في منزلة مروعة بينهما."
-"items.gear.armor.tier3.falseGuardian.falseGuardianHelmet.Name","False Guardian's Helm","خوذة الحامي الزائف"
+"items.gear.armor.tier3.falseGuardian.falseGuardianHelmet.Name","False Guardian's Helm","خوذة الحارس الزائف"
 "items.gear.armor.tier3.falseGuardian.falseGuardianPants.Description","Some say that, late at night in Sacrament's cemetery, you can hear the sound of thudding steps far below.","يقول البعض إنه في أواخر الليل بمقبرة ساكرامنت، يمكنك سماع صوت وقع خطوات ثقيلة في الأعماق السحيقة."
-"items.gear.armor.tier3.falseGuardian.falseGuardianPants.Name","False Guardian's Greaves","دروع ساقي الحامي الزائف"
+"items.gear.armor.tier3.falseGuardian.falseGuardianPants.Name","False Guardian's Greaves","دروع ساقي الحارس الزائف"
 "items.gear.armor.tier3.falseHarbinger.falseHarbingerBodyArmor.Description","The armor may be ancient Cerim, but the body found within it is somehow both far younger and long dead.","قد يكون الدرع سيريميًا قديمًا، لكن الجسد الموجود بداخله أصغر سنًا بكثير وميت منذ زمن بعيد."
 "items.gear.armor.tier3.falseHarbinger.falseHarbingerBodyArmor.Name","False Harbinger's Raiment","كسوة النذير الزائف"
 "items.gear.armor.tier3.falseHarbinger.falseHarbingerGloves.Description","They shiver with the energy of the ancient, the Sayer's words long since twisted into lies.","ترتجف بطاقة القدماء، بعد أن حُرفت كلمات الناطق منذ زمن وتحولت إلى أكاذيب."
@@ -1205,13 +1205,13 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.armor.tier3.lanark.heroLanarkPants.Name","Conjurer's Trousers","سروال المشعوذ"
 "items.gear.armor.tier3.lanark.heroLanarkVariationBBodyArmor.Description","The coat of a traveling seer, who delved too far into the fell arts of the clerics from Giranoth.","معطف عرّاف متجول، تعمق كثيرًا في فنون رجال الدين المشؤومة من غيرانوث."
 "items.gear.armor.tier3.lanark.heroLanarkVariationBBodyArmor.Name","Vile Conjurer's Tunic","سترة المشعوذ الخبيث"
-"items.gear.armor.tier3.magetrainer.heroMagetrainerBodyArmor.Description","The drapings of a cleric from Blackhewn, on the eastern edge of The Seethe.","أردية رجل دين من بلاك-هيون، على الحافة الشرقية من الغليان."
+"items.gear.armor.tier3.magetrainer.heroMagetrainerBodyArmor.Description","The drapings of a cleric from Blackhewn, on the eastern edge of The Seethe.","أردية كاهن من بلاك-هيون، على الحافة الشرقية من الغليان."
 "items.gear.armor.tier3.magetrainer.heroMagetrainerBodyArmor.Name","Blackhewn Mage's Robes","أردية ساحر بلاك-هيون"
 "items.gear.armor.tier3.magetrainer.heroMagetrainerGloves.Description","Sewn from a sinister black cloth designed to amplify mystical powers.","خيطت من قماش أسود خبيث صُمم لتضخيم القوى السحرية والغامضة."
 "items.gear.armor.tier3.magetrainer.heroMagetrainerGloves.Name","Blackhewn Mage's Gloves","قفازات ساحر بلاك-هيون"
 "items.gear.armor.tier3.magetrainer.heroMagetrainerPants.Description","Although they wear shoes, it is said that the clerics from Blackhewn never touch the ground.","رغم أنهم يرتدون أحذية، إلا أنه يُقال إن رجال الدين من بلاك-هيون لا يلمسون الأرض أبدًا."
 "items.gear.armor.tier3.magetrainer.heroMagetrainerPants.Name","Blackhewn Mage's Breeches","سروال ساحر بلاك-هيون"
-"items.gear.armor.tier3.mindcontroller.heroMindcontrollerBodyArmor.Description","The diseased rags of a former Dasha cleric.","الأسمال الموبوءة لرجل دين سابق من داشا."
+"items.gear.armor.tier3.mindcontroller.heroMindcontrollerBodyArmor.Description","The diseased rags of a former Dasha cleric.","الأسمال الموبوءة لكاهن سابق من الداشا."
 "items.gear.armor.tier3.mindcontroller.heroMindcontrollerBodyArmor.Name","The Caretaker's Habit","كسوة الراعي"
 "items.gear.armor.tier3.mindcontroller.heroMindcontrollerPants.Description","The religious wrappings of the Dasha faithful, now malign and corrupted.","اللفافات الدينية لمؤمني داشا، أصبحت الآن خبيثة وفاسدة."
 "items.gear.armor.tier3.mindcontroller.heroMindcontrollerPants.Name","The Caretaker's Tatters","أسمال الراعي"
@@ -1507,7 +1507,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.bows.woodlandProtector.Name","Woodland Protector","حامي الغابات"
 "items.gear.offHands.bows.yewLongbow.Description","Strong yet lissome, some say a yew bow won’t fire unless the shot feeds a stomach or ends a monster.","قوي ومرن في آن واحد؛ يقول البعض إن قوس خشب الطقسوس يصمد حتى بعد أن تبلى عظام صاحبه."
 "items.gear.offHands.bows.yewLongbow.Name","Yew Longbow","قوس طقسوس طويل"
-"items.gear.offHands.hooks.jawGutter.Description","The ghastly hook of the Deadtide's leader, who was driven mad by the fumes of a plagued whale carcass.","الخطاف المروع لزعيم المد الميت، صُمم لينتزع فكوك الضحايا ويعلق جثثهم على صواري السفن."
+"items.gear.offHands.hooks.jawGutter.Description","The ghastly hook of the Deadtide's leader, who was driven mad by the fumes of a plagued whale carcass.","الخطاف المروع لزعيم المد الميت، الذي أفقدته أبخرة جيفة حوت موبوءة صوابه."
 "items.gear.offHands.hooks.jawGutter.Name","Jaw Gutter","شاق الفك"
 "items.gear.offHands.lights.BloomedBell.Description","A heavy lantern enwreathed in strange growths. They seem to feed off the light within.","فانوس ثقيل محاط بنباتات غريبة ومتوهجة، يبث ضوءًا أخضر غامضًا يبدد عتمة المستنقعات."
 "items.gear.offHands.lights.BloomedBell.Name","Bloomed Bell","جرس مزهر"
@@ -1515,8 +1515,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.lights.Lantern.Name","Lantern","فانوس"
 "items.gear.offHands.lights.MorbidWayfinder.Description","A lantern carved out of a human skull that still manages to light the way... only the way towards what?","فانوس نُحت من جمجمة بشرية يشتعل بلهب أزرق باهت، يرشد التائهين عبر مقابر السفن."
 "items.gear.offHands.lights.MorbidWayfinder.Name","Morbid Wayfinder","دليل مروع"
-"items.gear.offHands.lights.simpleTorch.Description","Held in left hand, brightens dark areas. Time-limited usage, <color=#F2E6BD>loses durability over time</color> while equipped.","مصدر ضوء بسيط وموثوق لاستكشاف الدروب المظلمة.
-تجهز لإلقاء <color=#F2E6BD>الضوء</color> على ما يحيط بك."
+"items.gear.offHands.lights.simpleTorch.Description","Held in left hand, brightens dark areas. Time-limited usage, <color=#F2E6BD>loses durability over time</color> while equipped.","يُحمل في اليد اليسرى، فينير المناطق المظلمة. استخدامه محدود بوقت، إذ <color=#F2E6BD>يفقد متانته بمرور الوقت</color> أثناء تجهيزه."
 "items.gear.offHands.lights.simpleTorch.Name","Simple Torch","شعلة بسيطة"
 "items.gear.offHands.orbs.frigidSkull.Description","The skull of a traveler who froze to death amid icy peaks - you can still hear the wind howl through its sockets.","جمجمة مسافر تجمد حتى الموت في القمم الباردة، لا تزال تشع ببرودة قارسة تجمد الهواء المحيط."
 "items.gear.offHands.orbs.frigidSkull.Name","Frigid Skull","جمجمة جليدية"
@@ -1540,7 +1539,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.shields.greatshields.glacialGreatshield.Name","Glacial Greatshield","ترس جليدي عظيم"
 "items.gear.offHands.shields.greatshields.heraldicCrestShield.Description","May glory be found upon the open seas, and may God's embrace be found in death.","عسى أن يجد المرء المجد في البحار المفتوحة، وعسى أن يحميه هذا الترس النبيل من غدر العواصف."
 "items.gear.offHands.shields.greatshields.heraldicCrestShield.Name","Heraldic Crest Shield","ترس الشعار النبالي"
-"items.gear.offHands.shields.greatshields.keepersGrasp.Description","The last defense of the Inquisition, emblazoned with the reach of the one true God.","الدفاع الأخير لمحكمة التفتيش، مرصع بحديد مقدس يصد الشرور ويبث الرهبة في نفوس المارقين."
+"items.gear.offHands.shields.greatshields.keepersGrasp.Description","The last defense of the Inquisition, emblazoned with the reach of the one true God.","الدفاع الأخير لمحاكم التفتيش، تزيّنه يد الإله الواحد الحق الممتدة."
 "items.gear.offHands.shields.greatshields.keepersGrasp.Name","Keeper's Grasp","قبضة الحارس"
 "items.gear.offHands.shields.greatshields.oakenTower.Description","In your attacks, be as swift as the wind. In your defense, be as solid as a tree.","كن في هجومك سريعًا كالريح، وكن في دفاعك راسخًا كالبلوط العتيق الذي لا تزعزعه العواصف."
 "items.gear.offHands.shields.greatshields.oakenTower.Name","Oaken Tower","برج البلوط"
@@ -1548,7 +1547,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.shields.greatshields.risenPavise.Name","Risen Pavise","ترس الناهضين الكبير"
 "items.gear.offHands.shields.greatshields.rotwall.Description","The Gloam burrows through flesh and bone and caverns of stone - why would steel be any different?","يتغلغل الظلام عبر اللحم والعظم، لكن هذا الحاجز الموبوء يصد حتى أشد الضربات ضراوة."
 "items.gear.offHands.shields.greatshields.rotwall.Name","Rotwall","جدار العفن"
-"items.gear.offHands.shields.greatshields.serenity.Description","A powerful shield hammered by a reclusive cult of druids from Waithe, about which little is known.","ترس جبار طرقه حداد منعزل سعى للسلام، فاكتشف أن السلام لا يُحمى إلا بدرع لا ينكسر."
+"items.gear.offHands.shields.greatshields.serenity.Description","A powerful shield hammered by a reclusive cult of druids from Waithe, about which little is known.","ترس جبار طرقته طائفة منعزلة من الدرويد في وايث، لا يُعرف عنها إلا القليل."
 "items.gear.offHands.shields.greatshields.serenity.Name","Serenity","سكينة"
 "items.gear.offHands.shields.greatshields.serpentguard.Description","The undulating formations of Seethe regiments have been known to confuse if not outright dizzy opposing troops.","تحاكي تشكيلات هذا الترس المتموجة حراشف الأفاعي البحرية العملاقة لتبديد طاقة ضربات الخصم."
 "items.gear.offHands.shields.greatshields.serpentguard.Name","Serpentguard","حارس الأفعى"
@@ -1558,9 +1557,9 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.shields.lightShields.banditsTarge.Name","Bandit's Targe","درقة قاطع الطريق"
 "items.gear.offHands.shields.lightShields.batteredBuckler.Description","Every divot on this shield is a mark of glory. Until the one that pierces it through.","كل فجوة وثلم على هذا الترس علامة على ضربة كانت كفيلة بإنهاء حياة حامله لولا تدخله السريع."
 "items.gear.offHands.shields.lightShields.batteredBuckler.Name","Battered Buckler","ترس صغير مهترئ"
-"items.gear.offHands.shields.lightShields.glimmeringBulwark.Description","A shield polished and buffed until your enemies can see themselves in it. Do them the kindness of offering a closer look.","ترس صغير صُقل حتى يرى خصمك ارتعاش عينيه فيه قبل أن تطبق عليه هجومك المضاد."
+"items.gear.offHands.shields.lightShields.glimmeringBulwark.Description","A shield polished and buffed until your enemies can see themselves in it. Do them the kindness of offering a closer look.","ترس صُقل ولُمّع حتى يرى أعداؤك أنفسهم فيه. فأحسن إليهم وامنحهم نظرة أقرب."
 "items.gear.offHands.shields.lightShields.glimmeringBulwark.Name","Glimmering Bulwark","حصن متلألئ"
-"items.gear.offHands.shields.lightShields.studdedBuckler.Description","A pockmarked circle of steel offering a thin veil of protection.","دائرة فولاذية منقرّة توفر دفاعًا ممتازًا مع إمكانية توجيه لكمات ساحقة بالمسامير البارزة."
+"items.gear.offHands.shields.lightShields.studdedBuckler.Description","A pockmarked circle of steel offering a thin veil of protection.","دائرة فولاذية منقّرة توفر غطاءً رقيقاً من الحماية."
 "items.gear.offHands.shields.lightShields.studdedBuckler.Name","Studded Buckler","ترس صغير مرصع"
 "items.gear.offHands.shields.lightShields.woodenHowler.Description","Defend yourself with the ferocity of a lion; or else flee with the haste of a stag.","دافع عن نفسك بضراوة وحش محاصر؛ فخشب هذا الترس يصرخ عند كل اشتباك حامياً حامله."
 "items.gear.offHands.shields.lightShields.woodenHowler.Name","Wooden Howler","العواء الخشبي"
@@ -1574,7 +1573,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.shields.mediumShields.barredEntry.Name","Barred Entry","مدخل موصد"
 "items.gear.offHands.shields.mediumShields.bearheartGuard.Description","The symbol of Sacrament. The color of an uncertain dawn. The hope to survive just one more day.","رمز ساكرامنت العتيد؛ يحمل لون دم محارب قديم واجه دببة الغابة بيدين عاريتين."
 "items.gear.offHands.shields.mediumShields.bearheartGuard.Name","Bearheart Guard","حارس قلب الدب"
-"items.gear.offHands.shields.mediumShields.blazonedRivershield.Description","""Catch a fish, catch a cold, catch a secret 'fore you're told"" - Havenport children's song ","""اصطد سمكة، أو أصب بالبرد، أو اصطد فرصة ثانية للبقاء بصد ضربة فتاكة بهذا الترس."""
+"items.gear.offHands.shields.mediumShields.blazonedRivershield.Description","""Catch a fish, catch a cold, catch a secret 'fore you're told"" - Havenport children's song ","""اصطد سمكة، أصب بالبرد، والتقط سراً قبل أن يُقال لك"" - أغنية أطفال من هافنبورت"
 "items.gear.offHands.shields.mediumShields.blazonedRivershield.Name","Blazoned Rivershield","ترس النهر المنقوش"
 "items.gear.offHands.shields.mediumShields.eyeOfTheBeholder.Description","A rare and unusual shield not forged in Phalen, despite its prominent eye. Rumors say it was hammered by a mad tinker somewhere in the Shattered Hand.","ترس نادر وغير عادي لم يُطرق في فالن، بالرغم من عينه البارزة. تقول الشائعات إنه صُنع على يد سمكري مجنون في مكان ما في اليد المحطمة."
 "items.gear.offHands.shields.mediumShields.eyeOfTheBeholder.Name","Eye of the Beholder","عين الناظر"
@@ -1584,7 +1583,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.offHands.shields.mediumShields.gloriedBarricade.Name","Gloried Barricade","حاجز مجيد"
 "items.gear.offHands.shields.mediumShields.heartsDesire.Description","The shield of an adolescent squire, one who has yet to take a life on the battlefield.","ترس مرافق شاب أقسم على حماية رفيقه حتى الرمق الأخير، وخط على سطحه أمنياته الخالصة."
 "items.gear.offHands.shields.mediumShields.heartsDesire.Name","Heart's Desire","مراد القلب"
-"items.gear.offHands.shields.mediumShields.immortalNest.Description","A powerful shield rumored to be the demented creation of a Balak Taw warlord - but no one knows for sure.","ترس قوي يُشاع أنه صُنع من أغصان شجرة مقدسة تسكنها طيور لا تموت."
+"items.gear.offHands.shields.mediumShields.immortalNest.Description","A powerful shield rumored to be the demented creation of a Balak Taw warlord - but no one knows for sure.","ترس قوي يُشاع أنه من صنع أمير حرب مجنون من البالاك تاو، لكن لا أحد يعلم يقيناً."
 "items.gear.offHands.shields.mediumShields.immortalNest.Name","Immortal Nest","عش خالد"
 "items.gear.offHands.shields.mediumShields.kiteShield.Description","A sleek and swift defender, one of the finest of its kind - but beaten ragged from years of battle.","مدافع رشيق وسريع، وواحد من أكثر التصاميم تفضيلاً بين فرسان المشاة على مر العصور."
 "items.gear.offHands.shields.mediumShields.kiteShield.Name","Kite Shield","ترس لوزي"
@@ -1605,7 +1604,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.rings.agilityRing.Name","Agility Ring","خاتم الرشاقة"
 "items.gear.rings.bandOfCalmness.Description","""The eternal gods know only the world as it was, the Born God sees the world as it could be."" - Litany of Hope","""لا تعرف الآلهة الخالدة إلا العالم كما كان، بينما يرى الإله المولود العالم كما يمكن أن يكون."" - ابتهال الأمل"
 "items.gear.rings.bandOfCalmness.Name","Band of Calmness","حلقة الهدوء"
-"items.gear.rings.battlecryRing.Description","""Let their screams be our battle cry. Let their whimpers be our last words."" - Elegy of the Unspoken","""لتكن صرخاتهم صيحة حربنا، ولتكن أناتهم كلماتنا الأخيرة."" - مرثية ما لا يُنطق"
+"items.gear.rings.battlecryRing.Description","""Let their screams be our battle cry. Let their whimpers be our last words."" - Elegy of the Unspoken","""لتكن صرخاتهم صيحة حربنا، ولتكن أناتهم كلماتنا الأخيرة."" - مرثية الصامتين"
 "items.gear.rings.battlecryRing.Name","Battlecry Ring","خاتم صيحة الحرب"
 "items.gear.rings.cerimRing.Description","…","خاتم قديم يحمل رمز السيريم، يتردد فيه صدى قوة لا تخبو."
 "items.gear.rings.cerimRing.Name","Cerim Ring","خاتم السيريم"
@@ -1637,7 +1636,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.rings.ringOfDetermination.Name","Ring of Determination","خاتم العزيمة"
 "items.gear.rings.ringOfTruth.Description","…","خاتم نقي يكشف الأوهام ويهدي حامله نحو الحق في أحلك الظلمات."
 "items.gear.rings.ringOfTruth.Name","Ring of Truth","خاتم الحقيقة"
-"items.gear.rings.runeRing.Description","""The Sayer speaks for us. So we cloak ourselves in silence."" - Elegy of the None","""المتحدث يتكلم نيابة عنا، لذا نستر وجوهنا ونترك أفعالنا تشهد بإيماننا."" - تعاليم الرون"
+"items.gear.rings.runeRing.Description","""The Sayer speaks for us. So we cloak ourselves in silence."" - Elegy of the None","""الناطق يتكلم عنا، لذا نتدثر بالصمت."" - مرثية العدم"
 "items.gear.rings.runeRing.Name","Rune Ring","خاتم الرون"
 "items.gear.rings.scarletRing.Description","""They want what you have. They are what you want. Take."" -  Prayer of Betrayal","""يريدون ما تملك، وهم ما تخشى؛ فاخضب يديك بدمائهم قبل أن يخضبوا أرضك."" - شريعة السيف"
 "items.gear.rings.scarletRing.Name","Scarlet Ring","خاتم قرمزي"
@@ -1655,13 +1654,13 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.rings.thistleRing.Name","Thistle Ring","خاتم الشوك"
 "items.gear.rings.willowCapRing.Description","""Place your lips to the earth, oh Mother, and breathe warmth into my harvest."" - Hymn of Growth","""ضعي شفتيك على الأرض يا أماه، واستمعي إلى صرخات الجذور التي تخنقها العتمة."" - رثاء الأرض"
 "items.gear.rings.willowCapRing.Name","Willow Cap Ring","خاتم قبعة الصفصاف"
-"items.gear.rings.wovenRing.Description","""Thread your fingers through my own, oh Maker, and shape the clay of my becoming."" - Hymn of Form ","""شابك أصابعك بأصابعي يا رفيق الدرب، فلن يقطع حبل وحدتنا أي نصل في هذا العالم."" - قسم الرفاق"
+"items.gear.rings.wovenRing.Description","""Thread your fingers through my own, oh Maker, and shape the clay of my becoming."" - Hymn of Form ","""شابك أصابعك بأصابعي يا أيها الصانع، وشكّل طين كينونتي."" - ترنيمة الهيئة"
 "items.gear.rings.wovenRing.Name","Woven Ring","خاتم منسوج"
 "items.gear.weapons.1Handed.axes.boarskinTusk.Description","Favored by the Boarskin clan, this rugged axe features a jagged edge mimicking the ferocity of a wild boar's tusks.","فأس خشنة يفضلها عشيرة جلود الخنازير، وتتميز بنصل عريض ومنحنٍ قادر على تقطيع اللحم والعظام على حد سواء."
 "items.gear.weapons.1Handed.axes.boarskinTusk.Name","Boarskin Tusk","ناب جلد الخنزير"
 "items.gear.weapons.1Handed.axes.huntersAxe.Description","A simple axe carried by hunters to make a fast shelter or a faster kill.","فأس بسيطة يحملها الصيادون لإقامة مأوى سريع في البرية أو الدفاع عن أنفسهم ضد المفترسات."
 "items.gear.weapons.1Handed.axes.huntersAxe.Name","Hunter's Axe","فأس الصياد"
-"items.gear.weapons.1Handed.axes.jadeSpinedAxe.Description","""May the grass grow over your bones"" - a blessing and a curse uttered by the tribesmen bearing this axe.","""عسى أن ينمو العشب فوق عظامك"" - بركة محفورة على نصلها تضمن ألا يطول عذاب ضحاياها."
+"items.gear.weapons.1Handed.axes.jadeSpinedAxe.Description","""May the grass grow over your bones"" - a blessing and a curse uttered by the tribesmen bearing this axe.","""عسى أن ينمو العشب فوق عظامك"" - بركة ولعنة معاً يرددها رجال القبائل الذين يحملون هذه الفأس."
 "items.gear.weapons.1Handed.axes.jadeSpinedAxe.Name","Jade-Spined Axe","فأس شوكة اليشم"
 "items.gear.weapons.1Handed.axes.ripper.Description","A battle axe, well-worn but still sharp. It has cleaved many men and seen what lies within.","فأس قتال بالية ولكنها لا تزال حادة للغاية. حصدت أرواحًا أكثر مما يرغب صانعها في تذكره."
 "items.gear.weapons.1Handed.axes.ripper.Name","Ripper","الممزق"
@@ -1693,7 +1692,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.1Handed.curvedSwords.etchedYatagan.Name","Etched Yatagan","ياتاجان منقوش"
 "items.gear.weapons.1Handed.curvedSwords.filleter.Description","A fisherman's blade, it severs cleanly and without fuss.","شفرة صياد سمك، تقطع بنظافة ودون جهد، سواء كانت سمكة أو حنجرة قاطع طريق."
 "items.gear.weapons.1Handed.curvedSwords.filleter.Name","Filleter","نصل التشفية"
-"items.gear.weapons.1Handed.curvedSwords.risenBlade.Description","A well-weighted scimitar of simple design commonly seen dangling from Risen belts.","سيف مقوس متزن بتصميم بسيط يفضله المبارزون السريعون في الموانئ الجنوبية."
+"items.gear.weapons.1Handed.curvedSwords.risenBlade.Description","A well-weighted scimitar of simple design commonly seen dangling from Risen belts.","سيف مقوس متزن بتصميم بسيط، يُرى عادةً متدلياً من أحزمة الناهضين."
 "items.gear.weapons.1Handed.curvedSwords.risenBlade.Name","Risen Blade","سيف الناهضين"
 "items.gear.weapons.1Handed.curvedSwords.rustyKhopesh.Description","The Grifkin goat men model these blades after ram horns - ideal for swift disembowelings.","صاغ رجال الماعز الجريفكين هذه الشفرات على غرار قرون الكباش، وهي مصممة لنزع أسلحة الخصوم."
 "items.gear.weapons.1Handed.curvedSwords.rustyKhopesh.Name","Rusty Khopesh","خبيش صدئ"
@@ -1719,17 +1718,17 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.1Handed.hammers.climbersPick.Name","Climber's Pick","معول المتسلق"
 "items.gear.weapons.1Handed.hammers.grimacingStone.Description","It is unknown if the stone was chiseled into the face of a man, or if a man's skull was transformed into stone.","لا يُعرف ما إذا كان الحجر قد نُحت عمدًا على هيئة وجه عابس، أم أن ضرباته الوحشية هي التي شكلت ملامحه البائسة."
 "items.gear.weapons.1Handed.hammers.grimacingStone.Name","Grimacing Stone","حجر عابس"
-"items.gear.weapons.1Handed.hammers.rostock.Description","An unsually supple hammer said to originate from the blind Stone Tappers of The Seethe.","مطرقة مرنة على نحو غير معتاد يقال إنها نشأت في ورش الحدادة المفقودة في أعالي الجبال."
+"items.gear.weapons.1Handed.hammers.rostock.Description","An unsually supple hammer said to originate from the blind Stone Tappers of The Seethe.","مطرقة مرنة على نحو غير معتاد، يقال إن أصلها يعود إلى نقّاري الحجارة العميان في الغليان."
 "items.gear.weapons.1Handed.hammers.rostock.Name","Rostock","روستوك"
 "items.gear.weapons.1Handed.hammers.singingPeal.Description","Once a year, a troupe of Havenport bards use this hammer for music. The other 364 days its use is violence.","مرة واحدة في العام، تستخدم فرقة من منشدي هافنبورت هذه المطرقة لقرع الأجراس الجنائزية تكريمًا للمفقودين في البحر."
 "items.gear.weapons.1Handed.hammers.singingPeal.Name","Singing Peal","رنين شادٍ"
 "items.gear.weapons.1Handed.maces.clericsMace.Description","A tool of ""re-education"" often used by the more enthusiastic of Caylen's devotees.","أداة لـ ""إعادة التأهيل"" كثيرًا ما يستخدمها أتباع كايلن الأكثر حماسة."
-"items.gear.weapons.1Handed.maces.clericsMace.Name","Cleric's Mace","صولجان رجل الدين"
+"items.gear.weapons.1Handed.maces.clericsMace.Name","Cleric's Mace","صولجان الكاهن"
 "items.gear.weapons.1Handed.maces.malice.Description","Some weapons blur the line between instrument of war and instrument of torture.","تطمس بعض الأسلحة الخط الفاصل بين أداة الحرب وأداة التعذيب الخالص."
 "items.gear.weapons.1Handed.maces.malice.Name","Malice","ضغينة"
 "items.gear.weapons.1Handed.maces.shrikeTree.Description","The Balak Taw learn all the worst lessons from their winged brothers - such as how to impale an enemy.","يتعلم بالاك تاو أسوأ الدروس من الطبيعة، وهذا السلاح يحاكي غصن شجرة تعلق عليها الطيور الجارحة فرائسها."
 "items.gear.weapons.1Handed.maces.shrikeTree.Name","Shrike Tree","شجرة الصرد"
-"items.gear.weapons.1Handed.maces.theLastWord.Description","Only once the silence is complete - one crushing blow at a time - will the Cerim's task be fulfilled.","حين يسود الصمت التام - ضربة ساحقة واحدة تكفي لإنهاء كل نقاش."
+"items.gear.weapons.1Handed.maces.theLastWord.Description","Only once the silence is complete - one crushing blow at a time - will the Cerim's task be fulfilled.","لن تكتمل مهمة السيريم إلا حين يعمّ الصمت التام - ضربة ساحقة تلو الأخرى."
 "items.gear.weapons.1Handed.maces.theLastWord.Name","The Last Word","الكلمة الأخيرة"
 "items.gear.weapons.1Handed.rapiers.moonshaft.Description","Shaped in a ""cold stone forge,"" they're said to strike faster beneath the glow of the moon.","شُكّل في ""كور الحجر البارد""، ويُقال إنه يمتص ضوء النجوم ليطعن ببرودة الصقيع."
 "items.gear.weapons.1Handed.rapiers.moonshaft.Name","Moonshaft","رمح القمر"
@@ -1745,7 +1744,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.1Handed.rapiers.tuckedFalcon.Name","Tucked Falcon","صقر منطوٍ"
 "items.gear.weapons.1Handed.spears.assegai.Description","The men of Arvos use these spears both to keep enemies at bay and test the sinking sands' depth.","يستخدم رجال أرفوس هذه الرماح لإبقاء الأعداء على مسافة آمنة أو لإلقائها بسرعة البرق."
 "items.gear.weapons.1Handed.spears.assegai.Name","Assegai","أسيجاي"
-"items.gear.weapons.1Handed.spears.coralPiercer.Description","A spear of Kylesh design, where emeralds litter the island shoals like iridescent boulders.","رمح بتصميم كيليشي فاخر، تبرز منه نتوءات صلبة تخترق الدروع وتثبت الخصوم."
+"items.gear.weapons.1Handed.spears.coralPiercer.Description","A spear of Kylesh design, where emeralds litter the island shoals like iridescent boulders.","رمح من تصميم كايليش، حيث تتناثر الزمرّدات في مياه الجزر الضحلة كصخور متلألئة."
 "items.gear.weapons.1Handed.spears.coralPiercer.Name","Coral Piercer","خارق المرجان"
 "items.gear.weapons.1Handed.spears.gnarledHarpoon.Description","A rustic harpoon designed to bury itself in a whale's hide and not let go.","حربة ريفية صُممت لتغوص في جلد الحيتان السميك ولا تخرج إلا مصحوبة بقطع من اللحم."
 "items.gear.weapons.1Handed.spears.gnarledHarpoon.Name","Gnarled Harpoon","حربة معقودة"
@@ -1757,7 +1756,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.1Handed.spears.proudlance.Name","Proud Lance","رمح الفخر"
 "items.gear.weapons.1Handed.spears.sacramentsSin.Description","Eight of these spears plunged into the 26th Governor of Sacrament at once, executing her for her crimes.","غُرسَت ثمانية من هذه الرماح في جسد الحاكمة السادسة والعشرين لساكرامنت دفعة واحدة، إعداماً لها على جرائمها."
 "items.gear.weapons.1Handed.spears.sacramentsSin.Name","Sacrament's Sin","خطيئة ساكرامنت"
-"items.gear.weapons.1Handed.straightSwords.azureBlade.Description","Imperfections in steel traditionally lead to weakness, but this sword's blend of twin metals imparts strength.","تؤدي العيوب في الفولاذ عادة إلى الضعف، لكن الشوائب في هذا النصل منحته صلابة خارقة ولونًا أزرق ساحرًا."
+"items.gear.weapons.1Handed.straightSwords.azureBlade.Description","Imperfections in steel traditionally lead to weakness, but this sword's blend of twin metals imparts strength.","تؤدي العيوب في الفولاذ عادةً إلى الضعف، لكن مزج المعدنين التوأمين في هذا السيف يمنحه القوة."
 "items.gear.weapons.1Handed.straightSwords.azureBlade.Name","Azure Blade","نصل أزوردي"
 "items.gear.weapons.1Handed.straightSwords.bloodRustedSword.Description","Rusted by blood and weary from death, this sword carries out its duty with grim purpose.","سيف صدمته الدماء وأرهقه القتل، يتوق لإنهاء دورة الموت أو الاستمرار فيها إلى الأبد."
 "items.gear.weapons.1Handed.straightSwords.bloodRustedSword.Name","Blood-Rusted Sword","سيف صدئ بالدماء"
@@ -1787,19 +1786,19 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.1Handed.wakizashis.windOfDeath.Name","Wind of Death","ريح الموت"
 "items.gear.weapons.1Handed.wands.allIsKnown.Description","Everything has a price. Even knowledge. Especially knowledge.","لكل شيء ثمن. حتى المعرفة. خاصة المعرفة المحرمة التي تحرق أصابع من يحاول لمسها."
 "items.gear.weapons.1Handed.wands.allIsKnown.Name","All Is Known","كل شيء معلوم"
-"items.gear.weapons.1Handed.wands.amberhusk.Description","As the rank mass dribbles away, so too does the wand’s potency, leaving only the stain of sweetness.","بينما تقطر المادة اللزجة ببطء، تقطر معها بقايا طاقة سحرية عتيقة لا تنطفئ."
+"items.gear.weapons.1Handed.wands.amberhusk.Description","As the rank mass dribbles away, so too does the wand’s potency, leaving only the stain of sweetness.","مع تقطّر الكتلة النتنة، تتلاشى قوة العصا أيضاً، فلا يبقى منها إلا أثر الحلاوة."
 "items.gear.weapons.1Handed.wands.amberhusk.Name","Amberhusk","قشرة الكهرمان"
 "items.gear.weapons.1Handed.wands.crookedKey.Description","Some doors, once opened, can be hard to shut.","بعض الأبواب، بمجرد فتحها، يصعب إغلاقها مرة أخرى."
 "items.gear.weapons.1Handed.wands.crookedKey.Name","Crooked Key","مفتاح معوج"
 "items.gear.weapons.1Handed.wands.entwinedRoot.Description","The more gnarled the tree, the more magic one might find entangled in its roots.","كلما كانت الشجرة أكثر التواءً، زاد السحر الكامن الذي يمكن للمرء استخراجه من لبها."
 "items.gear.weapons.1Handed.wands.entwinedRoot.Name","Entwined Root","جذر متشابك"
-"items.gear.weapons.1Handed.wands.flameBecomesUs.Description","A strange assemblage of mystical totems, unified only by the dark will of its wielder.","مجموعة غريبة من الرموز الطوطمية الصوفية، يوحدها العزم المظلم لمن يحملها."
+"items.gear.weapons.1Handed.wands.flameBecomesUs.Description","A strange assemblage of mystical totems, unified only by the dark will of its wielder.","مجموعة غريبة من الرموز الطوطمية الغامضة، يوحدها العزم المظلم لمن يحملها."
 "items.gear.weapons.1Handed.wands.flameBecomesUs.Name","Flame Becomes Us","اللهب غايتنا"
 "items.gear.weapons.1Handed.wands.fusedCoronet.Description","All wands are hungry. It’s up to its wielder to determine for what.","كل العصي السحرية جائعة. ويعود لحاملها تقرير ما إذا كان سيغذيها بأعدائه أم بروحه."
 "items.gear.weapons.1Handed.wands.fusedCoronet.Name","Fused Coronet","إكليل ملتحم"
 "items.gear.weapons.1Handed.wands.graspingMagusWand.Description","The Born God has many hands – see what damage just one can do.","للإله المولود أيدٍ كثيرة - فانظر كم من الدمار يمكن ليد واحدة منها أن تلحقه بالعالم."
 "items.gear.weapons.1Handed.wands.graspingMagusWand.Name","Grasping Magus Wand","عصا الساحر القابضة"
-"items.gear.weapons.1Handed.wands.hoarFrostSickle.Description","On the Isle of Kull, wheat is ice-shorn with these mystic wands – threshed and frozen for winter in a single swing.","في جزيرة كول، يُحصد القمح الجليدي بمثل هذه المناجل التي تجمد كل ما تلمسه."
+"items.gear.weapons.1Handed.wands.hoarFrostSickle.Description","On the Isle of Kull, wheat is ice-shorn with these mystic wands – threshed and frozen for winter in a single swing.","في جزيرة كول، يُحصد القمح بالجليد بهذه العصي السحرية الغامضة؛ فيُدرس ويُجمَّد للشتاء بضربة واحدة."
 "items.gear.weapons.1Handed.wands.hoarFrostSickle.Name","Hoar Frost Sickle","منجل الصقيع الأبيض"
 "items.gear.weapons.1Handed.wands.lordOfTheMuck.Description","All wands are unholy, but those made from human remains dally with the most wretched of forces.","كل العصي دنسة، لكن تلك المصنوعة من بقايا الموتى في المستنقعات تحمل دنسًا مضاعفًا."
 "items.gear.weapons.1Handed.wands.lordOfTheMuck.Name","Lord of the Muck","سيد الوحل"
@@ -1823,11 +1822,11 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.2Handed.doubleDaggers.ashSoothedDaggers.Name","Ash Soothed Daggers","خناجر مهدأة بالرماد"
 "items.gear.weapons.2Handed.doubleDaggers.bleedersDelight.Description","Daggers designed for rapid, deep punctures to desanguinate with ease.","خناجر صُممت لإحداث طعنات عميقة وسريعة تسحب الدماء بغزارة يصعب وقفها."
 "items.gear.weapons.2Handed.doubleDaggers.bleedersDelight.Name","Bleeder's Delight","بهجة النزاف"
-"items.gear.weapons.2Handed.doubleDaggers.brothersKeepers.Description","""Which blade will stand watch while the other sleeps? Neither, my blades never rest."" - old Kylesh proverb","""أي النصلين سيقف حارسًا بينما يغوص الآخر في العتمة؟ شفرتان تؤديان رقصة موت متناغمة."""
+"items.gear.weapons.2Handed.doubleDaggers.brothersKeepers.Description","""Which blade will stand watch while the other sleeps? Neither, my blades never rest."" - old Kylesh proverb","""أي النصلين سيقف حارساً بينما ينام الآخر؟ لا هذا ولا ذاك، فنصلاي لا يرتاحان أبداً."" - مثل قديم من كايليش"
 "items.gear.weapons.2Handed.doubleDaggers.brothersKeepers.Name","Brothers Keepers","حارسا الإخوة"
 "items.gear.weapons.2Handed.doubleDaggers.chippedDaggers.Description","It's a cruel irony that the more a dagger decays, the more viciously it tears into flesh.","من المفارقات القاسية أنه كلما تآكل الخنجر وكثرت ثلومه، كلما أصبحت جراحه أكثر تمزقًا ووحشية."
 "items.gear.weapons.2Handed.doubleDaggers.chippedDaggers.Name","Chipped Daggers","خناجر مثلومة"
-"items.gear.weapons.2Handed.doubleDaggers.rogueMesser.Description","A rogue's dagger should be forged as a rogue's life is lived - not too short, not too long, and ending swiftly.","ينبغي لخنجر الصعلوك أن يُصاغ كما يعيش صاحبه: بلا قيود، حادًا بما يكفي لقطع الخيوط، وسريعًا بما يكفي لإنهاء النزاع في طرفة عين."
+"items.gear.weapons.2Handed.doubleDaggers.rogueMesser.Description","A rogue's dagger should be forged as a rogue's life is lived - not too short, not too long, and ending swiftly.","ينبغي أن يُصاغ خنجر الصعلوك كما يعيش الصعلوك حياته: لا قصيراً جداً ولا طويلاً جداً، وينتهي سريعاً."
 "items.gear.weapons.2Handed.doubleDaggers.rogueMesser.Name","Rogue Messer","خنجر الصعلوك"
 "items.gear.weapons.2Handed.gauntlets.clawOfTheCrescentMoon.Description","When a body is discovered at daybreak with three deep rents down its back, authorities know to leave well enough alone.","حين يُعثر على جثة عند بزوغ الفجر ممزقة بضربة منحنية كالهلال، يدرك الجميع أن قاتل الظل قد أتم مهمته."
 "items.gear.weapons.2Handed.gauntlets.clawOfTheCrescentMoon.Name","Claw of the Crescent Moon","مخلب الهلال"
@@ -1837,7 +1836,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.2Handed.gauntlets.cursedUnguis.Name","Cursed Unguis","مخلب ملعون"
 "items.gear.weapons.2Handed.gauntlets.deadfang.Description","Late at night, when the world is quiet and still, you can faintly hear it pleading for its next meal.","في وقت متأخر من الليل، حين يهدأ العالم، يزعم البعض أن هذه القفازات تصدر صريرًا جائعًا لكسر الفكوك."
 "items.gear.weapons.2Handed.gauntlets.deadfang.Name","Deadfang","ناب ميت"
-"items.gear.weapons.2Handed.gauntlets.emeraldTalons.Description","Not all craftsmen work the loom or potter’s wheel. The Balak Taw know - violence too is an art.","لا يعمل كل الحرفيين على النول أو عجلة الخزاف؛ فقد صاغ سيد أحجار هذه المخالب لتجمع بين الفخامة والفتك."
+"items.gear.weapons.2Handed.gauntlets.emeraldTalons.Description","Not all craftsmen work the loom or potter’s wheel. The Balak Taw know - violence too is an art.","لا يعمل كل الحرفيين على النول أو عجلة الخزّاف؛ فالبالاك تاو يعلمون أن العنف أيضاً فن."
 "items.gear.weapons.2Handed.gauntlets.emeraldTalons.Name","Emerald Talons","مخالب الزمرد"
 "items.gear.weapons.2Handed.gauntlets.gossamerGauntlets.Description","With steel spun fine as a spider’s thread, these blades rip wounds as gaping as a bear's bite.","فولاذ مغزول بدقة كخيوط العنكبوت، يمنح مرتديها خفة لا تُضاهى مع شفرات مخفية تقطع بنعومة."
 "items.gear.weapons.2Handed.gauntlets.gossamerGauntlets.Name","Gossamer Gauntlets","قفازات الحرير الرقيق"
@@ -1855,17 +1854,17 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.2Handed.gauntlets.sunsScorn.Name","Sun's Scorn","ازدراء الشمس"
 "items.gear.weapons.2Handed.gauntlets.swampNail.Description","War is messy. Why shouldn’t one’s injuries be the same?","الحرب فوضوية وبشعة، فلماذا لا تكون جراح المرء قذرة ومسمومة مثلها تمامًا؟"
 "items.gear.weapons.2Handed.gauntlets.swampNail.Name","Swamp Nail","مسمار المستنقع"
-"items.gear.weapons.2Handed.gauntlets.theDawnNeverComes.Description","Cerim texts contain no reference to a life after the Pestilence is gone.","لا تحوي نصوص السيريم أي إشارة لحياة بعد الموت؛ فقط ظلام أبدي ينتظر من تسقطهم هذه القفازات."
+"items.gear.weapons.2Handed.gauntlets.theDawnNeverComes.Description","Cerim texts contain no reference to a life after the Pestilence is gone.","لا تحوي نصوص السيريم أي إشارة إلى حياة بعد زوال الوباء."
 "items.gear.weapons.2Handed.gauntlets.theDawnNeverComes.Name","The Dawn Never Comes","الفجر لا يأتي أبدًا"
 "items.gear.weapons.2Handed.gauntlets.wovenWraps.Description","Simple cloth wraps for those who trust that their fists are plenty hard enough.   ","لفائف قماشية بسيطة لمن يثقون بأن قبضاتهم المجردة وسرعتهم تكفيان لتحطيم أعدائهم."
 "items.gear.weapons.2Handed.gauntlets.wovenWraps.Name","Woven Wraps","لفائف منسوجة"
 "items.gear.weapons.2Handed.greataxes.banditsCleaver.Description","A heavy iron axe carried often by bandits, and a testament to the fact that not all threats are hollow.","فأس حديدية ثقيلة يحملها قطاع الطرق، وهي أداة لإثارة الرعب وقطع سبل النجاة."
 "items.gear.weapons.2Handed.greataxes.banditsCleaver.Name","Bandit's Cleaver","ساطور قاطع الطريق"
-"items.gear.weapons.2Handed.greataxes.boarskinReaper.Description","There is no piece of nature's bounty and grace that the Boarskin can't defile.","لا تسلم أي هبة من الطبيعة من تدنيس عشيرة جلود الخنازير؛ فأس هائلة تذبح بلا تمييز."
+"items.gear.weapons.2Handed.greataxes.boarskinReaper.Description","There is no piece of nature's bounty and grace that the Boarskin can't defile.","ما من هبة من خيرات الطبيعة ونعمتها إلا ويستطيع جلد الخنزير تدنيسها."
 "items.gear.weapons.2Handed.greataxes.boarskinReaper.Name","Boarskin Reaper","حاصد جلد الخنزير"
 "items.gear.weapons.2Handed.greataxes.brokenFang.Description","A shattered axe, having long since left pieces of itself buried in skulls and rib cages, but still deadly.","فأس محطمة النصل، تركت منذ زمن بعيد شظايا منها في جماجم وحوش لا حصر لها."
 "items.gear.weapons.2Handed.greataxes.brokenFang.Name","Broken Fang","ناب مكسور"
-"items.gear.weapons.2Handed.greataxes.cerimsSkyrend.Description","Those who can no longer hear the Sayer over the howl of their own madness should be pitied. Pitied and feared.","أولئك الذين لم يعودوا قادرين على سماع صوت المتحدث وسط دوي المعركة، يتركون هذه الفأس لتتحدث بنيابة عنهم."
+"items.gear.weapons.2Handed.greataxes.cerimsSkyrend.Description","Those who can no longer hear the Sayer over the howl of their own madness should be pitied. Pitied and feared.","أولئك الذين لم يعودوا يسمعون الناطق وسط عواء جنونهم يستحقون الشفقة. الشفقة والخوف."
 "items.gear.weapons.2Handed.greataxes.cerimsSkyrend.Name","Cerim's Skyrend","شاق سماء السيريم"
 "items.gear.weapons.2Handed.greataxes.gildedTwibill.Description","""Paint your axe gold, so that your enemies may mistake the shine in their skull for heaven."" - old proverb","""اطلِ فأسك بالذهب، حتى يرى أعداؤك ثروتك تنزل على رؤوسهم قبل أن يفقدوا البصر."""
 "items.gear.weapons.2Handed.greataxes.gildedTwibill.Name","Gilded Twibill","فأس مذهبة ذات حدين"
@@ -1875,7 +1874,7 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.2Handed.greataxes.hurosGreatAxe.Name","Huro's Great Axe","فأس هورو العظيمة"
 "items.gear.weapons.2Handed.greataxes.midnightShredder.Description","Not all great axes are graceless, brutal weapons. But this one is.","ليست كل الفؤوس العظيمة أسلحة خرقاء وخرقاء؛ فهذه الفأس توازن بين الثقل الساحق والرشاقة القاتلة."
 "items.gear.weapons.2Handed.greataxes.midnightShredder.Name","Midnight Shredder","مفرمة منتصف الليل"
-"items.gear.weapons.2Handed.greataxes.shortBardiche.Description","It's considered a sign of respect from the Riders of Langold if they face you with the longer of twin axe faces.","يُعتبر توجيه ضربة بهذا السلاح علامة احترام بين مقاتلي الأنهار، احترام ينتهي غالبًا بقطع الرأس."
+"items.gear.weapons.2Handed.greataxes.shortBardiche.Description","It's considered a sign of respect from the Riders of Langold if they face you with the longer of twin axe faces.","يُعد من علامات الاحترام لدى خيّالة لانغولد أن يواجهوك بالوجه الأطول من وجهي الفأس التوأمين."
 "items.gear.weapons.2Handed.greataxes.shortBardiche.Name","Short Bardiche","برديش قصير"
 "items.gear.weapons.2Handed.greataxes.spalledAxe.Description","The Dasha people of Marin eschew weapons, but their sturdy axes don't care how they're put to use.","ينبذ شعب داشا في مارين الأسلحة التقليدية، لكن شظايا الصخور المشحوذة تكفي للفتك بمن يقترب من أراضيهم."
 "items.gear.weapons.2Handed.greataxes.spalledAxe.Name","Spalled Axe","فأس مفلوقة"
@@ -1899,11 +1898,11 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.2Handed.greathammers.splicedHammer.Name","Spliced Hammer","مطرقة موصولة"
 "items.gear.weapons.2Handed.greathammers.toothOfTheAncientOne.Description","The tooth of an unknown monstrosity. With any luck, its owner is no longer searching for it.","سن كائن وحشي مجهول، مثبت بقضبان حديدية ليشكل مطرقة مدمرة ترعب كل ناظر."
 "items.gear.weapons.2Handed.greathammers.toothOfTheAncientOne.Name","Tooth of the Ancient One","سن الكائن القديم"
-"items.gear.weapons.2Handed.greathammers.weepingEarth.Description","A tree trunk forms a crude but effective mallet, used by those Risen raiders weighty enough to lift it.","جذع شجرة يشكل مطرقة فظة ولكنها شديدة الفعالية، تئن الأرض لبكائها عند كل ضربة تسددها."
+"items.gear.weapons.2Handed.greathammers.weepingEarth.Description","A tree trunk forms a crude but effective mallet, used by those Risen raiders weighty enough to lift it.","جذع شجرة يشكّل مطرقة فظة لكنها فعالة، يستخدمها غزاة الناهضين ممن يملكون من الثقل ما يكفي لرفعها."
 "items.gear.weapons.2Handed.greathammers.weepingEarth.Name","Weeping Earth","الأرض الباكية"
 "items.gear.weapons.2Handed.greatswords.blister.Description","It's said that if a shard of this jagged sword chips off, it will grow in its victim's body, turning their blood to iron.","يقال إنه إذا انكسرت شظية من هذا السيف المسنن داخل الجرح، فإن اللحم المحيط يتقيح في ثوانٍ."
 "items.gear.weapons.2Handed.greatswords.blister.Name","Blister","بثرة"
-"items.gear.weapons.2Handed.greatswords.claymore.Description","A remnant of simpler times, when one knight faced another in an open field.","بقايا أزمنة أبسط، حين كان الفرسان يتبارزون بنبالة وشرف قبل أن يلوث الوباء كل شيء."
+"items.gear.weapons.2Handed.greatswords.claymore.Description","A remnant of simpler times, when one knight faced another in an open field.","بقايا أزمنة أبسط، حين كان الفارس يواجه فارساً آخر في ساحة مفتوحة."
 "items.gear.weapons.2Handed.greatswords.claymore.Name","Claymore","كلايمور"
 "items.gear.weapons.2Handed.greatswords.corpseSmearedBlade.Description","Previously wielded by a plagued monstrosity, no amount of scrubbing seems able to remove the stench.","كان يحمله في السابق وحش موبوء، ولا تزال الدماء الفاسدة تغطي حوافه كطبقة سميكة من السموم."
 "items.gear.weapons.2Handed.greatswords.corpseSmearedBlade.Name","Corpse Smeared Blade","نصل ملطخ بالجثث"
@@ -1933,29 +1932,29 @@ Once a Sublime Ember is used on an item, it can no longer have its enchantments 
 "items.gear.weapons.2Handed.halberds.serratedCutter.Name","Serrated Cutter","قاطع مسنن"
 "items.gear.weapons.2Handed.scythes.hopeShorn.Description","The scythe of The Reapers - a sadistic death cult - this unholy weapon whispers a dark thirst.","منجل الحصادين - أداة موت سادية تشهد نصولها على حصاد أرواح لا حصر لها."
 "items.gear.weapons.2Handed.scythes.hopeShorn.Name","Hope Shorn","أمل مقصوص"
-"items.gear.weapons.2Handed.scythes.scytheOfWretches.Description","Before the pestilence rotted their minds and limbs, the Nith used such scythes to harvest swampgrass roots.","قبل أن يفتك الوباء بعقولهم وأجسادهم، كان مزارعو ساكرا يستخدمون هذه المناجل لجمع المحاصيل البسيطة."
+"items.gear.weapons.2Handed.scythes.scytheOfWretches.Description","Before the pestilence rotted their minds and limbs, the Nith used such scythes to harvest swampgrass roots.","قبل أن يفتك الوباء بعقولهم وأطرافهم، كان النيث يستخدمون مثل هذه المناجل لحصاد جذور عشب المستنقعات."
 "items.gear.weapons.2Handed.scythes.scytheOfWretches.Name","Scythe of Wretches","منجل البؤساء"
 "items.gear.weapons.2Handed.scythes.soulThresher.Description","""Easy to separate a head from a neck, far harder to separate a soul from a body."" - Thorn executioner axiom","""من السهل فصل الرأس عن العنق، لكن من الأصعب بكثير انتزاع الروح من قبضتها الدنيوية."""
 "items.gear.weapons.2Handed.scythes.soulThresher.Name","Soul Thresher","دراس الأرواح"
-"items.gear.weapons.2Handed.staves.caretakersRuinedStaff.Description","A Dasha Caretaker's staff, only grown putrid and diseased. Lulling voices can almost be heard wafting from it.","صولجان يخص مشرفًا من الداشا، لم يزده العفن إلا سوادًا وانبعاثًا للسموم الفاسدة."
-"items.gear.weapons.2Handed.staves.caretakersRuinedStaff.Name","Caretaker's Ruined Staff","صولجان المشرف المحطم"
+"items.gear.weapons.2Handed.staves.caretakersRuinedStaff.Description","A Dasha Caretaker's staff, only grown putrid and diseased. Lulling voices can almost be heard wafting from it.","صولجان أحد رعاة الداشا، وقد غدا متعفناً موبوءاً. يكاد المرء يسمع أصواتاً مهدهدة تنبعث منه."
+"items.gear.weapons.2Handed.staves.caretakersRuinedStaff.Name","Caretaker's Ruined Staff","صولجان الراعي المحطم"
 "items.gear.weapons.2Handed.staves.cursedCrone.Description","Some say witches still lurk in Sacra's dark corners, crafting tools out of wood, mold, and unlucky creatures.","يقول البعض إن الساحرات لا يزلن يتربصن في كهوف ساكرا المظلمة، ممسكات بمثل هذه العصي العقدية."
 "items.gear.weapons.2Handed.staves.cursedCrone.Name","Cursed Crone","العجوز الملعونة"
 "items.gear.weapons.2Handed.staves.driedHive.Description","A dried out hive of spores, tainting the air with each swing, fungi happy to take root inside a foe's lungs.","خلية أبواغ مجففة تلوث الهواء من حولها بمسحوق سام يربك الأعداء."
 "items.gear.weapons.2Handed.staves.driedHive.Name","Dried Hive","خلية مجففة"
 "items.gear.weapons.2Handed.staves.endlessWinter.Description","The cold shatters all things – the spirits of men and their bones as well.","يحطم البرد كل شيء - أرواح الرجال، وجبال الحجر، وحتى شعلة الأمل الأخيرة في القلوب."
 "items.gear.weapons.2Handed.staves.endlessWinter.Name","Endless Winter","شتاء لا ينتهي"
-"items.gear.weapons.2Handed.staves.fallingSky.Description","A stave made from a ring of rock that tumbled down from the heavens, its curve strangely perfect.","صولجان صُنع من حلقة حجرية سقطت من نجم متهاوٍ، يحمل ثقل الفضاء وعتمته."
+"items.gear.weapons.2Handed.staves.fallingSky.Description","A stave made from a ring of rock that tumbled down from the heavens, its curve strangely perfect.","صولجان صُنع من حلقة صخرية هوت من السماوات، انحناؤها مثالي على نحو غريب."
 "items.gear.weapons.2Handed.staves.fallingSky.Name","Falling Sky","سماء ساقطة"
-"items.gear.weapons.2Handed.staves.falseTruth.Description","A staff for those who feed on deception, who mimic their meals rather than confront them.","صولجان لمن يقتاتون على الخداع، ولمن يعلمون أن الوهم المتقن أقوى من أي حقيقة صلبة."
+"items.gear.weapons.2Handed.staves.falseTruth.Description","A staff for those who feed on deception, who mimic their meals rather than confront them.","صولجان لمن يقتاتون على الخداع، فيحاكون فرائسهم بدلاً من مواجهتها."
 "items.gear.weapons.2Handed.staves.falseTruth.Name","False Truth","حقيقة زائفة"
-"items.gear.weapons.2Handed.staves.gnarledStaff.Description","The pitiful husk of a tree, once burned by lightning; now it harbors the power to burn grown men to ash.","قشرة بائسة لشجرة احترقت ذات يوم بصاعقة برق، ولا تزال تحتفظ بشرارة الغضب الكامن."
+"items.gear.weapons.2Handed.staves.gnarledStaff.Description","The pitiful husk of a tree, once burned by lightning; now it harbors the power to burn grown men to ash.","قشرة بائسة لشجرة أحرقها البرق ذات يوم؛ وهي الآن تحمل قوة قادرة على إحراق الرجال البالغين حتى الرماد."
 "items.gear.weapons.2Handed.staves.gnarledStaff.Name","Gnarled Staff","صولجان معقود"
-"items.gear.weapons.2Handed.staves.pinwheelStaff.Description","A staff made from a wagon wheel and a fetid urn. There are no limits to man's ingenuity.","صولجان صُنع من عجلة عربة وجرة عفنة، يحمل طابع السحر الشعبي الخام وغير المصقول."
+"items.gear.weapons.2Handed.staves.pinwheelStaff.Description","A staff made from a wagon wheel and a fetid urn. There are no limits to man's ingenuity.","صولجان صُنع من عجلة عربة وجرة نتنة. لا حدود لبراعة الإنسان."
 "items.gear.weapons.2Handed.staves.pinwheelStaff.Name","Pinwheel Staff","صولجان دولاب الهواء"
 "items.gear.weapons.2Handed.staves.sinnersCrown.Description","For some, atonement is eternal. Shackles cast off, cell opened, but punishment carried with them always.","بالنسبة للبعض، التكفير عن الذنب أبدي؛ قيود صُهرت لتشكل صولجانًا يذكر حامله بآثامه."
 "items.gear.weapons.2Handed.staves.sinnersCrown.Name","Sinner's Crown","تاج الخاطئ"
-"items.gear.weapons.2Handed.staves.spherin.Description","The long-dead guardians of the Frozen Peaks carried these staffs - like all of winter held in a clenched fist.","كان حراس القمم الجليدية الراحلون منذ زمن بعيد يحملون هذا الصولجان لحفظ التوازن بين الرياح والجليد."
+"items.gear.weapons.2Handed.staves.spherin.Description","The long-dead guardians of the Frozen Peaks carried these staffs - like all of winter held in a clenched fist.","كان حراس القمم الجليدية الراحلون منذ أمد بعيد يحملون هذه الصولجانات، وكأن كلاً منها يقبض على الشتاء بأكمله في قبضة محكمة."
 "items.gear.weapons.2Handed.staves.spherin.Name","Spherin","سفيرين"
 "items.gear.weapons.2Handed.staves.stagOfEmbers.Description","A smoldering effigy of occult origins. Whomever holds it speaks for all the forests felled and silenced.","تمثال مشتعل ذو أصول غامضة؛ كل من لمس قرونه المتفحمة ادعى أنه سمع نداء النار في قلبه."
 "items.gear.weapons.2Handed.staves.stagOfEmbers.Name","Stag of Embers","أيل الجمر"
@@ -2276,7 +2275,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","سجادة خيش بس�
 
 يجب وضعه داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.decorativeItems.carpets.flimsyJuteCarpet.Name","Flimsy Jute Carpet","سجادة خيش خفيفة"
-"items.houseItems.decorativeItems.carpets.patchworkFloorMat.Description","A small mat stitched from layered scraps of fabric, offering a humble charm and a sense of lived-in comfort to tight spaces.","ممسحة صغيرة محاكة من قطع قماشية متعددة الطبقات، عملية وذات طابع ريفي مميز للأبواب والممرات."
+"items.houseItems.decorativeItems.carpets.patchworkFloorMat.Description","A small mat stitched from layered scraps of fabric, offering a humble charm and a sense of lived-in comfort to tight spaces.","ممسحة صغيرة محاكة من قصاصات قماش متعددة الطبقات، تضفي سحراً متواضعاً وإحساساً بالألفة على المساحات الضيقة."
 "items.houseItems.decorativeItems.carpets.patchworkFloorMat.Name","Patchwork Floor Mat","ممسحة أرضية مرقعة"
 "items.houseItems.decorativeItems.carpets.redCottonCarpet.Description","A vibrant red cotton carpet, to add a cozy atmosphere to your space. 
 
@@ -2348,7 +2347,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","منحوتة تخلد �
 "items.houseItems.decorativeItems.vases.crimsonBudVase.Name","Crimson Bud Vase","مزهرية براعم قرمزية"
 "items.houseItems.decorativeItems.vases.crimsonTulipVase.crimsonTulipVase.Description","Tulips on Sacra are exceedingly rare, and are in fact commonly imported from Myrfall or Eversol. 
 
-Must be placed inside a <color=#F2E6BD>house</color>. ","أزهار الخزامى نادرة للغاية في ساكرا، وتعد رمزًا للنبل والشغف.
+Must be placed inside a <color=#F2E6BD>house</color>. ","أزهار الخزامى نادرة للغاية في ساكرا، وفي الواقع تُستورد عادةً من ميرفال أو إيفرسول.
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.decorativeItems.vases.crimsonTulipVase.crimsonTulipVase.Name","Crimson Tulip Vase","مزهرية خزامى قرمزية"
@@ -2376,7 +2375,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","مزهرية ريفية
 "items.houseItems.decorativeItems.vases.tulipWindowBox.Name","Tulip Window Box","حوض نافذة الخزامى"
 "items.houseItems.decorativeItems.vases.vaseA.grayClayVase.Description","A sleek, hand-sculpted vase, offering a minimalist touch to complement your décor. 
 
-Must be placed inside a <color=#F2E6BD>house</color>. ","مزهرية مصقولة يدويًا وأنيقة، تضفي جمالية بسيطة تناسب الزهور المجففة أو الخضرة النضرة.
+Must be placed inside a <color=#F2E6BD>house</color>. ","مزهرية أنيقة منحوتة يدوياً، تضفي لمسة بسيطة تكمّل ديكورك.
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.decorativeItems.vases.vaseA.grayClayVase.Name","Gray Clay Vase","مزهرية طين رمادي"
@@ -2398,7 +2397,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","المنزل المشي
 "items.houseItems.decorativeItems.vases.wildflowerWindowBox.Name","Wildflower Window Box","حوض نافذة الأزهار البرية"
 "items.houseItems.decorativeItems.weaponDisplays.ceremonialWeaponStand.Description","A tall floor-standing weapon stand adorned with carved detailing and a decorative sash, designed to present weapons as symbols of honor and distinction.","حامل أسلحة أرضي طويل مزين بلمسات برونزية وألواح منحوتة، مصمم لعرض الأسلحة الثمينة أو التذكارية."
 "items.houseItems.decorativeItems.weaponDisplays.ceremonialWeaponStand.Name","Ceremonial Weapon Stand","حامل أسلحة احتفالي"
-"items.houseItems.decorativeItems.weaponDisplays.embellishedWeaponDisplay.Description","A reinforced weapon display featuring metal accents and decorative detailing, offering a balanced blend of function and craftsmanship.","منصة عرض أسلحة مقواة تتميز بدعامات معدنية وألواح خشبية داكنة، مبنية لتثبيت الأسلحة الاحتفالية بأمان."
+"items.houseItems.decorativeItems.weaponDisplays.embellishedWeaponDisplay.Description","A reinforced weapon display featuring metal accents and decorative detailing, offering a balanced blend of function and craftsmanship.","منصة عرض أسلحة مقواة تتميز بلمسات معدنية وتفاصيل زخرفية، تجمع بين الوظيفة والحرفية في توازن."
 "items.houseItems.decorativeItems.weaponDisplays.embellishedWeaponDisplay.Name","Embellished Weapon Display","منصة عرض أسلحة مزخرفة"
 "items.houseItems.decorativeItems.weaponDisplays.ornateWeaponDisplay.Description","A finely crafted weapon display adorned with carved flourishes and polished fittings, designed to showcase prized arms with distinction.","منصة عرض أسلحة متقنة الصنع مزينة بنقوش مذهبة وإطار مصقول، مخصصة لأروع السيوف وأثمنها."
 "items.houseItems.decorativeItems.weaponDisplays.ornateWeaponDisplay.Name","Ornate Weapon Display","منصة عرض أسلحة فاخرة"
@@ -2408,7 +2407,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","المنزل المشي
 "items.houseItems.decorativeItems.weaponDisplays.wornLeatherWeaponDisplay.Name","Worn Leather Weapon Display","منصة عرض أسلحة جلدية بالية"
 "items.houseItems.furniture.beds.adventurersRespiteBed.adventurersRespiteBed.Description","Designed for the rugged traveler, this bed <color=#F2E6BD>enhances the sleeper's health and stamina</color> for the challenges ahead.
 
-Must be placed inside a <color=#F2E6BD>house</color>. ","صُمم للمسافر المجرب، هذا السرير <color=#F2E6BD>يمنح النائم زيادة ملحوظة في الصحة وقوة التحمل</color>.
+Must be placed inside a <color=#F2E6BD>house</color>. ","صُمم هذا السرير للمسافر المتمرس، وهو <color=#F2E6BD>يعزز صحة النائم وقدرة تحمله</color> لمواجهة التحديات المقبلة.
 
 يجب وضعه داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.beds.adventurersRespiteBed.adventurersRespiteBed.Name","Adventurer's Respite Bed","سرير راحة المغامر"
@@ -2430,7 +2429,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","بسيط لكنه مت�
 
 يجب وضعه داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.beds.wayfarersRestBed.wayfarersRestBed.Name","Wayfarer's Rest Bed","سرير راحة عابر السبيل"
-"items.houseItems.furniture.benches.cushionedTimberBench.Description","A solid wooden bench fitted with a padded blue seat, offering a touch of comfort while retaining a sturdy, hand-carved appearance.","مقعد خشبي متين مزود بجلسة زرقاء مبطنة ومسند ظهر مائل قليلًا، يوفر جلوسًا مريحًا للمداخل أو غرف المعيشة."
+"items.houseItems.furniture.benches.cushionedTimberBench.Description","A solid wooden bench fitted with a padded blue seat, offering a touch of comfort while retaining a sturdy, hand-carved appearance.","مقعد خشبي متين مزود بجلسة زرقاء مبطنة، يضفي لمسة من الراحة مع احتفاظه بمظهره المتين المنحوت يدوياً."
 "items.houseItems.furniture.benches.cushionedTimberBench.Name","Cushioned Timber Bench","مقعد خشبي مبطن"
 "items.houseItems.furniture.benches.upholsteredLoungeSofa.Description","A generously cushioned sofa with carved wooden framing, providing comfortable seating and a sense of warmth and luxury to larger rooms.","أريكة مبطنة بسخاء مع إطار خشبي منحوت ووسائد زرقاء عميقة، صُممت للاسترخاء المريح في الغرف المجهزة جيدًا."
 "items.houseItems.furniture.benches.upholsteredLoungeSofa.Name","Upholstered Lounge Sofa","أريكة صالون منجدة"
@@ -2538,7 +2537,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","صندوق متوسط �
 "items.houseItems.furniture.chests.mediumChest.Name","Medium Chest","صندوق متوسط"
 "items.houseItems.furniture.chests.ornateRingkeepersChest.Description","A finely crafted chest that can <color=#F2E6BD>store up to 40 rings</color>.
 
-Must be placed inside a <color=#F2E6BD>house</color>.","صندوق متقن الصنع يمكنه <color=#F2E6BD>تخزين حتى 20 خاتمًا</color>.
+Must be placed inside a <color=#F2E6BD>house</color>.","صندوق متقن الصنع يمكنه <color=#F2E6BD>تخزين حتى 40 خاتمًا</color>.
 
 يجب وضعه داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.chests.ornateRingkeepersChest.Name","Ornate Ringkeeper's Chest","صندوق حافظ الخواتم المزخرف"
@@ -2566,7 +2565,7 @@ Must be connected to a <color=#F2E6BD>house</color>. ","مدخنة متينة، 
 
 يجب وصلها بـ <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.chimneys.chimney.chimney.Name","Chimney","مدخنة"
-"items.houseItems.furniture.cupboards.carvedStorageCabinet.Description","A compact wooden cabinet adorned with carved panels and sturdy framing, offering enclosed storage while adding a sense of craftsmanship and weight to the room.","خزانة خشبية مدمجة مزينة بألواح منحوتة وأرفف داخلية، مثالية لتخزين الأطباق أو الأدوات المنزلية الصغيرة."
+"items.houseItems.furniture.cupboards.carvedStorageCabinet.Description","A compact wooden cabinet adorned with carved panels and sturdy framing, offering enclosed storage while adding a sense of craftsmanship and weight to the room.","خزانة خشبية مدمجة مزينة بألواح منحوتة وإطار متين، توفر تخزيناً مغلقاً وتضفي على الغرفة إحساساً بالحرفية والرسوخ."
 "items.houseItems.furniture.cupboards.carvedStorageCabinet.Name","Carved Storage Cabinet","خزانة تخزين منحوتة"
 "items.houseItems.furniture.cupboards.largeNobleCupboard.largeNobleCupboard.Description","A large-sized cupboard that can <color=#F2E6BD>store up to 40 consumables</color>. 
 
@@ -2580,7 +2579,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","خزانة متوسطة
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.cupboards.mediumNobleCupboard.mediumNobleCupboard.Name","Medium Noble Cupboard","خزانة نبلاء متوسطة"
-"items.houseItems.furniture.cupboards.ornateSideboardCabinet.Description","A finely crafted wooden sideboard adorned with carved panels and upper cabinets, offering ample storage and a sense of quiet grandeur to any room.","خزانة بوفيه خشبية متقنة الصنع مزينة بنقوش وألواح زجاجية، مثالية لعرض الأواني الفاخرة أو حفظ مستلزمات الطعام."
+"items.houseItems.furniture.cupboards.ornateSideboardCabinet.Description","A finely crafted wooden sideboard adorned with carved panels and upper cabinets, offering ample storage and a sense of quiet grandeur to any room.","خزانة بوفيه خشبية متقنة الصنع مزينة بألواح منحوتة وخزائن علوية، توفر مساحة تخزين واسعة وتضفي فخامة هادئة على أي غرفة."
 "items.houseItems.furniture.cupboards.ornateSideboardCabinet.Name","Ornate Sideboard Cabinet","خزانة بوفيه مزخرفة"
 "items.houseItems.furniture.cupboards.smallNobleCupboard.smallNobleCupboard.Description","A small-sized cupboard that can <color=#F2E6BD>store up to 20 consumables</color>. 
 
@@ -2626,7 +2625,7 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","خزانة صغيرة �
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.shelves.smallPinewoodCupboard.smallPinewoodCupboard.Name","Small Cupboard","خزانة صغيرة"
-"items.houseItems.furniture.stands.carvedConsoleTable.Description","A narrow wooden console table featuring carved details and a small drawer, offering a practical surface for display or storage in tight spaces.","طاولة كونسول خشبية ضيقة تتميز بتفاصيل منحوتة وأرجل رشيقة، تلائم الممرات أو المساحات خلف الأرائك."
+"items.houseItems.furniture.stands.carvedConsoleTable.Description","A narrow wooden console table featuring carved details and a small drawer, offering a practical surface for display or storage in tight spaces.","طاولة كونسول خشبية ضيقة تتميز بتفاصيل منحوتة ودرج صغير، توفر سطحاً عملياً للعرض أو التخزين في المساحات الضيقة."
 "items.houseItems.furniture.stands.carvedConsoleTable.Name","Carved Console Table","طاولة كونسول منحوتة"
 "items.houseItems.furniture.stands.carvedLecternStand.carvedLecternStand.Description","This elegantly carved stand serves as a lectern, perfect for holding sacred texts or guiding the learned in study. 
 
@@ -2642,11 +2641,11 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","تُستخدم هذه �
 "items.houseItems.furniture.tables.carvedBedsideStand.Name","Carved Bedside Stand","منضدة سرير منحوتة"
 "items.houseItems.furniture.tables.carvedPedestalTable.Description","A sturdy pedestal table with softly carved edges, offering a compact surface for display or everyday use.","طاولة ركيزة متينة ذات حواف منحوتة بنعومة، توفر سطحًا مدمجًا للعرض أو الاستخدام اليومي."
 "items.houseItems.furniture.tables.carvedPedestalTable.Name","Carved Pedestal Table","طاولة ركيزة منحوتة"
-"items.houseItems.furniture.tables.carvedWritingDesk.Description","A solid wooden writing desk adorned with carved panels and sturdy supports, offering a broad surface suited for study, correspondence, and careful work.","مكتب كتابة من الخشب الصلب مزين بألواح منحوتة وأدراج مدمجة، يوفر مساحة عمل كلاسيكية للقراءة والكتابة."
+"items.houseItems.furniture.tables.carvedWritingDesk.Description","A solid wooden writing desk adorned with carved panels and sturdy supports, offering a broad surface suited for study, correspondence, and careful work.","مكتب كتابة من الخشب الصلب مزين بألواح منحوتة ودعامات متينة، يوفر سطحاً واسعاً يناسب الدراسة والمراسلة والعمل الدقيق."
 "items.houseItems.furniture.tables.carvedWritingDesk.Name","Carved Writing Desk","مكتب كتابة منحوت"
-"items.houseItems.furniture.tables.clothCoveredSideTable.Description","A modest wooden side table draped with a simple cloth, offering a practical surface for light work, preparation, or display within the home.","طاولة جانبية خشبية متواضعة يتدلى عليها مفرش قماشي بسيط، تضيف لمسة ناعمة وعملية لأي غرفة."
+"items.houseItems.furniture.tables.clothCoveredSideTable.Description","A modest wooden side table draped with a simple cloth, offering a practical surface for light work, preparation, or display within the home.","طاولة جانبية خشبية متواضعة يكسوها مفرش قماشي بسيط، توفر سطحاً عملياً للأعمال الخفيفة أو التحضير أو العرض داخل المنزل."
 "items.houseItems.furniture.tables.clothCoveredSideTable.Name","Cloth-Covered Side Table","طاولة جانبية مغطاة بالقماش"
-"items.houseItems.furniture.tables.clothRunnerTable.Description","A sturdy wooden table topped with a simple cloth runner, offering a practical surface softened by a touch of domestic comfort.","طاولة خشبية متينة يعلوها مفرش قماشي بسيط، تلائم تناول الطعام اليومي أو الاستخدام العام."
+"items.houseItems.furniture.tables.clothRunnerTable.Description","A sturdy wooden table topped with a simple cloth runner, offering a practical surface softened by a touch of domestic comfort.","طاولة خشبية متينة يعلوها مفرش قماشي بسيط، توفر سطحاً عملياً تلطّفه لمسة من الدفء المنزلي."
 "items.houseItems.furniture.tables.clothRunnerTable.Name","Cloth-Runner Table","طاولة بمفرش قماشي"
 "items.houseItems.furniture.tables.curvedServiceCounter.Description","A broad wooden counter with a curved front and carved paneling, designed to serve as a central workspace for trade, service, or exchange.","منضدة خشبية عريضة بواجهة منحنية ودعامات منحوتة، تلائم مناطق الاستقبال أو زوايا الطعام الرسمية."
 "items.houseItems.furniture.tables.curvedServiceCounter.Name","Curved Service Counter","منضدة خدمة منحنية"
@@ -2668,17 +2667,17 @@ Must be placed inside a <color=#F2E6BD>house</color>. ","طاولة مستطيل
 "items.houseItems.furniture.tables.plainBedsideTable.Name","Plain Bedside Table","منضدة سرير عادية"
 "items.houseItems.furniture.tables.roughHewnPedestalTable.Description","A heavy pedestal table shaped from thick timber, its uneven surface and solid base giving it a rugged, timeworn character.","طاولة ركيزة ثقيلة شُكّلت من خشب سميك، تمنح حضورًا ريفيًا قويًا بفضل علامات الفأس الواضحة على خشبها."
 "items.houseItems.furniture.tables.roughHewnPedestalTable.Name","Rough-Hewn Pedestal Table","طاولة ركيزة منحوتة بخشونة"
-"items.houseItems.furniture.tables.scholarsWritingTable.Description","A finely crafted writing table featuring a raised rest and ornate detailing, designed for study, correspondence, and careful scholarly work.","طاولة كتابة متقنة الصنع تتميز بحافة خلفية مرتفعة وحجيرات صغيرة، صُممت لتنظيم الرقوق وقوارير الحبر."
+"items.houseItems.furniture.tables.scholarsWritingTable.Description","A finely crafted writing table featuring a raised rest and ornate detailing, designed for study, correspondence, and careful scholarly work.","طاولة كتابة متقنة الصنع تتميز بمسند مرتفع وتفاصيل مزخرفة، صُممت للدراسة والمراسلة والعمل العلمي الدقيق."
 "items.houseItems.furniture.tables.scholarsWritingTable.Name","Scholar’s Writing Table","طاولة كتابة الباحث"
 "items.houseItems.furniture.tables.smallPinewoodRoundTable.smallPinewoodRoundTable.Description","A basic table; a place to dine, entertain guests, or simply rest your head. 
 
-Must be placed inside a <color=#F2E6BD>house</color>. ","طاولة أساسية؛ مكان لتناول الطعام وتسلية الضيوف ومشاركة الوجبات مع رفاق السلاح.
+Must be placed inside a <color=#F2E6BD>house</color>. ","طاولة أساسية؛ مكان لتناول الطعام أو استقبال الضيوف أو مجرد إراحة رأسك.
 
 يجب وضعها داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.furniture.tables.smallPinewoodRoundTable.smallPinewoodRoundTable.Name","Simple Round Table","طاولة مستديرة بسيطة"
 "items.houseItems.furniture.tables.starInlaySideTable.Description","A small side table featuring a star-shaped inlay on its surface, adding a decorative accent well suited for sitting rooms or quiet corners.","طاولة جانبية صغيرة تتميز بتطعيم على شكل نجمة على سطحها، مما يضيف لمسة زخرفية تلائم غرف الجلوس أو الزوايا الهادئة."
 "items.houseItems.furniture.tables.starInlaySideTable.Name","Star Inlay Side Table","طاولة جانبية مطعمة بنجمة"
-"items.houseItems.furniture.tables.stoneWorkCounter.Description","A broad stone counter carved from a single slab, providing a durable surface suited for heavy work, preparation, or craft within the home.","منضدة حجرية عريضة منحوتة من لوح واحد، توفر سطحًا صلبًا ومتينًا للغاية للأعمال الشاقة والمطبخ."
+"items.houseItems.furniture.tables.stoneWorkCounter.Description","A broad stone counter carved from a single slab, providing a durable surface suited for heavy work, preparation, or craft within the home.","منضدة حجرية عريضة منحوتة من لوح واحد، توفر سطحاً متيناً يناسب الأعمال الشاقة أو التحضير أو الحِرف داخل المنزل."
 "items.houseItems.furniture.tables.stoneWorkCounter.Name","Stone Work Counter","منضدة عمل حجرية"
 "items.houseItems.furniture.tables.sturdyUtilityTable.Description","A broad wooden table built for practical tasks, its reinforced frame and lower supports suited for work, preparation, or shared use.","طاولة خشبية عريضة صُممت للمهام العملية، ويوفر سطحها السميك مساحة متينة لإعداد الطعام أو الأعمال الحرفية."
 "items.houseItems.furniture.tables.sturdyUtilityTable.Name","Sturdy Utility Table","طاولة مهام متينة"
@@ -2884,15 +2883,15 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 "items.houseItems.tableware.ceramicWaterJug.Name","Ceramic Water Jug","إبريق ماء خزفي"
 "items.houseItems.tableware.clothSealedStorageJar.Description","A simple ceramic jar sealed with a cloth cover, commonly used to store preserves, grains, or dry ingredients.","جرة خزفية بسيطة محكمة الغلق بغطاء قماشي، تحافظ على الحبوب والمكسرات والمواد الجافة طازجة."
 "items.houseItems.tableware.clothSealedStorageJar.Name","Cloth-Sealed Storage Jar","جرة تخزين محكمة بالقماش"
-"items.houseItems.tableware.decoratedDrinkingBeaker.Description","A metal drinking beaker adorned with subtle decorative detailing, offering a modest touch of refinement for everyday meals and gatherings.","كأس شرب معدني مزين بزخارف دقيقة حول حافته، يضفي لمسة أنيقة على المائدة."
+"items.houseItems.tableware.decoratedDrinkingBeaker.Description","A metal drinking beaker adorned with subtle decorative detailing, offering a modest touch of refinement for everyday meals and gatherings.","كأس شرب معدني مزين بتفاصيل زخرفية رقيقة، يضفي لمسة متواضعة من الرقي على الوجبات والتجمعات اليومية."
 "items.houseItems.tableware.decoratedDrinkingBeaker.Name","Decorated Drinking Beaker","كأس شرب مزخرف"
 "items.houseItems.tableware.decoratedServingPlatter.Description","A shallow metal platter adorned with engraved patterns, ideal for presenting food with a touch of care and craftsmanship.","طبق معدني ضحل مزين بنقوش محفورة، يُستخدم لعرض اللحوم أو الخبز أو الفواكه في المناسبات."
 "items.houseItems.tableware.decoratedServingPlatter.Name","Decorated Serving Platter","طبق تقديم مزخرف"
-"items.houseItems.tableware.decoratedStorageVessel.Description","A broad ceramic vessel adorned with subtle decorative detailing, offering practical storage while adding character to the room.","وعاء خزفي عريض مزين بزخارف رقيقة، مثالي لحفظ المؤن الجافة أو تزيين أرفف المطبخ."
+"items.houseItems.tableware.decoratedStorageVessel.Description","A broad ceramic vessel adorned with subtle decorative detailing, offering practical storage while adding character to the room.","وعاء خزفي عريض مزين بتفاصيل زخرفية رقيقة، يوفر تخزيناً عملياً ويضفي طابعاً مميزاً على الغرفة."
 "items.houseItems.tableware.decoratedStorageVessel.Name","Decorated Storage Vessel","وعاء تخزين مزخرف"
 "items.houseItems.tableware.engravedDecanter.Description","A rounded glass decanter set in an engraved metal frame, used to store and pour spirits with a touch of care and ceremony.","دورق زجاجي مستدير مثبت في إطار معدني منقوش، صُمم لتقديم النبيذ الفاخر بأسلوب راقٍ."
 "items.houseItems.tableware.engravedDecanter.Name","Engraved Decanter","دورق منقوش"
-"items.houseItems.tableware.handledCookingPot.Description","A rounded ceramic pot with small side handles and a fitted lid, ideal for preparing and serving warm meals.","قدر خزفي مستدير بمقابض جانبية صغيرة، شائع الاستخدام للطهي البطيء والغلي."
+"items.houseItems.tableware.handledCookingPot.Description","A rounded ceramic pot with small side handles and a fitted lid, ideal for preparing and serving warm meals.","قدر خزفي مستدير بمقابض جانبية صغيرة وغطاء محكم، مثالي لتحضير الوجبات الدافئة وتقديمها."
 "items.houseItems.tableware.handledCookingPot.Name","Handled Cooking Pot","قدر طهي ذو مقبضين"
 "items.houseItems.tableware.handledServingPot.Description","A compact metal pot fitted with small side handles, suited for serving warm dishes directly at the table.","قدر معدني مدمج مزود بمقابض جانبية صغيرة، مناسب لتقديم الحساء أو اليخنة مباشرة على المائدة."
 "items.houseItems.tableware.handledServingPot.Name","Handled Serving Pot","قدر تقديم ذو مقبضين"
@@ -2906,7 +2905,7 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 "items.houseItems.tableware.liddedCeramicJar.Name","Lidded Ceramic Jar","جرة خزفية ذات غطاء"
 "items.houseItems.tableware.liddedCeramicPot.Description","A round ceramic pot fitted with a basic lid, used for cooking or keeping food warm after preparation.","قدر خزفي دائري مزود بغطاء أساسي، ملائم لحفظ الأطعمة المطبوخة دافئة على المائدة."
 "items.houseItems.tableware.liddedCeramicPot.Name","Lidded Ceramic Pot","قدر خزفي ذو غطاء"
-"items.houseItems.tableware.markedDrinkingMug.Description","A solid metal mug bearing a simple emblem, suited for casual meals and well-worn taverns alike.","كوب معدني صلب يحمل شعارًا بسيطًا، مناسب للمشروبات القوية في الحانات أو المخيمات."
+"items.houseItems.tableware.markedDrinkingMug.Description","A solid metal mug bearing a simple emblem, suited for casual meals and well-worn taverns alike.","كوب معدني صلب يحمل شعاراً بسيطاً، يناسب الوجبات العادية والحانات العتيقة على حد سواء."
 "items.houseItems.tableware.markedDrinkingMug.Name","Marked Drinking Mug","كوب شرب مميز"
 "items.houseItems.tableware.medicineBottle.Description","A stoppered glass bottle labeled for medicinal use, commonly used to store remedies, tonics, or prepared treatments.","زجاجة ذات سدادة محكمة ومخصصة للخلطات الطبية والجرعات الصغيرة."
 "items.houseItems.tableware.medicineBottle.Name","Medicine Bottle","زجاجة دواء"
@@ -2918,11 +2917,11 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 "items.houseItems.tableware.plainDrinkingCup.Name","Plain Drinking Cup","كوب شرب عادي"
 "items.houseItems.tableware.plainMetalBowl.Description","A shallow metal bowl of simple make, suited for everyday meals and basic food preparation.","وعاء معدني ضحل بسيط الصنع، ملائم للوجبات اليومية وتحضير الطعام الأساسي."
 "items.houseItems.tableware.plainMetalBowl.Name","Plain Metal Bowl","وعاء معدني عادي"
-"items.houseItems.tableware.reedPlaceMat.Description","A simple woven mat made from tightly bound reeds, used to protect surfaces during meals or preparation.","مفرش منسوج بسيط من القصب المشدود بإحكام، يحمي الطاولات من الحرارة وانسكاب السوائل."
+"items.houseItems.tableware.reedPlaceMat.Description","A simple woven mat made from tightly bound reeds, used to protect surfaces during meals or preparation.","مفرش منسوج بسيط من القصب المشدود بإحكام، يُستخدم لحماية الأسطح أثناء الوجبات أو التحضير."
 "items.houseItems.tableware.reedPlaceMat.Name","Reed Place Mat","مفرش أطباق من القصب"
 "items.houseItems.tableware.simpleCookingPot.Description","A modest metal pot built for preparing basic meals, showing the wear of regular household use.","قدر معدني متواضع صُنع لإعداد الوجبات البسيطة والحساء اليومي."
 "items.houseItems.tableware.simpleCookingPot.Name","Simple Cooking Pot","قدر طهي بسيط"
-"items.houseItems.tableware.simpleGoblet.Description","A modest metal goblet with a balanced stem, offering a slightly more refined way to enjoy drink without excess ornamentation.","كأس معدني متواضع بساق متوازنة، يوفر حضورًا عمليًا ولكن راقيًا على المائدة."
+"items.houseItems.tableware.simpleGoblet.Description","A modest metal goblet with a balanced stem, offering a slightly more refined way to enjoy drink without excess ornamentation.","كأس معدني متواضع بساق متوازنة، يوفر طريقة أرقى قليلاً للاستمتاع بالشراب دون زخرفة مفرطة."
 "items.houseItems.tableware.simpleGoblet.Name","Simple Goblet","كأس بسيط"
 "items.houseItems.tableware.smallCeramicBottle.Description","A modest ceramic bottle with a narrow neck, suited for storing oils, extracts, or small amounts of liquid.","زجاجة خزفية متواضعة بعنق ضيق، ملائمة لحفظ قطرات الزيت والخل ومستخلصات الطهي."
 "items.houseItems.tableware.smallCeramicBottle.Name","Small Ceramic Bottle","زجاجة خزفية صغيرة"
@@ -2936,7 +2935,7 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 "items.houseItems.tableware.smallMetalPlate.Name","Small Metal Plate","صحن معدني صغير"
 "items.houseItems.tableware.smallSpiceBowl.Description","A shallow ceramic bowl used to hold spices, herbs, or other small ingredients during cooking and preparation.","وعاء خزفي ضحل يُستخدم لحفظ التوابل والأعشاب ومزيج الملح أثناء الطهي."
 "items.houseItems.tableware.smallSpiceBowl.Name","Small Spice Bowl","وعاء بهارات صغير"
-"items.houseItems.tableware.stoneDrinkingMug.Description","A thick-walled stone mug built for durability, often used in kitchens and common rooms.","كوب حجري سميك الجدران صُنع ليدوم طويلًا ويحافظ على برودة المشروبات."
+"items.houseItems.tableware.stoneDrinkingMug.Description","A thick-walled stone mug built for durability, often used in kitchens and common rooms.","كوب حجري سميك الجدران صُنع ليدوم طويلاً، ويُستخدم غالباً في المطابخ والقاعات المشتركة."
 "items.houseItems.tableware.stoneDrinkingMug.Name","Stone Drinking Mug","كوب شرب حجري"
 "items.houseItems.tableware.stoneMortarAndPestle.Description","A heavy mortar paired with a matching pestle, used for grinding herbs, spices, and other ingredients by hand.","هاون ثقيل مرفق بمدقة مطابقة، يُستخدم لسحق وطحن الأعشاب والتوابل يدويًا."
 "items.houseItems.tableware.stoneMortarAndPestle.Name","Stone Mortar and Pestle","هاون ومدقة حجرية"
@@ -2958,9 +2957,9 @@ Must be placed inside a <color=#F2E6BD>house</color>.","يُستخدم لـ <col
 "items.houseItems.tableware.wovenServingTray.Name","Woven Serving Tray","صينية تقديم منسوجة"
 "items.houseItems.whisper.houseWhisper.Description","A fragment of a Whisper that enables the Cerim to travel directly to and from their home. Only one can be placed per house.
 
-Must be used inside a <color=#F2E6BD>house</color>.","شظية من همس تتيح للسيريم الانتقال مباشرة من وإلى منازلهم. يمكن وضع واحدة فقط في كل منزل.
+Must be used inside a <color=#F2E6BD>house</color>.","شظية من همسة تتيح للسيريم الانتقال مباشرة من منازلهم وإليها. يمكن وضع واحدة فقط في كل منزل.
 
-يجب استخدامه داخل <color=#F2E6BD>منزل</color>."
+يجب استخدامها داخل <color=#F2E6BD>منزل</color>."
 "items.houseItems.whisper.houseWhisper.Name","Whisper Stone","حجر الهمس"
 "items.keyItems.caylen.caylenStreetsKey.Description","Grants access to the back alleys of Caylen.","يمنح حق الوصول إلى الأزقة الخلفية لـ كايلن."
 "items.keyItems.caylen.caylenStreetsKey.Name","Caylen Street Key","مفتاح شوارع كايلن"
@@ -3110,7 +3109,7 @@ I fear the Watcher is gravely unwell.
 "items.readableItems.letters.oldLetter.Name","Sealed Royal Missive","رسالة ملكية مختومة"
 "items.readableItems.plaques.oldPlaque.Description","A weathered stone tablet etched with the dense script of ages past, chronicling the deep lore of an ancient civilization.","لوح حجري متآكل نُقش عليه خط كثيف من العصور الغابرة، يروي التاريخ العميق لحضارة قديمة."
 "items.readableItems.plaques.oldPlaque.Name","Tablet of Ancestral Chronicles","لوح السجلات السلفية"
-"items.readableItems.scrolls.scrollA.Description","Bound by time and mystic twine, these scrolls contain the lost wisdom of a forgotten age, etched onto weathered parchment.","مربوطة بالزمن وخيوط صوفية، تحتوي هذه المخطوطات على الحكمة المفقودة لعصر منسي، منقوشة على رق بالٍ."
+"items.readableItems.scrolls.scrollA.Description","Bound by time and mystic twine, these scrolls contain the lost wisdom of a forgotten age, etched onto weathered parchment.","مربوطة بالزمن وخيوط غامضة، تحتوي هذه المخطوطات على الحكمة المفقودة لعصر منسي، منقوشة على رق بالٍ."
 "items.readableItems.scrolls.scrollA.Name","Arcane Scrolls of Eld","مخطوطات السحر القديمة"
 "items.readableItems.scrolls.scrollB.Description","Three venerable scrolls, each a compendium of forgotten knowledge, wrapped in mystery and history.","ثلاث مخطوطات جليلة، كل واحدة منها موجز لمعرفة منسية، ملفوفة بالغموض والتاريخ."
 "items.readableItems.scrolls.scrollB.Name","Triad of Wisdom Scrolls","ثلاثية مخطوطات الحكمة"
@@ -3228,7 +3227,7 @@ Unleash a lightning bolt that strikes your target and, when charged, arcs to hit
 
 Charge this spell to draw in sacred energy, sacrificing health to gain focus and amplify your mystical power.","ركّب هذا الرون في <color=#F2E6BD>خانة المساعدة</color> لاكتساب تعويذة <color=#F2E6BD>قناة الطاقة</color>.
 
-اشحن هذه التعويذة لسحب الطاقة المقدسة، مضحياً بالصحة لاكتساب التركيز وتضخيم قوتك الصوفية."
+اشحن هذه التعويذة لسحب الطاقة المقدسة، مضحياً بالصحة لاكتساب التركيز وتضخيم قوتك الغامضة."
 "items.runes.channel.Name","Channel","قناة الطاقة"
 "items.runes.chargeStrike.Description","Slot this Rune into a <color=#F2E6BD>One-Handed Weapon</color> to gain the <color=#F2E6BD>Charge Strike</color> Rune Attack.
 
@@ -3454,7 +3453,7 @@ Charge your weapon with electric power, electrifying each strike to shock and st
 
 Enhance your defenses against lightning-based attacks, reducing lightning damage and preventing shock status.","ركّب هذا الرون في <color=#F2E6BD>خانة المساعدة</color> لاكتساب تعويذة <color=#F2E6BD>مقاومة الكهرباء</color>.
 
-عزّز دفاعاتك ضد الهجمات المعتمدة على البرق، مما يقلل ضرر البرق ويمنع حالة الصدمة."
+عزّز دفاعاتك ضد الهجمات المعتمدة على البرق، مما يقلل ضرر البرق ويمنع حالة الصعق."
 "items.runes.electricResistance.Name","Electric Resistance","مقاومة الكهرباء"
 "items.runes.eruption.Description","Slot this Rune into a <color=#F2E6BD>Two-Handed Weapon</color> to gain the <color=#F2E6BD>Eruption</color> Rune Attack.
 
@@ -3652,7 +3651,7 @@ Manifest a massive frozen blade and spin wildly, striking nearby enemies with ch
 
 Dash toward your foes with a weapon, cloaked in frost, to land a chilling strike that freezes them in place.","ركّب هذا الرون في <color=#F2E6BD>سلاح بيد واحدة</color> لاكتساب هجوم الرون <color=#F2E6BD>اندفاعة صقيعية</color>.
 
-اندفع نحو أعدائك بسلاح مكسو بالصقيع، لتسديد ضربة جليدية تبطئ العدو عند الاصطدام."
+اندفع نحو أعدائك بسلاح مكسو بالصقيع، لتسديد ضربة جليدية تجمّدهم في مكانهم."
 "items.runes.frostDash.Name","Frost Dash","اندفاعة صقيعية"
 "items.runes.frostNeedles.Description","Slot this Rune into a <color=#F2E6BD>Wand</color> or a <color=#F2E6BD>Staff</color> to gain the <color=#F2E6BD>Frost Needles</color> Rune Attack.
 
@@ -3712,7 +3711,7 @@ Spin forward in a tight, high-speed rotation, turning your weapon into a whirlin
 
 Launch a wave of icebolts to freeze multiple foes. Charge it to amplify their damage.","ركّب هذا الرون في <color=#F2E6BD>عصا سحرية</color> أو <color=#F2E6BD>صولجان</color> لاكتساب هجوم الرون <color=#F2E6BD>بَرَد</color>.
 
-أطلق موجة من السهام الجليدية لتجميد عدة خصوم. اشحنها لزيادة عدد المقذوفات وتكثيف أثرها."
+أطلق موجة من السهام الجليدية لتجميد عدة خصوم. اشحنها لتضخيم ضررها."
 "items.runes.hail.Name","Hail","بَرَد"
 "items.runes.heal.Description","Slot this Rune into a <color=#F2E6BD>Utility Slot</color> to gain the <color=#F2E6BD>Heal</color> Spell.
 
@@ -3761,7 +3760,7 @@ Target an area, leap into the air, and slam down to create a fiery eruption that
 Summon a ring of icy darts around you. Upon release, the shards home in on your current target, striking them with freezing force.
 ","ركّب هذا الرون في <color=#F2E6BD>عصا سحرية</color> أو <color=#F2E6BD>صولجان</color> لاكتساب هجوم الرون <color=#F2E6BD>صقيع موجه</color>.
 
-استدعِ حلقة من السهام الجليدية حولك. عند إطلاقها، تتعقب الشظايا أقرب عدو وتصيبه بدقة متجمدة."
+استدعِ حلقة من السهام الجليدية حولك. عند إطلاقها، تتعقب الشظايا هدفك الحالي وتصيبه بقوة متجمدة."
 "items.runes.homingFrost.Name","Homing Frost","صقيع موجه"
 "items.runes.iceArrow.Description","Slot this Rune into a <color=#F2E6BD>Bow</color> to gain the <color=#F2E6BD>Ice Arrow</color> Rune Attack.
 
@@ -3797,7 +3796,7 @@ Spin in a prolonged icy whirlwind, freezing and slowing down enemies.","ركّب
 
 Cast a chilling iceball that freezes enemies on impact. Charge it to increase its freezing power and deal more damage.","ركّب هذا الرون في <color=#F2E6BD>عصا سحرية</color> أو <color=#F2E6BD>صولجان</color> لاكتساب هجوم الرون <color=#F2E6BD>صاعقة جليدية</color>.
 
-أطلق كرة جليد مبردة تجمد الأعداء عند الاصطدام. اشحنها لزيادة نصف قطر انفجارها وتأثيرها."
+أطلق كرة جليد مبردة تجمد الأعداء عند الاصطدام. اشحنها لزيادة قوتها التجميدية وإلحاق المزيد من الضرر."
 "items.runes.icebolt.Name","Icebolt","صاعقة جليدية"
 "items.runes.illuminate.Description","Slot this Rune into a <color=#F2E6BD>Utility Slot</color> to gain the <color=#F2E6BD>Illuminate</color> Spell.
 
@@ -3967,7 +3966,7 @@ Unleash a rapid volley of arrows, striking several foes in a single, breath-taki
 
 Strike your enemy with a rapid two-hit combo, then lunge forward with your full body weight to stagger and overwhelm them.","ركّب هذا الرون في <color=#F2E6BD>سلاح بيد واحدة</color> لاكتساب هجوم الرون <color=#F2E6BD>اجتياح</color>.
 
-اضرب عدوك بتتابع سريع من ضربتين، ثم اندفع للأمام بطعنة مدمرة."
+اضرب عدوك بتتابع سريع من ضربتين، ثم اندفع للأمام بكامل ثقل جسدك لترنيحه وسحقه."
 "items.runes.overrun.Name","Overrun","اجتياح"
 "items.runes.pestilence.Description","Slot this Rune into a <color=#F2E6BD>Staff</color> or a <color=#F2E6BD>Wand</color> to gain the <color=#F2E6BD>Pestilence</color> Rune Attack.
 
@@ -4003,7 +4002,7 @@ Dodge swiftly to evade incoming attacks, then pierce through your enemy with a p
 
 Electrify your daggers and dash forward, delivering two rapid claw strikes to shock your enemies.","ركّب هذا الرون في <color=#F2E6BD>خنجر مزدوج</color> لاكتساب هجوم الرون <color=#F2E6BD>مخلب البرق</color>.
 
-كهرب خناجرك واندفع للأمام، مسددًا ضربتين سريعتين تخترقان دفاعات العدو."
+كهرب خناجرك واندفع للأمام، مسددًا ضربتين سريعتين بالمخالب لصعق أعدائك."
 "items.runes.piercingFlash.Name","Lightning Claw","مخلب البرق"
 "items.runes.piercingFlurry.Description","Slot this Rune into a <color=#F2E6BD>One-Handed Weapon</color> to gain the <color=#F2E6BD>Piercing Flurry</color> Rune Attack.
 
@@ -4039,7 +4038,7 @@ Charge forward and unleash a flurry of plague-ridden projectiles at nearby enemi
 
 Cast a virulent plague ball that infects enemies on impact. Charge it to increase its toxic power and deal more damage.","ركّب هذا الرون في <color=#F2E6BD>عصا سحرية</color> أو <color=#F2E6BD>صولجان</color> لاكتساب هجوم الرون <color=#F2E6BD>نَفَس الوباء</color>.
 
-أطلق كرة وبائية خبيثة تصيب الأعداء بالعدوى عند الاصطدام."
+أطلق كرة وبائية خبيثة تصيب الأعداء بالعدوى عند الاصطدام. اشحنها لزيادة قوتها السامة وإلحاق المزيد من الضرر."
 "items.runes.plagueBreath.Name","Plague Breath","نَفَس الوباء"
 "items.runes.plagueBurst.Description","Slot this Rune into a <color=#F2E6BD>Wand</color> or a <color=#F2E6BD>Staff</color> to gain the <color=#F2E6BD>Plague Burst</color> Rune Attack.
 
@@ -4075,7 +4074,7 @@ Dash toward your foes with a weapon, covered in plague, to land a toxic strike t
 
 Coat your weapon with a virulent plague, enhancing its strikes to rapidly build up plague damage.","ركّب هذا الرون في <color=#F2E6BD>خانة المساعدة</color> لاكتساب تعويذة <color=#F2E6BD>سحر الوباء</color>.
 
-اطلِ سلاحك بوباء خبيث، لتعزيز ضرباتك بنشر التحلل والمرض مع كل إصابة."
+اطلِ سلاحك بوباء خبيث، لتعزيز ضرباتك فتراكم ضرر الوباء بسرعة."
 "items.runes.plagueEnchantment.Name","Plague Enchantment","سحر الوباء"
 "items.runes.plagueExplosion.Description","Slot this Rune into a <color=#F2E6BD>Wand</color> or a <color=#F2E6BD>Staff</color> to gain the <color=#F2E6BD>Plague Explosion</color> Rune Attack.
 
@@ -4147,7 +4146,7 @@ Imbue your weapon with plague and hurl it, smashing through enemies in its path 
 
 Launch a wave of virulent curses to plague multiple enemies. Charge it to amplify their damage.","ركّب هذا الرون في <color=#F2E6BD>عصا سحرية</color> أو <color=#F2E6BD>صولجان</color> لاكتساب هجوم الرون <color=#F2E6BD>موجة الوباء</color>.
 
-أطلق موجة من اللعنات الخبيثة لتصيب أعداء متعددين بالوباء."
+أطلق موجة من اللعنات الخبيثة لتصيب أعداء متعددين بالوباء. اشحنها لتضخيم ضررها."
 "items.runes.plagueWave.Name","Plague Wave","موجة الوباء"
 "items.runes.plagueWhirl.Description","Slot this Rune into a <color=#F2E6BD>One-Handed Weapon</color> to gain the <color=#F2E6BD>Plague Whirl</color> Rune Attack.
 
@@ -4159,7 +4158,7 @@ Spin in a prolonged toxic whirlwind, poisoning enemies to decay.","ركّب هذ
 
 Bolster your Poise, increasing your stability and resistance to being staggered by enemy attacks for 120s.","ركّب هذا الرون في <color=#F2E6BD>خانة المساعدة</color> لاكتساب تعويذة <color=#F2E6BD>درع الثبات</color>.
 
-عزّز ثباتك، مما يزيد من اتزانك ومقاومتك للترنح أمام ضربات العدو."
+عزّز ثباتك، مما يزيد من اتزانك ومقاومتك للترنح أمام ضربات العدو لمدة 120 ثانية."
 "items.runes.poiseDefense.Name","Poise Shield","درع الثبات"
 "items.runes.poleDodge.Description","Slot this Rune into a <color=#F2E6BD>Two-Handed Weapon</color> to gain the <color=#F2E6BD>Ice Ram</color> Rune Attack.
 
@@ -4202,7 +4201,7 @@ Vomit a stream of toxic bile at your enemy, dousing them in filth and corruption
 
 Channels a mystical energy, allowing you to restore fallen foes back to strength.","ركّب هذا الرون في <color=#F2E6BD>خانة المساعدة</color> لاكتساب تعويذة <color=#F2E6BD>إنعاش</color>.
 
-يوجه طاقة صوفية تتيح لك إنعاش الحلفاء الساقطين وإعادتهم إلى المعركة."
+يوجه طاقة غامضة تتيح لك إنعاش الحلفاء الساقطين وإعادتهم إلى المعركة."
 "items.runes.rejuvenate.Name","Rejuvenate","إنعاش"
 "items.runes.relentlessCleave.Description","Slot this Rune into a <color=#F2E6BD>Two-Handed Weapon</color> to gain the <color=#F2E6BD>Relentless Cleave</color> Rune Attack.
 
@@ -4226,7 +4225,7 @@ Execute a swift backward somersault while loosing three arrows in rapid successi
 
 Fast Travel to any unlocked whisper of your choice.","ركّب هذا الرون في <color=#F2E6BD>خانة المساعدة</color> لاكتساب تعويذة <color=#F2E6BD>عودة</color>.
 
-انتقال سريع إلى أي همس مفتوح من اختيارك."
+انتقال سريع إلى أي همسة مفتوحة من اختيارك."
 "items.runes.return.Name","Return","عودة"
 "items.runes.ripAndTear.Description","Slot this Rune into a <color=#F2E6BD>Two-Handed Weapon</color> to gain the <color=#F2E6BD>Rip and Tear</color> Rune Attack.
 
@@ -4500,7 +4499,7 @@ Dash forward while twirling in a spiral motion, hitting enemies with spinning st
 
 Gracefully spin your weapon in a powerful whirlwind, smashing your enemies with dexterity, skill and a series of blows.","ركّب هذا الرون في <color=#F2E6BD>سلاح بيد واحدة</color> لاكتساب هجوم الرون <color=#F2E6BD>دوران لولبي</color>.
 
-أدر سلاحك برشاقة في إعصار قوي، لتسحق دفاعات الأعداء من حولك."
+أدر سلاحك برشاقة في إعصار قوي، لتسحق أعداءك ببراعة ومهارة وسلسلة من الضربات."
 "items.runes.twirlSpin.Name","Twirl Spin","دوران لولبي"
 "items.runes.wallbreaker.Description","Slot this Rune into a <color=#F2E6BD>Two-Handed Weapon</color> to gain the <color=#F2E6BD>Wallbreaker</color> Rune Attack.
 
@@ -4573,9 +4572,9 @@ This item can only be crafted at an <color=#F2E6BD>Anvil</color>.","تعليما
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>السندان</color>."
 "items.scrolls.blueprintsAndPatterns.gear.armors.boleinKnight.boleinKnightArmorSetPattern.Name","Bolein Knight Armor Set Pattern","نمط طقم دروع فارس بولين"
 "items.scrolls.blueprintsAndPatterns.gear.armors.cleric.clericArmorSetPattern.Description","Detailed Instructions for how to craft a <color=#F2E6BD>Cleric Armor Set</color>.
-This item can only be crafted at a <color=#F2E6BD>Sewing Table</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>طقم دروع رجل الدين</color>.
+This item can only be crafted at a <color=#F2E6BD>Sewing Table</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>طقم دروع الكاهن</color>.
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة الخياطة</color>."
-"items.scrolls.blueprintsAndPatterns.gear.armors.cleric.clericArmorSetPattern.Name","Cleric Armor Set Pattern","نمط طقم دروع رجل الدين"
+"items.scrolls.blueprintsAndPatterns.gear.armors.cleric.clericArmorSetPattern.Name","Cleric Armor Set Pattern","نمط طقم دروع الكاهن"
 "items.scrolls.blueprintsAndPatterns.gear.armors.drabLeatherArmor.drabLeatherArmorSetPattern.Description","Detailed Instructions for how to craft a <color=#F2E6BD>Dark Leather Armor Set</color>.
 This item can only be crafted at a <color=#F2E6BD>Sewing Table</color>.","تعليمات مفصلة لكيفية صنع <color=#F2E6BD>طقم دروع الجلد الداكن</color>.
 لا يمكن صنع هذا العنصر إلا عند <color=#F2E6BD>طاولة الخياطة</color>."
@@ -5675,7 +5674,7 @@ This item can only be crafted at an <color=#F2E6BD>Alchemy Table</color>.","تع
 "items.type.twoHanded","Two-Handed","يدان"
 "items.type.unarmed","Unarmed","أعزل"
 "items.type.wakizashi","Wakizashi","واكيزاشي"
-"items.type.wand","Wand","عصا سحرية قصيرة"
+"items.type.wand","Wand","عصا سحرية"
 "items.type.wateringCan","Watering Can","مرشة ماء"
 "items.type.weaponOil","Weapon Oil","زيت سلاح"
 "items.type.whip","Whip","سوط"

@@ -2,7 +2,7 @@
 "ui.activityRewardPanel.expLabel","XP","XP"
 "ui.activityRewardPanel.rewardsLabel","Rewards","المكافآت"
 "ui.activityScreen.backLabel","BACK","الرجوع"
-"ui.activityScreen.bountiesCategoryLabel","BOUNTIES","المكافآت"
+"ui.activityScreen.bountiesCategoryLabel","BOUNTIES","مهمات التعقب"
 "ui.activityScreen.bountiesRewardLabelDay1","Day 1","يوم ١"
 "ui.activityScreen.bountiesRewardLabelDay2","Day 2","يوم 2"
 "ui.activityScreen.bountiesRewardLabelDay3","Day 3","يوم 3"
@@ -12,7 +12,7 @@
 "ui.activityScreen.bountiesRewardLabelDay7","Day 7","يوم 7"
 "ui.activityScreen.challengesCategoryLabel","CHALLENGES","التحديات"
 "ui.activityScreen.maxPins","Max pins reached","الحد الأقصى للعلامات"
-"ui.activityScreen.noBountiesLabel","You have no bounties.","ليس لديك اي مكافآت."
+"ui.activityScreen.noBountiesLabel","You have no bounties.","ليس لديك أي مهمات تعقب."
 "ui.activityScreen.noChallengesLabel","You have no challenges.","ليس لديك تحديات."
 "ui.activityScreen.noQuestsLabel","You have no quests.","ليس لديك مهام."
 "ui.activityScreen.pinToLog","Pin to HUD Log","تثبيت في واجهة اللعب"
@@ -315,7 +315,7 @@ Please check back next week","لقد نفدت التحديات التي يمكن
 "ui.common.read","Read","اقرأ"
 "ui.common.realm","Realm","العالم"
 "ui.common.recipes","Recipes","الوصفات"
-"ui.common.refine","Refine","التحسين"
+"ui.common.refine","Refine","تكرير"
 "ui.common.refresh","Refresh","تحديث"
 "ui.common.regen","Regen","التجديد"
 "ui.common.remove","Remove","إزالة"
@@ -351,7 +351,7 @@ Please check back next week","لقد نفدت التحديات التي يمكن
 "ui.common.upgrade","Upgrade","ترقية"
 "ui.common.upgradeQuestion","Upgrade","ترقية"
 "ui.common.use","Use","استخدام"
-"ui.common.useFallenEmber","Use Fallen Ember","استخدام الجمر الساقط"
+"ui.common.useFallenEmber","Use Fallen Ember","استخدام جمرة الساقطين"
 "ui.common.vendors","Vendors","التجار"
 "ui.common.weapons","Weapons","الأسلحة"
 "ui.common.week","week","أسبوع"
@@ -400,20 +400,20 @@ to claim rewards this time.","لم تُسهم بما يكفي
 "ui.compendium.replayableCinematics.openingPrologue.Name","Opening Prologue","المقدمة الافتتاحية"
 "ui.compendium.replayableCinematics.rattiganAtTheSewers.Description","A conniving criminal named Rattigan has made a deal to give us access to the Black Trench.","أبرم مجرم ماكر يُدعى راتيغان صفقة لمنحنا الوصول إلى قناة الصرف السوداء."
 "ui.compendium.replayableCinematics.rattiganAtTheSewers.Name","Rattigan at the Sewers","راتيغان عند المجاري"
-"ui.compendium.replayableCinematics.rememberingAlden.Description","Returning to Marin Village, we find that Irmgard has decided to lay Alden to rest in a traditional ceremony.","عند عودتنا إلى قرية مارين، نجد أن إيرمغارد قررت إقامة مراسم تقليدية لدفن ألدن."
-"ui.compendium.replayableCinematics.rememberingAlden.Name","Remembering Alden","تذكُّر ألدن"
+"ui.compendium.replayableCinematics.rememberingAlden.Description","Returning to Marin Village, we find that Irmgard has decided to lay Alden to rest in a traditional ceremony.","عند عودتنا إلى قرية مارين، نجد أن إيرمغارد قررت إقامة مراسم تقليدية لدفن ألدين."
+"ui.compendium.replayableCinematics.rememberingAlden.Name","Remembering Alden","تذكُّر ألدين"
 "ui.compendium.replayableCinematics.theBreach.Description","Madrigal Seline will stop at nothing to bring down the ancient Mountain Gate.","لن تتوقف المادريغال سيلين عن أي شيء لإسقاط بوابة الجبل القديمة."
 "ui.compendium.replayableCinematics.theBreach.Name","The Breach","الثغرة"
-"ui.compendium.replayableCinematics.theCaretaker.Description","Inside the Temple of Day and Night, we discover what became of Caretaker Alden's efforts to protect his village against the plague.","داخل معبد النهار والليل، نكتشف ما آلت إليه جهود الحارس ألدن لحماية قريته من الوباء."
-"ui.compendium.replayableCinematics.theCaretaker.Name","The Caretaker","الحارس"
-"ui.compendium.replayableCinematics.theCerimChamber.Description","We entreat the Sayer to open the ancient gate…","نتوسل إلى القاريء لفتح البوابة القديمة…"
+"ui.compendium.replayableCinematics.theCaretaker.Description","Inside the Temple of Day and Night, we discover what became of Caretaker Alden's efforts to protect his village against the plague.","داخل معبد النهار والليل، نكتشف ما آلت إليه جهود الراعي ألدين لحماية قريته من الوباء."
+"ui.compendium.replayableCinematics.theCaretaker.Name","The Caretaker","الراعي"
+"ui.compendium.replayableCinematics.theCerimChamber.Description","We entreat the Sayer to open the ancient gate…","نتوسل إلى الناطق لفتح البوابة القديمة…"
 "ui.compendium.replayableCinematics.theCerimChamber.Name","The Cerim Chamber","حجرة السيريم"
-"ui.compendium.replayableCinematics.theCerimVision.Description","The Sayer whispers to us, and offers a glimpse of darkness to come. ","يهمس إلينا القاريء، ويمنحنا لمحة عن الظلام القادم."
+"ui.compendium.replayableCinematics.theCerimVision.Description","The Sayer whispers to us, and offers a glimpse of darkness to come. ","يهمس إلينا الناطق، ويمنحنا لمحة عن الظلام القادم."
 "ui.compendium.replayableCinematics.theCerimVision.Name","The Cerim Vision","رؤية السيريم"
 "ui.compendium.replayableCinematics.theFallenCity.Description","The Madrigal finally sees with her own eyes what has become of Caylen.","ترى المادريغال أخيراً بعينيها ما آل إليه حال كايلن."
 "ui.compendium.replayableCinematics.theFallenCity.Name","The Fallen City","المدينة الساقطة"
 "ui.compendium.replayableCinematics.theInquisitionArrives.Description","At the top of the rookery tower, we finally meet the Watcher who summoned us to Sacra. But our meeting is cut short by the arrival of Madrigal Seline.","في قمة برج الغربان، نلتقي أخيراً بالمراقب الذي استدعانا إلى ساكرا. لكن لقاءنا ينقطع بوصول المادريغال سيلين."
-"ui.compendium.replayableCinematics.theInquisitionArrives.Name","The Inquisition Arrives","وصول التحقيق"
+"ui.compendium.replayableCinematics.theInquisitionArrives.Name","The Inquisition Arrives","وصول محاكم التفتيش"
 "ui.compendium.replayableCinematics.theLostHuntress.Description","Reed thought his daughter Lara was taken by the Torn bear that attacked their group. But when we reach their camp, we discover that the truth is much worse…","اعتقد ريد أن ابنته لارا اختطفها الدب المسوخ الذي هاجم مجموعتهم. لكن حين نصل إلى مخيمهم، نكتشف أن الحقيقة أسوأ بكثير…"
 "ui.compendium.replayableCinematics.theLostHuntress.Name","The Lost Huntress","الصيادة المفقودة"
 "ui.compendium.replayableCinematics.theMainland.Description","In the mainland capital of Phalen, the new king weighs the growing threat of the Pestilence on Sacra. ","في فالن، عاصمة القارة، يقيّم الملك الجديد التهديد المتصاعد للوباء في ساكرا."
@@ -457,11 +457,11 @@ to claim rewards this time.","لم تُسهم بما يكفي
 "ui.control.configs.move","Move","تحرك"
 "ui.control.configs.moveToCursor","Move to Cursor","تحرك نحو المؤشر"
 "ui.control.configs.offHandCycle","Cycle Offhand Item","تبديل عنصر اليد الثانوية"
-"ui.control.configs.parry","Parry","صد"
+"ui.control.configs.parry","Parry","الصد المتقن"
 "ui.control.configs.quickItemSelector","Select Quick Item","اختيار عنصر سريع"
 "ui.control.configs.run","Sprint","جري"
 "ui.control.configs.selectFood","Select Food","اختيار الطعام"
-"ui.control.configs.shield","Ready Shield","تجهيز الدرع"
+"ui.control.configs.shield","Ready Shield","تجهيز الترس"
 "ui.control.configs.shoulderBarge","Shoulder Barge","اقتحام بالكتف"
 "ui.control.configs.sidle","Sidle","تحرك جانبي"
 "ui.controlRemapping.quickItem","Quick Item","عنصر سريع"
@@ -477,8 +477,8 @@ Hold: Charge Attack","هجوم
 "ui.controlsScreen.consumefood","Tap: Consume Food 
 Hold: Food Picker","نقر: تناول الطعام
 استمرار: اختيار الطعام"
-"ui.controlsScreen.dodge","Dodge","تحاشي"
-"ui.controlsScreen.dodgeholdrun","Dodge | Hold: Run","تحاشي | استمرار: جري"
+"ui.controlsScreen.dodge","Dodge","تفادٍ"
+"ui.controlsScreen.dodgeholdrun","Dodge | Hold: Run","تفادٍ | استمرار: جري"
 "ui.controlsScreen.food","Consume Food | Hold: Food Picker","تناول الطعام | استمرار: اختيار الطعام"
 "ui.controlsScreen.gestures","Gesture Menu","قائمة الإيماءات"
 "ui.controlsScreen.interact","Interact","تفاعل"
@@ -498,9 +498,9 @@ Hold: Charged Rune","الرون الرئيسي / الثانوي
 "ui.controlsScreen.offhanduseoffhandruneswitch","Hold: Offhand Use
 Hold: Offhand Rune Switch","استمرار: استخدام اليد الثانوية
 استمرار: تبديل رون اليد الثانوية"
-"ui.controlsScreen.parry","Parry","صد"
+"ui.controlsScreen.parry","Parry","الصد المتقن"
 "ui.controlsScreen.parrychangerune","Parry
-Change Active Rune","صد
+Change Active Rune","الصد المتقن
 تغيير الرون النشط"
 "ui.controlsScreen.quickitem","Consume Quick Item | Hold: Item Picker","استهلاك العنصر السريع | استمرار: اختيار العنصر"
 "ui.controlsScreen.quickmenu","Quick Menu
@@ -515,7 +515,7 @@ Hold: Charged Rune","الرون
 "ui.controlsScreen.sneak","Sneak / Drop Down","تسلل / القفز للأسفل"
 "ui.controlsScreen.sprint","Hold: Sprint","استمرار: جري"
 "ui.controlsScreen.sprintdodge","Dodge
-Hold: Sprint","تحاشي
+Hold: Sprint","تفادٍ
 استمرار: جري"
 "ui.controlsScreen.swaptogglerunes","Swap Toggle Mainhand/Offhand Runes ","تبديل رون اليد الرئيسية/الثانوية"
 "ui.controlsScreen.switchitemsfood","Switch Items/Food","تبديل العناصر/الطعام"
@@ -679,7 +679,7 @@ Doing this will remove your last 3 gem slots. Once invoked, it cannot be reverse
 "ui.hints.inLineHints.shortWater","Water","ماء"
 "ui.hints.inLineHints.shorthdestroyCreep","Use Dire Nettle Spores","استخدام أبواغ القراص الضاري"
 "ui.hints.inLineHints.shorthintCaptainsHelmet","Captain's Helmet","خوذة القبطان"
-"ui.hints.inLineHints.shorthintClericsHelmet","Cleric's Helmet","خوذة رجل الدين"
+"ui.hints.inLineHints.shorthintClericsHelmet","Cleric's Helmet","خوذة الكاهن"
 "ui.hints.inLineHints.shorthintCraft","Craft","صناعة"
 "ui.hints.inLineHints.shorthintEnter","Enter","دخول"
 "ui.hints.inLineHints.shorthintExamine","Examine","فحص"
@@ -875,7 +875,7 @@ Alternatively, [parry] <color=#F2E6BD>Parry</color> just before an enemy attack 
 
 <color=#808080>أظهر مقياس الثبات من خلال قائمة الإعدادات</color>"
 "ui.hints.tutorial.shipTutorial.tutorialAdvancedCombat.hint","[parry] Parry","[parry] صد متقن"
-"ui.hints.tutorial.shipTutorial.tutorialAdvancedCombat.title","Enemy Vulnerability","قتال متقدم"
+"ui.hints.tutorial.shipTutorial.tutorialAdvancedCombat.title","Enemy Vulnerability","انكشاف العدو"
 "ui.hints.tutorial.shipTutorial.tutorialBackstab.controls1.action","Backstab Attack","طعنة من الخلف"
 "ui.hints.tutorial.shipTutorial.tutorialBackstab.controls1.binding","[IconSkull] + [attack]","[IconSkull] + [attack]"
 "ui.hints.tutorial.shipTutorial.tutorialBackstab.controls2.action","Sneak","تسلل"
@@ -909,7 +909,7 @@ Without [IconNoStamina], you can’t attack or dodge.","<color=#F2E6BD>هاجم<
 من دون [IconNoStamina]، لن تتمكن من الهجوم أو التفادي."
 "ui.hints.tutorial.shipTutorial.tutorialCombatBasics.hint","[attack] Attack  <color=#F2E6BD>(Hold)</color> [attack] Charged Attack   [dodge] Dodge","[attack] هجوم  <color=#F2E6BD>(استمرار)</color> [attack] هجوم مشحون   [dodge] تفادٍ"
 "ui.hints.tutorial.shipTutorial.tutorialCombatBasics.title","Combat Basics","أساسيات القتال"
-"ui.hints.tutorial.shipTutorial.tutorialIntermediateCombat.hint","<color=#F2E6BD>(Hold)</color> [ohspecial] Ready Shield","<color=#F2E6BD>(استمرار)</color> [ohspecial] تجهيز الدرع"
+"ui.hints.tutorial.shipTutorial.tutorialIntermediateCombat.hint","<color=#F2E6BD>(Hold)</color> [ohspecial] Ready Shield","<color=#F2E6BD>(استمرار)</color> [ohspecial] تجهيز الترس"
 "ui.hints.tutorial.shipTutorial.tutorialInventory.controls1.action","Open Menu Selector","فتح محدد القائمة"
 "ui.hints.tutorial.shipTutorial.tutorialInventory.controls1.binding","[start]","[start]"
 "ui.hints.tutorial.shipTutorial.tutorialInventory.controls2.action","Inventory Shortcut","اختصار المخزون"
@@ -933,15 +933,15 @@ or by using the [start] <color=#F2E6BD>Menu Selector</color>.","لقد حصلت 
 
 افتح <color=#F2E6BD>المخزون</color> عن طريق <color=#F2E6BD>الضغط على</color> [toggle_inventory]
 أو باستخدام [start] <color=#F2E6BD>محدد القائمة</color>."
-"ui.hints.tutorial.shipTutorial.tutorialShields.controls1.action","Ready Shield","تجهيز الدرع"
+"ui.hints.tutorial.shipTutorial.tutorialShields.controls1.action","Ready Shield","تجهيز الترس"
 "ui.hints.tutorial.shipTutorial.tutorialShields.controls1.binding","[ohspecial] <os>(Hold)</os>","[ohspecial] <os>(استمرار)</os>"
 "ui.hints.tutorial.shipTutorial.tutorialShields.description","[ohspecial] <color=#F2E6BD>Ready a Shield</color> to block enemy attacks and <color=#F2E6BD>reduce damage received</color>.
 
 Shields <color=#F2E6BD>consume</color> [IconStamina].
 
-If [IconNoStamina] runs out while blocking an attack, <color=#F2E6BD>your stance will be broken</color>.","[ohspecial] <color=#F2E6BD>جهّز الدرع</color> لصد هجمات العدو و<color=#F2E6BD>تقليل الضرر المتلقى</color>.
+If [IconNoStamina] runs out while blocking an attack, <color=#F2E6BD>your stance will be broken</color>.","[ohspecial] <color=#F2E6BD>جهّز الترس</color> لصد هجمات العدو و<color=#F2E6BD>تقليل الضرر المتلقى</color>.
 
-الدروع <color=#F2E6BD>تستهلك</color> [IconStamina].
+التروس <color=#F2E6BD>تستهلك</color> [IconStamina].
 
 إذا نفد [IconNoStamina] أثناء صد هجوم، <color=#F2E6BD>فسيتم كسر وضعيتك الدفاعية</color>."
 "ui.hints.tutorial.shipTutorial.tutorialShields.title","Shields","الدروع"
@@ -1075,7 +1075,7 @@ Weight Class is decided by the <color=#F2E6BD>total weight</color> of your equip
 "ui.loadingScreenHints.crafting1","At crafting stations you can use known recipes and refined materials to craft new items. Some items require exotic, hard-to-obtain materials to craft.","في محطات الصناعة يمكنك استخدام الوصفات المعروفة والمواد المحسنة لصناعة عناصر جديدة. تتطلب بعض العناصر مواد غريبة يصعب الحصول عليها لصناعتها."
 "ui.loadingScreenHints.crafting2","Different types of crafting stations will craft different items. Crafting stations are available at upgraded vendor stalls or can be purchased to place within your own house. ","تصنع الأنواع المختلفة من محطات الصناعة عناصر مختلفة. تتوفر محطات الصناعة في أكشاك التجار بعد ترقيتها أو يمكن شراؤها لوضعها داخل منزلك الخاص."
 "ui.loadingScreenHints.durability","Death will diminish the durability of the gear you currently have equipped. Broken gear is rendered inoperable. Repair gear at a blacksmith or by using repair powder.","يؤدي الموت إلى تقليل متانة العتاد المجهز لديك حالياً. يصبح العتاد المكسور غير قابل للاستخدام. قم بإصلاح العتاد لدى الحداد أو باستخدام مسحوق الإصلاح."
-"ui.loadingScreenHints.eleanor","Eleanor the enchanter can infuse gems, attach and extract runes, and enchant common items, as well as sell various gems, runes, and other mystical items.","تستطيع المعززة السحرية إليانور شحن الجواهر، وتركيب الرون واستخراجها، وتعزيز العناصر الشائعة سحرياً، بالإضافة إلى بيع العديد من الجواهر والرون والعناصر الصوفية الأخرى."
+"ui.loadingScreenHints.eleanor","Eleanor the enchanter can infuse gems, attach and extract runes, and enchant common items, as well as sell various gems, runes, and other mystical items.","تستطيع المعززة السحرية إليانور شحن الجواهر، وتركيب الرون واستخراجها، وتعزيز العناصر الشائعة سحرياً، بالإضافة إلى بيع العديد من الجواهر والرون والعناصر الغامضة الأخرى."
 "ui.loadingScreenHints.elementalDamage","Elemental damage builds up status effects on targets. Different elemental damage types apply different status effects.","يؤدي ضرر العناصر إلى تراكم تأثيرات الحالة على الأهداف. تطبق أنواع ضرر العناصر المختلفة تأثيرات حالة مختلفة."
 "ui.loadingScreenHints.elementalDamageFire","Burning enemies take fire damage over time. Once dealt enough fire elemental damage to fill their status effect bar, enemies take additional damage.","يتلقى الأعداء المحترقون ضرراً نارياً بمرور الوقت. وبمجرد إلحاق قدر كافٍ من ضرر العناصر الناري لملء شريط تأثير الحالة لديهم، يتلقى الأعداء ضرراً إضافياً."
 "ui.loadingScreenHints.elementalDamageIce","When dealt enough ice elemental damage, enemies are frozen for a limited amount of time. In this state, they can be shattered with physical damage. ","عند إلحاق قدر كافٍ من ضرر العناصر الجليدي، يتجمد الأعداء لفترة محدودة. في هذه الحالة، يمكن تحطيمهم بالضرر الجسدي."
@@ -1083,7 +1083,7 @@ Weight Class is decided by the <color=#F2E6BD>total weight</color> of your equip
 "ui.loadingScreenHints.elementalDamagePlague","When dealt enough plague elemental damage, enemies are infected, and take additional damage with each subsequent blow. Any of their healing effects are also decreased.","عند إلحاق قدر كافٍ من ضرر عناصر الوباء، يُصاب الأعداء بالعدوى ويتلقون ضرراً إضافياً مع كل ضربة لاحقة. كما تنخفض أي من تأثيرات الشفاء لديهم."
 "ui.loadingScreenHints.enchanting","Eleanor the enchanter can enchant common weapons and armor. Enchanting an item randomly makes it either magical or plagued, adding enchantments as well as removing all but its first gem.","يمكن للمعززة السحرية إليانور تعزيز الأسلحة والدروع الشائعة سحرياً. تعزيز العنصر سحرياً يجعله عشوائياً إما سحرياً أو موبوءاً، مما يضيف تعزيزات سحرية ويزيل جميع جواهره باستثناء الجوهرة الأولى."
 "ui.loadingScreenHints.enchantmentCategories","Each individual enchantment belongs to a specific category. Two enchantments of the same category can never be found or rolled on the same item.","ينتمي كل تعزيز سحري فردي إلى فئة محددة. لا يمكن أبداً العثور على تعزيزين سحريين من الفئة نفسها أو الحصول عليهما على العنصر ذاته."
-"ui.loadingScreenHints.fallenEmbers","Fallen Embers can be used to add enchantments or re-roll enchantments on magical and plagued gear. They can also be used to reassign attribute points once unlocked from the Crucible.","يمكن استخدام الجمر الساقط لإضافة تعزيزات سحرية أو إعادة سحب التعزيزات على العتاد السحري والموبوء. يمكن استخدامها أيضاً لإعادة توزيع نقاط السمات بمجرد فتحها من البوتقة."
+"ui.loadingScreenHints.fallenEmbers","Fallen Embers can be used to add enchantments or re-roll enchantments on magical and plagued gear. They can also be used to reassign attribute points once unlocked from the Crucible.","يمكن استخدام جمر الساقطين لإضافة تعزيزات سحرية أو إعادة سحب التعزيزات على العتاد السحري والموبوء. يمكن استخدامها أيضاً لإعادة توزيع نقاط السمات بمجرد فتحها من البوتقة."
 "ui.loadingScreenHints.fatalityEnchantments","Fatality enchantment bonuses trigger when an enemy is killed by a charged attack or by a rune attack.","يتم تفعيل مكافآت تعزيز الضربة القاضية عند قتل عدو بهجوم مشحون أو بهجوم رون."
 "ui.loadingScreenHints.fillmore","Fillmore the blacksmith can repair and upgrade weapons, as well as sell additional weapons and weapon blueprints. Upgrade his station with Maker Danos to unlock refined resources and his anvil crafting station.","يمكن للحداد فيلمور إصلاح الأسلحة وترقيتها، فضلاً عن بيع أسلحة إضافية ومخططات أسلحة. قم بترقية ورشته لدى الصانع دانوس لفتح المصادر المكررة وسندان الصناعة الخاص به."
 "ui.loadingScreenHints.finley","Once unlocked, Finley the rare items merchant sells items that can be especially hard to obtain. However he only appears at specific times in Sacrament.","بمجرد فتحه، يبيع تاجر العناصر النادرة فينلي عناصر قد يصعب الحصول عليها بشكل خاص. ومع ذلك، فإنه يظهر فقط في أوقات محددة في ساكرامنت."
@@ -1093,7 +1093,7 @@ Weight Class is decided by the <color=#F2E6BD>total weight</color> of your equip
 "ui.loadingScreenHints.gearRarityCommon","Common gear has 4 available gem slots. Once all 4 slots are full, it's considered a completed Masterwork. Common gear can be enchanted to become either magical or plagued gear.","يحتوي العتاد الشائع على 4 خانات جواهر متاحة. بمجرد ملء جميع الخانات الـ 4، يعتبر تحفة فنية مكتملة. يمكن تعزيز العتاد الشائع سحرياً ليصبح عتاداً سحرياً أو موبوءاً."
 "ui.loadingScreenHints.gearRarityMagic","Magical gear can come with up to 3 enchantments, with 1 available gem slot.","يمكن أن يأتي العتاد السحري بما يصل إلى 3 تعزيزات سحرية، مع خانة جوهرة واحدة متاحة."
 "ui.loadingScreenHints.gearRarityPlagued","Plagued gear can come with up to 4 enchantments, but always carries 1 additional negative enchantment, as well as 1 available gem slot.","يمكن أن يأتي العتاد الموبوء بما يصل إلى 4 تعزيزات سحرية، ولكنه يحمل دائماً تعزيزاً سحرياً سلبياً إضافياً، بالإضافة إلى خانة جوهرة واحدة متاحة."
-"ui.loadingScreenHints.gearRarityUnique","Unique gear carries unique enchantments, as well as 1 available gem slot. Unique gear's runes cannot be customized.","يحمل العتاد الفريد تعزيزات سحرية فريدة، بالإضافة إلى خانة جوهرة واحدة متاحة. لا يمكن تعديل رُون العتاد الفريد."
+"ui.loadingScreenHints.gearRarityUnique","Unique gear carries unique enchantments, as well as 1 available gem slot. Unique gear's runes cannot be customized.","يحمل العتاد الفريد تعزيزات سحرية فريدة، بالإضافة إلى خانة جوهرة واحدة متاحة. لا يمكن تعديل رون العتاد الفريد."
 "ui.loadingScreenHints.gems","Eleanor the enchantress can infuse gems, socketing them into your gear. She can also extract and destroy currently infused gems.","تستطيع المعززة السحرية إليانور شحن الجواهر، وتركيبها في خانات عتادك. كما يمكنها استخراج وتدمير الجواهر المشحونة حالياً."
 "ui.loadingScreenHints.gestures","Express yourself by performing gestures. Open the Gesture Wheel, then choose and perform a gesture.","عبّر عن نفسك بتنفيذ الإيماءات. افتح عجلة الإيماءات، ثم اختر إيماءة ونفّذها."
 "ui.loadingScreenHints.gordon","Gordon the cook sells meals and cooking ingredients. Visit the Scribe Table near Maker Danos in order to unlock additional recipes.","يبيع الطاهي غوردون الوجبات ومكونات الطهي. قم بزيارة طاولة الكاتب بالقرب من الصانع دانوس لفتح وصفات إضافية."
@@ -1112,11 +1112,11 @@ Weight Class is decided by the <color=#F2E6BD>total weight</color> of your equip
 "ui.loadingScreenHints.quickItem","Use a Quick Item when the situation calls for it. Quick Items may repair gear, apply temporary buffs, or damage and disrupt enemies.","استخدم عنصراً سريعاً عندما يتطلب الموقف ذلك. قد تقوم العناصر السريعة بإصلاح العتاد، أو منح تأثيرات إيجابية مؤقتة، أو إلحاق الضرر بالأعداء وإرباكهم."
 "ui.loadingScreenHints.refinedMaterials1","Refined materials are necessary for crafting and upgrading gear. Materials can be refined at upgraded vendor stalls, or at refineries added to your house. ","المواد المكررة ضرورية لصناعة العتاد وترقيته. يمكن تحسين المواد في أكشاك التجار بعد ترقيتها، أو في المصافي المضافة إلى منزلك."
 "ui.loadingScreenHints.refinedMaterials2","Higher tier refineries and upgraded vendor stalls reduce the time required to refine materials.","تقلل المصافي ذات المستوى الأعلى وأكشاك التجار بعد ترقيتها من الوقت اللازم لتحسين المواد وتكريرها."
-"ui.loadingScreenHints.regainableHealthEnchantments","The Regainable Health enchantment allows you to regain lost health by attacking an enemy in a short interval after taking damage.","يتيح لك تعزيز الصحة القابلة للاسترداد استعادة الصحة المفقودة عن طريق مهاجمة العدو خلال فترة وجيزة بعد تلقي الضرر."
+"ui.loadingScreenHints.regainableHealthEnchantments","The Regainable Health enchantment allows you to regain lost health by attacking an enemy in a short interval after taking damage.","يتيح لك تعزيز الصحة المستردة استعادة الصحة المفقودة عن طريق مهاجمة العدو خلال فترة وجيزة بعد تلقي الضرر."
 "ui.loadingScreenHints.runes1","Runes provide special abilities. Many are unique attacks, while others are utility based, such as healing, repair, or teleportation back to Sacrament. Most runes consume focus.","توفر الرون قدرات خاصة. الكثير منها عبارة عن هجمات فريدة، بينما يركّز بعضها الآخر على المساعدة، مثل الشفاء أو الإصلاح أو الانتقال الآني إلى ساكرامنت. معظم الرون تستهلك التركيز."
 "ui.loadingScreenHints.runes2","Some runes affix to your weapons, while others affix to you directly. Many weapons come with a rune, and Eleanor the enchanter can socket additional runes into your weapons or person.","تُثبَّت بعض الرون على أسلحتك، بينما يُثبَّت بعضها الآخر عليك مباشرة. تأتي العديد من الأسلحة برون مدمج، ويمكن للمعززة السحرية إليانور تركيب رون إضافي في أسلحتك أو شخصيتك."
 "ui.loadingScreenHints.runes3","Eleanor can extract a rune, which sacrifices the weapon it's attached to. Or she can destroy the rune, which preserves the weapon.","تستطيع إليانور استخراج الرون، مما يؤدي إلى التضحية بالسلاح المثبت عليه. أو يمكنها تدمير الرون، مما يحافظ على السلاح."
-"ui.loadingScreenHints.shields","Use a shield to block enemy attacks and reduce damage received, but shields do not reduce poise damage dealt to you.","استخدم الدرع لصد هجمات العدو وتقليل الضرر المتلقى، ولكن الدروع لا تقلل من ضرر الثبات الذي يُلحق بك."
+"ui.loadingScreenHints.shields","Use a shield to block enemy attacks and reduce damage received, but shields do not reduce poise damage dealt to you.","استخدم الترس لصد هجمات العدو وتقليل الضرر المتلقى، ولكن التروس لا تقلل من ضرر الثبات الذي يُلحق بك."
 "ui.loadingScreenHints.spells","Most spells cast by wands and staves consume focus. Some spells can be charged to become stronger. Be careful - spells can be interrupted while charging.","معظم التعاويذ التي تطلقها العصي السحرية تستهلك التركيز. يمكن شحن بعض التعاويذ لتصبح أقوى. كن حذراً — فقد تُقاطع التعاويذ أثناء الشحن."
 "ui.loadingScreenHints.tools","Use tools to harvest resources and materials. Higher tier tools work faster. Use of tools reduces their durability.","استخدم الأدوات لجمع المصادر والمواد. الأدوات ذات المستوى الأعلى تعمل بشكل أسرع. استخدام الأدوات يقلل من متانتها."
 "ui.loadingScreenHints.upgrades","Fillmore the blacksmith can upgrade your weapons. The tailor sisters Mirabelle and Meriweather can upgrade your armor. Upgrades increase a weapon's base damage as well as armor's base defense.","يستطيع الحداد فيلمور ترقية أسلحتك. وتستطيع الأختان الخياطتان ميرابيل وميريويذر ترقية دروعك. تزيد الترقيات من الضرر الأساسي للسلاح فضلاً عن الدفاع الأساسي للدروع."
@@ -1524,20 +1524,20 @@ Begin your journey on Sacra's coast.","للذين خاضوا المقدمة من
 "ui.runeScreen.destroy","Destroy","تدمير"
 "ui.runeScreen.destroyPrompt","Remove {0} from {1}? This is permanent and the rune will be destroyed.","إزالة {0} من {1}؟ هذا الإجراء دائم وسيتم تدمير الرون."
 "ui.runeScreen.extractConfirmation","Extract {0} from {1}? This will destroy the weapon.","استخراج {0} من {1}؟ سيؤدي هذا إلى تدمير السلاح."
-"ui.runeScreen.extractUtilityConfirmation","Extract {0} from Utility Runes?","استخراج {0} من رُون المساعدة؟"
+"ui.runeScreen.extractUtilityConfirmation","Extract {0} from Utility Runes?","استخراج {0} من رون المساعدة؟"
 "ui.runeScreen.lockedRunesRemoveText","Locked rune cannot be removed","لا يمكن إزالة الرون المقفل"
-"ui.runeScreen.manageUtility","Manage Utility Runes","إدارة رُون المساعدة"
+"ui.runeScreen.manageUtility","Manage Utility Runes","إدارة رون المساعدة"
 "ui.runeScreen.move","Move","نقل"
 "ui.runeScreen.movePrompt","Move {0} to slot {1}?","نقل {0} إلى الخانة {1}؟"
 "ui.runeScreen.slotConfirmation","Slot {0} into {1}? This is permanent and the rune can not be extracted without destroying the weapon.","تركيب {0} في {1}؟ هذا الإجراء دائم ولا يمكن استخراج الرون دون تدمير السلاح."
 "ui.runeScreen.slotLocked","Slot Locked","الخانة مقفلة"
-"ui.runeScreen.slotUtilityConfirmation","Slot {0} into Utility Runes?","تركيب {0} في رُون المساعدة؟"
+"ui.runeScreen.slotUtilityConfirmation","Slot {0} into Utility Runes?","تركيب {0} في رون المساعدة؟"
 "ui.runeScreen.swapPrompt","Swap {0} with {1}?","تبديل {0} بـ {1}؟"
 "ui.runeScreen.switchRuneSlots","Swap Slot","تبديل الخانة"
 "ui.runeScreen.switchRunesModalConfirmation","Swap slot with <style=Highlight>{0}</style>.","تبديل الخانة بـ <style=Highlight>{0}</style>."
 "ui.runeScreen.switchRunesSameRuneWarning","Select a different rune to swap with.","اختر روناً مختلفاً للتبديل معه."
-"ui.runeScreen.uniqueItemWarning","Unique items cannot be slotted with new runes.","العناصر الفريدة لا يمكن تركيب رُون جديدة فيها."
-"ui.runeScreen.utilityRunes","Utility Runes","رُون المساعدة"
+"ui.runeScreen.uniqueItemWarning","Unique items cannot be slotted with new runes.","العناصر الفريدة لا يمكن تركيب رون جديدة فيها."
+"ui.runeScreen.utilityRunes","Utility Runes","رون المساعدة"
 "ui.sellScreen.sell","Sell {0} ?","بيع {0}؟"
 "ui.settings.account.account","Account","الحساب"
 "ui.settings.account.credits","Credits","فريق العمل"
@@ -1970,7 +1970,7 @@ Consume Quick Item | Hold: Item Picker","لهذا المفتاح وظيفتان:
 "ui.settings.controls.mappingsShoulderBarge","Shoulder Barge","دفعة بالكتف"
 "ui.settings.controls.mappingsTargetLock","Target Lock","تثبيت الهدف"
 "ui.settings.controls.mappingsTogglerunes","Toggle Runes","تبديل الرون"
-"ui.settings.controls.mappingsUtilityRunes","Utility Runes","رُون المساعدة"
+"ui.settings.controls.mappingsUtilityRunes","Utility Runes","رون المساعدة"
 "ui.settings.controls.mappingsattack","Attack","هجوم"
 "ui.settings.controls.mappingsdodge","Dodge","تفادٍ"
 "ui.settings.controls.mappingsmainhanditem","Mainhand item","عنصر اليد الرئيسية"
@@ -2262,10 +2262,10 @@ AMD FSR: زيادة معدل الإطارات على حساب بعض الدقة 
 "ui.tutorials.items.discovery.cta","[inventory]","[inventory]"
 "ui.tutorials.items.discovery.fallenEmbers.description","Fallen Embers can be used to [!sHighlight]add[/s] or [!sHighlight]re-roll[/s] enchantments on magical or plagued gear.
 
-Cerim who have proven themselves worthy can also use them to re-assign attributes.","يمكن استخدام الجمر الساقط [!sHighlight]لإضافة[/s] تعزيزات سحرية أو [!sHighlight]إعادة سحبها[/s] على العتاد السحري أو الموبوء.
+Cerim who have proven themselves worthy can also use them to re-assign attributes.","يمكن استخدام جمر الساقطين [!sHighlight]لإضافة[/s] تعزيزات سحرية أو [!sHighlight]إعادة سحبها[/s] على العتاد السحري أو الموبوء.
 
 يمكن للسيريم الذين أثبتوا جدارتهم أيضاً استخدامها لإعادة توزيع السمات."
-"ui.tutorials.items.discovery.fallenEmbers.title","Fallen Embers","الجمر الساقط"
+"ui.tutorials.items.discovery.fallenEmbers.title","Fallen Embers","جمر الساقطين"
 "ui.tutorials.items.discovery.food.description","[!sHighlight][action_food][/s] to restore [IconHealth].
 [!sSubtext]Cooked meals may provide additional buffs.[/s]","[!sHighlight][action_food][/s] لاستعادة [IconHealth].
 [!sSubtext]قد توفر الوجبات المطبوخة تأثيرات إيجابية إضافية.[/s]"
@@ -2305,9 +2305,9 @@ Materials can be refined at upgraded vendor stalls, or at refineries that you ow
 "ui.tutorials.items.discovery.resources.title","Resources","المصادر"
 "ui.tutorials.items.discovery.shields.description","[!sHighlight][!tnobr][shield] Ready a Shield[/tnobr][/s] to block enemy attacks and reduce damage received.
 
-[!sSubtext]Shields do not reduce [IconPoise] Poise Damage.[/s]","[!sHighlight][!tnobr][shield] جهّز الدرع[/tnobr][/s] لصد هجمات العدو وتقليل الضرر المتلقى.
+[!sSubtext]Shields do not reduce [IconPoise] Poise Damage.[/s]","[!sHighlight][!tnobr][shield] جهّز الترس[/tnobr][/s] لصد هجمات العدو وتقليل الضرر المتلقى.
 
-[!sSubtext]الدروع لا تقلل من [IconPoise] ضرر الثبات.[/s]"
+[!sSubtext]التروس لا تقلل من [IconPoise] ضرر الثبات.[/s]"
 "ui.tutorials.items.discovery.shields.title","Shields","الدروع"
 "ui.tutorials.items.discovery.tools.description","Use tools to [!sHighlight]harvest resources[/s] and [!sHighlight]materials[/s]. Higher tier tools work faster. ","استخدم الأدوات [!sHighlight]لجمع المصادر[/s] و[!sHighlight]المواد[/s]. تعمل الأدوات ذات المستوى الأعلى بشكل أسرع."
 "ui.tutorials.items.discovery.tools.title","Tools","الأدوات"
@@ -2350,14 +2350,14 @@ Be careful - These spells <color=#F2E6BD>can be interrupted</color> while castin
 [!sBpIcon][StatBleed][/s][!sBpBody][!sBleed]Bleed[/s] deals damage to moving enemies.[/s]","يؤدي ضرر العناصر إلى تراكم تأثيرات الحالة.
  
 [!sBpIcon][StatFireDamage][/s][!sBpBody][!sFire]الاحتراق[/s] يلحق ضرراً بمرور الوقت.[/s]
-[!sBpIcon][StatColdDamage][/s][!sBpBody][!sIce]التجمد[/s] يُجمد مؤقتاً. الضرر الجسدي سيحطم الأهداف المجمدة.[/s]
+[!sBpIcon][StatColdDamage][/s][!sBpBody][!sIce]التجميد[/s] يُجمد مؤقتاً. الضرر الجسدي سيحطم الأهداف المجمدة.[/s]
 [!sBpIcon][StatLightningDamage][/s][!sBpBody][!sLightning]الصعق[/s] سينتقل إلى أهداف متعددة.[/s]
 [!sBpIcon][StatPlagueDamage][/s][!sBpBody][!sPlague]العدوى[/s] تمنح المهاجم مؤقتاً [!sHighlight]سرقة الحياة[/s].[/s]
 [!sBpIcon][StatBleed][/s][!sBpBody][!sBleed]النزيف[/s] يلحق ضرراً بالأعداء أثناء حركتهم.[/s]"
 "ui.tutorials.mechanics.elementalDamage.title","Elemental Damage","ضرر العناصر"
 "ui.tutorials.mechanics.firstBow.description","<color=#F2E6BD>Bows</color> carry unique Runes, allowing you to unleash a <color=#F2E6BD>deadly barrage of arrows</color> from afar.
 
-Using a bow <color=#F2E6BD>consumes</color> [IconFocus].","تحمل <color=#F2E6BD>الأقواس</color> رُوناً فريدة، مما يتيح لك إطلاق <color=#F2E6BD>وابل مميت من السهام</color> من مسافة بعيدة.
+Using a bow <color=#F2E6BD>consumes</color> [IconFocus].","تحمل <color=#F2E6BD>الأقواس</color> روناً فريدة، مما يتيح لك إطلاق <color=#F2E6BD>وابل مميت من السهام</color> من مسافة بعيدة.
 
 استخدام القوس <color=#F2E6BD>يستهلك</color> [IconFocus]."
 "ui.tutorials.mechanics.firstBow.title","Bows","الأقواس"
@@ -2367,7 +2367,7 @@ Using a bow <color=#F2E6BD>consumes</color> [IconFocus].","تحمل <color=#F2E6
 "ui.tutorials.mechanics.firstStaffWand.controls2.actionalt","Select a Spell","تحديد تعويذة"
 "ui.tutorials.mechanics.firstStaffWand.description","Wielding a <color=#F2E6BD>wand</color> or <color=#F2E6BD>staff</color> allows you to <color=#F2E6BD>cast powerful spells</color> using their unique Runes.
 
-Casting a spell <color=#F2E6BD>consumes</color> [IconFocus].","يتيح لك التسلح <color=#F2E6BD>بعصا</color> أو <color=#F2E6BD>صولجان</color> تتيح لك <color=#F2E6BD>إلقاء تعاويذ قوية</color> باستخدام الرون الفريدة الخاصة بها.
+Casting a spell <color=#F2E6BD>consumes</color> [IconFocus].","يتيح لك التسلح <color=#F2E6BD>بعصا سحرية</color> أو <color=#F2E6BD>صولجان</color> <color=#F2E6BD>إلقاء تعاويذ قوية</color> باستخدام الرون الفريدة الخاصة بها.
 
 إلقاء تعويذة <color=#F2E6BD>يستهلك</color> [IconFocus]."
 "ui.tutorials.mechanics.firstStaffWand.title","Spells","التعاويذ"
@@ -2434,7 +2434,7 @@ Most Runes can be performed using [IconFocus].
 "ui.tutorials.mechanics.runes.title","Runes","الرون"
 "ui.tutorials.mechanics.shoulderBarge.description","While [!sHeavy][!iWeight] Heavy[/s], temporarily stagger nearby enemies with a [!sHighlight][action_shoulder_barge][/s].","أثناء فئة الوزن [!sHeavy][!iWeight] ثقيل[/s]، يمكنك ترنيح الأعداء القريبين مؤقتاً باستخدام [!sHighlight][action_shoulder_barge][/s]."
 "ui.tutorials.mechanics.shoulderBarge.title","Shoulder Barge","دفعة بالكتف"
-"ui.tutorials.mechanics.utilityRunes.controls1.action","Ready Utility Runes","تجهيز رُون المساعدة"
+"ui.tutorials.mechanics.utilityRunes.controls1.action","Ready Utility Runes","تجهيز رون المساعدة"
 "ui.tutorials.mechanics.utilityRunes.controls1.binding","[utility] <os>(Hold)</os>","[utility] <os>(استمرار)</os>"
 "ui.tutorials.mechanics.utilityRunes.description","You begin with a [!sHighlight]Heal[/s] Utility Rune equipped. This rune allows you to heal by using focus [utility] + [key_special_1].
 
@@ -2682,7 +2682,7 @@ Once you exalt an item, [!sHighlight]Fallen Embers[/s] can no longer be used on 
 
 يمكن تمجيد العناصر حتى [!sHighlight]أربع[/s] مرات. سيتم اختيار تعزيز سحري عشوائي للتمجيد، مما سيرفع قوته ويمكنه حتى تجاوز القيمة القصوى العادية للتعزيز.
 
-بمجرد تمجيد عنصر، لن يعد بالإمكان استخدام [!sHighlight]الجمر الساقط[/s] عليه."
+بمجرد تمجيد عنصر، لن يعد بالإمكان استخدام [!sHighlight]جمر الساقطين[/s] عليه."
 "ui.tutorials.systems.exalting.fullExaltationDescription","Exalt every enchantment and gem to attain [!sHighlight]full exaltation[/s], and permanently raise the gear's primary stats.","مجّد كل تعزيز سحري وجوهرة للوصول إلى [!sHighlight]التمجيد الكامل[/s]، ورفع الإحصائيات الأساسية للعتاد بشكل دائم."
 "ui.tutorials.systems.exalting.title","Exalting","التمجيد"
 "ui.tutorials.systems.fastTravel.description","You can travel instantly between [!sHighlight]previously visited[/s] Elder Whispers and upgraded Lesser Whispers.","يمكنك السفر فوراً بين الهمسات الكبرى [!sHighlight]التي تمت زيارتها سابقاً[/s] والهمسات الصغرى التي تمت ترقيتها."
@@ -2782,7 +2782,7 @@ Equip heavier gear to raise [StatPoiseDefense] [!tNoBr][!sHighlight]Poise Defens
 [!sSubtext]Extracting a Rune will [!sNegative]destroy[/s] the item.[/s]","[!sHighlight]جهّز[/s] الرون أو [!sHighlight]استخرجها[/s] أو [!sHighlight]دمّرها[/s] على العنصر.
 
 [!sSubtext]استخراج الرون سيؤدي إلى [!sNegative]تدمير[/s] العنصر.[/s]"
-"ui.tutorials.systems.runesScreen.description2","Modify your equipped [utility] [!sHighlight]Utility Runes[/s].","عدّل [utility] [!sHighlight]رُون المساعدة[/s] المجهزة لديك."
+"ui.tutorials.systems.runesScreen.description2","Modify your equipped [utility] [!sHighlight]Utility Runes[/s].","عدّل [utility] [!sHighlight]رون المساعدة[/s] المجهزة لديك."
 "ui.tutorials.systems.runesScreen.title","Rune Management","إدارة الرون"
 "ui.tutorials.systems.vendors.description","Within Sacrament, you'll encounter a variety of vendors, each offering unique services. 
 
@@ -3113,7 +3113,7 @@ Works best when the game already runs at 60 FPS or more.","يولّد إطارا
 "ui.inputBinding.openMenu","Open Menu","فتح القائمة"
 "ui.inputBinding.parkour","Parkour","باركور"
 "ui.realmDiary.vendorUpgradeActivatedEvent","{0} upgraded by {1}","تمت ترقية {0} بواسطة {1}"
-"ui.statusEffects.stacks","Stacks: {0}/{1}","التكديسات: {0}/{1}"
+"ui.statusEffects.stacks","Stacks: {0}/{1}","الطبقات: {0}/{1}"
 "ui.common.runeArchetypeGapCloser","Gap Closer","سد المسافة"
 "ui.inputBinding.descriptions.farmingRemoveOrUntill","Clear a crop or un-till the targeted farm tile.","إزالة محصول أو إلغاء حراثة المربع الزراعي المستهدف."
 "ui.inputBinding.run","Run","ركض"
